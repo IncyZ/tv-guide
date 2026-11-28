@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     # Ireland and Ukraine run at 00:00 and 00:30 UTC.
-    - cron: '0 2 * * *'
+    - cron: '0 2,14 * * *'
 
 permissions:
   contents: write
@@ -73,6 +73,30 @@ jobs:
       - name: Compress UK EPG
         run: gzip -n -9 -c uk.xml > uk.xml.gz
 
+      - name: Download latest UK Freeview EPG
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 \\
+            https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml \\
+            --output epg-source/work/freeview.xml
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("epg-source/work/freeview.xml").getroot()
+          channels = len(root.findall("channel"))
+          programmes = len(root.findall("programme"))
+          print(f"Freeview: {channels} channels, {programmes} programmes")
+          if channels < 50 or programmes < 1000:
+              raise SystemExit("Freeview source failed minimum coverage validation")
+          PY
+
+      - name: Build supplementary Ireland guide (entertainment.ie)
+        working-directory: epg-source
+        run: npm run grab -- --sites=entertainment.ie --output=work/entertainment.ie.xml --days=7 --maxConnections=2 --timeout=15000
+
+      - name: Compress supplementary source guides
+        run: |
+          gzip -n -9 -c epg-source/work/freeview.xml > freeview.xml.gz
+          gzip -n -9 -c epg-source/work/entertainment.ie.xml > ie-entertainment.xml.gz
+
       - name: Build New Zealand source guide
         working-directory: epg-source
         run: npm run grab -- --sites=sky.co.nz --output=work/{site}.xml --days=7 --maxConnections=2
@@ -86,7 +110,7 @@ jobs:
           import gzip
           import xml.etree.ElementTree as ET
           from pathlib import Path
-          for name in ("uk", "nz", "ca", "us", "combined"):
+          for name in ("uk", "freeview", "ie-entertainment", "nz", "ca", "us", "combined"):
               path = Path(f"{name}.xml.gz")
               assert path.is_file() and path.stat().st_size > 0, f"{path} missing"
               with gzip.open(path, "rb") as stream:
@@ -101,7 +125,7 @@ jobs:
         run: |
           git config user.name "EPG Automation"
           git config user.email "epg-automation@users.noreply.github.com"
-          git add uk.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz build-international-guides.py
+          git add uk.xml.gz freeview.xml.gz ie-entertainment.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz build-international-guides.py
           if ! git diff --cached --quiet; then
             git commit -m "Update international country and combined EPG guides"
             git pull --rebase origin main

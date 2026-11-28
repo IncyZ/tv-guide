@@ -92,7 +92,7 @@ def main() -> None:
     promote(pair, "nz")
 
     combined = merge([
-        ROOT / "ie.xml", ROOT / "ua.xml.gz",
+        ROOT / "ie.xml", ROOT / "uk.xml.gz", ROOT / "ua.xml.gz",
         ROOT / "nz.xml.gz",
         ROOT / "ca.xml.gz", ROOT / "us.xml.gz",
     ])

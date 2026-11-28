@@ -93,7 +93,7 @@ jobs:
 
       - name: Build Sky UK and Ireland schedule source
         working-directory: epg-source
-        run: npm run grab -- --sites=sky.com --output=work/sky.com.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
+        run: npm run grab -- --channels=../sky-uk.channels.xml --output=work/sky.com.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
 
       - name: Build supplementary UK listings from TV24
         working-directory: epg-source

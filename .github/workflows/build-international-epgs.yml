@@ -2,6 +2,9 @@ name: Build UK, New Zealand, Canada and USA EPGs
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-international-epgs.yml'
   schedule:
     # Ireland and Ukraine run at 00:00 and 00:30 UTC.
     - cron: '0 2,14 * * *'

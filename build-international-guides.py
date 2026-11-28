@@ -92,8 +92,11 @@ def main() -> None:
     promote(pair, "nz")
 
     combined = merge([
-        ROOT / "uk.xml.gz", ROOT / "freeview.xml.gz",
-        ROOT / "ie.xml", ROOT / "ie-entertainment.xml.gz",
+        # Primary UK Sky feed first, then Freeview and supplementary TV24/epgshare data.
+        ROOT / "uk.xml.gz", WORK / "sky.com.xml", ROOT / "freeview.xml.gz",
+        ROOT / "tv24.xml.gz", ROOT / "epgshare-uk.xml.gz",
+        # Ireland's existing feed is retained; epgshare IE adds further channel coverage.
+        ROOT / "ie.xml", ROOT / "epgshare-ie.xml.gz",
         ROOT / "ua.xml.gz", ROOT / "nz.xml.gz",
         ROOT / "ca.xml.gz", ROOT / "us.xml.gz",
     ])

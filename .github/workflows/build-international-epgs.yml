@@ -75,8 +75,8 @@ jobs:
 
       - name: Download latest UK Freeview EPG
         run: |
-          curl --fail --location --retry 3 --retry-delay 5 \\
-            https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml \\
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml \
             --output epg-source/work/freeview.xml
           python3 - <<'PY'
           import xml.etree.ElementTree as ET
@@ -125,11 +125,24 @@ jobs:
         run: |
           git config user.name "EPG Automation"
           git config user.email "epg-automation@users.noreply.github.com"
-          git add uk.xml.gz freeview.xml.gz ie-entertainment.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz build-international-guides.py
-          if ! git diff --cached --quiet; then
+          # Other country workflows may publish while this long build is running.
+          # Rebase binary XMLTV outputs by refreshing the index from origin, then
+          # staging this run's freshly generated files. Retry if another push races us.
+          for attempt in 1 2 3; do
+            echo "Publish attempt $attempt"
+            git fetch origin main
+            git reset --mixed origin/main
+            git add uk.xml.gz freeview.xml.gz ie-entertainment.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
+            if git diff --cached --quiet; then
+              echo "Guides unchanged"
+              exit 0
+            fi
             git commit -m "Update international country and combined EPG guides"
-            git pull --rebase origin main
-            git push
-          else
-            echo "Guides unchanged"
-          fi
+            if git push origin HEAD:main; then
+              echo "Published successfully"
+              exit 0
+            fi
+            echo "Push raced with another publisher; refreshing and retrying"
+          done
+          echo "Could not publish after three attempts"
+          exit 1

@@ -39,7 +39,7 @@ def merge(paths: list[Path], only_country: str | None = None) -> ET.Element:
             cid = p.get("channel")
             if not cid or (only_country and country_of(cid) != only_country):
                 continue
-            key = (cid, p.get("start"), p.get("stop"), (p.findtext("title") or "").strip())
+            key = (cid, p.get("start"))
             programmes.setdefault(key, p)
     if not channels or not programmes:
         raise RuntimeError(f"No usable data in {only_country or 'merged'} guide: {len(channels)} channels, {len(programmes)} programmes")
@@ -92,8 +92,9 @@ def main() -> None:
     promote(pair, "nz")
 
     combined = merge([
-        ROOT / "ie.xml", ROOT / "uk.xml.gz", ROOT / "ua.xml.gz",
-        ROOT / "nz.xml.gz",
+        ROOT / "uk.xml.gz", ROOT / "freeview.xml.gz",
+        ROOT / "ie.xml", ROOT / "ie-entertainment.xml.gz",
+        ROOT / "ua.xml.gz", ROOT / "nz.xml.gz",
         ROOT / "ca.xml.gz", ROOT / "us.xml.gz",
     ])
     ch, pr = counts(combined)

@@ -18,7 +18,10 @@ The country feeds remain available independently:
 |---|---|
 | UK (Sky London) | https://raw.githubusercontent.com/IncyZ/tv-guide/main/uk.xml.gz |
 | UK Freeview supplement | https://raw.githubusercontent.com/IncyZ/tv-guide/main/freeview.xml.gz |
-| Ireland (entertainment.ie supplement) | https://raw.githubusercontent.com/IncyZ/tv-guide/main/ie-entertainment.xml.gz |
+| UK Sky supplement | https://raw.githubusercontent.com/IncyZ/tv-guide/main/sky-combined.xml.gz |
+| UK TV24 supplement | https://raw.githubusercontent.com/IncyZ/tv-guide/main/tv24.xml.gz |
+| epgshare UK | https://raw.githubusercontent.com/IncyZ/tv-guide/main/epgshare-uk.xml.gz |
+| epgshare Ireland | https://raw.githubusercontent.com/IncyZ/tv-guide/main/epgshare-ie.xml.gz |
 | Ireland | https://raw.githubusercontent.com/IncyZ/tv-guide/main/ie.xml |
 | Ukraine | https://raw.githubusercontent.com/IncyZ/tv-guide/main/ua.xml.gz |
 | Australia | https://raw.githubusercontent.com/IncyZ/tv-guide/main/au.xml.gz |
@@ -31,10 +34,10 @@ The country feeds remain available independently:
 - Ireland: daily at 00:00 UTC.
 - Ukraine: daily at 00:30 UTC.
 - Australian source EPG (including the Eurotrasz 7plus/9Now/10Play FAST supplement) and combined guide: refreshed every 6 hours.
-- UK Sky London, UK Freeview, supplementary Ireland, New Zealand, Canada and USA source guides: daily at 02:00 and 14:00 UTC, followed by the combined guide.
+- UK Sky London, UK Freeview, Sky.com, TV24, epgshare UK and Ireland, New Zealand, Canada and USA source guides: daily at 02:00 and 14:00 UTC, followed by the combined guide.
 - All workflows can also be started manually from the repository's Actions tab.
 
-The international workflow uses the pinned `iptv-org/epg` generator plus the latest published `dp247/Freeview-EPG` XMLTV file and the selected TV Passport channel lists in `channels-north-america.xml` and `channels-north-america-extra.xml`. UK Sky London, UK Freeview, Ireland (TV Ireland plus entertainment.ie), Ukraine, New Zealand, Canada and USA are merged into the single `combined.xml.gz` feed shown above. Australia has been temporarily removed and can be reconsidered later. Canada and the USA are split using their XMLTV country suffixes, retaining the separate regional IDs.
+The international workflow uses the pinned `iptv-org/epg` generator plus the latest published `dp247/Freeview-EPG` XMLTV file and the selected TV Passport channel lists in `channels-north-america.xml` and `channels-north-america-extra.xml`. UK Sky London, UK Freeview, Sky.com, TV24, epgshare UK, Ireland (TV Ireland plus epgshare IE), Ukraine, New Zealand, Canada and USA are merged into the single `combined.xml.gz` feed shown above. Australia has been temporarily removed and can be reconsidered later. Canada and the USA are split using their XMLTV country suffixes, retaining the separate regional IDs.
 
 ## Validation and safety
 

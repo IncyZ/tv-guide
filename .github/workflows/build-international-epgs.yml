@@ -88,14 +88,37 @@ jobs:
               raise SystemExit("Freeview source failed minimum coverage validation")
           PY
 
-      - name: Build supplementary Ireland guide (entertainment.ie)
+      - name: Build Sky UK and Ireland schedule source
         working-directory: epg-source
-        run: npm run grab -- --sites=entertainment.ie --output=work/entertainment.ie.xml --days=7 --maxConnections=2 --timeout=15000
+        run: npm run grab -- --sites=sky.com --output=work/sky.com.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
+
+      - name: Build supplementary UK listings from TV24
+        working-directory: epg-source
+        run: npm run grab -- --sites=tv24.co.uk --output=work/tv24.co.uk.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
+
+      - name: Download epgshare01 UK and Ireland source feeds
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz --output epgshare-uk.xml.gz
+          curl --fail --location --retry 3 --retry-delay 5 https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz --output epgshare-ie.xml.gz
+          python3 - <<'PY'
+          import gzip
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          for name in ("epgshare-uk.xml.gz", "epgshare-ie.xml.gz"):
+              with gzip.open(name, "rb") as f:
+                  root = ET.parse(f).getroot()
+              channels = len(root.findall("channel"))
+              programmes = len(root.findall("programme"))
+              print(f"{name}: {channels} channels, {programmes} programmes")
+              if channels < 30 or programmes < 500:
+                  raise SystemExit(f"{name} failed programme coverage validation")
+          PY
 
       - name: Compress supplementary source guides
         run: |
           gzip -n -9 -c epg-source/work/freeview.xml > freeview.xml.gz
-          gzip -n -9 -c epg-source/work/entertainment.ie.xml > ie-entertainment.xml.gz
+          gzip -n -9 -c epg-source/work/sky.com.xml > sky-combined.xml.gz
+          gzip -n -9 -c epg-source/work/tv24.co.uk.xml > tv24.xml.gz
 
       - name: Build New Zealand source guide
         working-directory: epg-source
@@ -110,7 +133,7 @@ jobs:
           import gzip
           import xml.etree.ElementTree as ET
           from pathlib import Path
-          for name in ("uk", "freeview", "ie-entertainment", "nz", "ca", "us", "combined"):
+          for name in ("uk", "freeview", "sky-combined", "tv24", "epgshare-uk", "epgshare-ie", "nz", "ca", "us", "combined"):
               path = Path(f"{name}.xml.gz")
               assert path.is_file() and path.stat().st_size > 0, f"{path} missing"
               with gzip.open(path, "rb") as stream:
@@ -132,7 +155,7 @@ jobs:
             echo "Publish attempt $attempt"
             git fetch origin main
             git reset --mixed origin/main
-            git add uk.xml.gz freeview.xml.gz ie-entertainment.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
+            git add uk.xml.gz freeview.xml.gz sky-combined.xml.gz tv24.xml.gz epgshare-uk.xml.gz epgshare-ie.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
             if git diff --cached --quiet; then
               echo "Guides unchanged"
               exit 0

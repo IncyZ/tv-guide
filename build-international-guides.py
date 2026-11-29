@@ -91,11 +91,10 @@ def main() -> None:
     pair = write_pair(result, "nz")
     promote(pair, "nz")
 
+    # UK listings come from the curated 249-entry Sky channel selection only.
+    # Ireland's separate feeds are deliberately retained outside the combined guide.
     combined = merge([
-        # Primary UK Sky feed first, then Freeview and supplementary TV24/epgshare data.
-        ROOT / "uk.xml.gz", WORK / "sky.com.xml", ROOT / "freeview.xml.gz",
-        ROOT / "tv24.xml.gz", ROOT / "epgshare-uk.xml.gz",
-        # Keep Ireland feeds published separately; exclude them from combined.xml.gz for now.
+        ROOT / "sky-uk.xml.gz",
         ROOT / "ua.xml.gz", ROOT / "nz.xml.gz",
         ROOT / "ca.xml.gz", ROOT / "us.xml.gz",
     ])

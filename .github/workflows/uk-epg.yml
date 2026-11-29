@@ -44,6 +44,9 @@ jobs:
         working-directory: epg-source
         run: npm ci
 
+      - name: Prepare work directory
+        run: mkdir -p epg-source/work
+
       - name: Build curated UK Sky guide
         working-directory: epg-source
         run: npm run grab -- --channels=../sky-uk-selected.channels.xml --output=work/sky-uk-selected.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000

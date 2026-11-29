@@ -2,6 +2,10 @@ name: Build USA EPG
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-us-epg.yml'
+      - 'channels-us.xml'
   schedule:
     - cron: '30 2 * * *'
 

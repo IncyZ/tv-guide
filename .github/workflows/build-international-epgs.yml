@@ -10,9 +10,8 @@ on:
       - 'channels-north-america-extra.xml'
       - 'channels-us.xml'
       - 'channels-ca.xml'
-      - 'sky-uk.channels.xml'
+      - 'sky-uk-selected.channels.xml'
   schedule:
-    # Ireland and Ukraine run at 00:00 and 00:30 UTC.
     - cron: '0 2,14 * * *'
 
 permissions:
@@ -60,74 +59,40 @@ jobs:
         working-directory: epg-source
         run: npm run grab -- --channels=../channels-north-america-extra.xml --output=work/north-america-extra.xml --days=7 --maxConnections=5 --timeout=15000
 
-      - name: Set up Python for UK EPG
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.10"
+      - name: Build curated UK Sky guide (249 selected channels)
+        working-directory: epg-source
+        run: npm run grab -- --channels=../sky-uk-selected.channels.xml --output=work/sky-uk-selected.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
 
-      - name: Install UK EPG dependencies
-        run: python -m pip install -r uk-requirements.txt
-
-      - name: Cache UK TV Guide API responses
-        uses: actions/cache@v4
-        with:
-          path: cache
-          key: uk-tvguide-cache-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: |
-            uk-tvguide-cache-${{ runner.os }}-
-
-      - name: Build UK EPG (Sky London, 7 days)
-        run: python uk-tvguide2xmltv.py --api --platform sky --region london --now --now-days=7 -v --cache-ttl 86400 --output uk.xml
-
-      - name: Compress UK EPG
-        run: gzip -n -9 -c uk.xml > uk.xml.gz
-
-      - name: Download latest UK Freeview EPG
+      - name: Compress and validate curated UK Sky guide
         run: |
-          curl --fail --location --retry 3 --retry-delay 5 \
-            https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml \
-            --output epg-source/work/freeview.xml
+          test -s epg-source/work/sky-uk-selected.xml
+          gzip -n -9 -c epg-source/work/sky-uk-selected.xml > sky-uk.xml.gz
           python3 - <<'PY'
+          import gzip
           import xml.etree.ElementTree as ET
-          root = ET.parse("epg-source/work/freeview.xml").getroot()
+          with gzip.open("sky-uk.xml.gz", "rb") as source:
+              root = ET.parse(source).getroot()
           channels = len(root.findall("channel"))
           programmes = len(root.findall("programme"))
-          print(f"Freeview: {channels} channels, {programmes} programmes")
+          print(f"Curated UK Sky: {channels} channels, {programmes} programmes")
           if channels < 50 or programmes < 1000:
-              raise SystemExit("Freeview source failed minimum coverage validation")
+              raise SystemExit("Curated Sky guide coverage below safety threshold")
           PY
 
-      - name: Build Sky UK and Ireland schedule source
-        working-directory: epg-source
-        run: npm run grab -- --channels=../sky-uk.channels.xml --output=work/sky.com.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
-
-      - name: Build supplementary UK listings from TV24
-        working-directory: epg-source
-        run: npm run grab -- --sites=tv24.co.uk --output=work/tv24.co.uk.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
-
-      - name: Download epgshare01 UK and Ireland source feeds
+      - name: Download standalone Ireland epgshare guide
         run: |
-          curl --fail --location --retry 3 --retry-delay 5 https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz --output epgshare-uk.xml.gz
           curl --fail --location --retry 3 --retry-delay 5 https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz --output epgshare-ie.xml.gz
           python3 - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
-          from pathlib import Path
-          for name in ("epgshare-uk.xml.gz", "epgshare-ie.xml.gz"):
-              with gzip.open(name, "rb") as f:
-                  root = ET.parse(f).getroot()
-              channels = len(root.findall("channel"))
-              programmes = len(root.findall("programme"))
-              print(f"{name}: {channels} channels, {programmes} programmes")
-              if channels < 30 or programmes < 500:
-                  raise SystemExit(f"{name} failed programme coverage validation")
+          with gzip.open("epgshare-ie.xml.gz", "rb") as source:
+              root = ET.parse(source).getroot()
+          channels = len(root.findall("channel"))
+          programmes = len(root.findall("programme"))
+          print(f"Ireland standalone: {channels} channels, {programmes} programmes")
+          if channels < 30 or programmes < 500:
+              raise SystemExit("Ireland standalone guide failed validation")
           PY
-
-      - name: Compress supplementary source guides
-        run: |
-          gzip -n -9 -c epg-source/work/freeview.xml > freeview.xml.gz
-          gzip -n -9 -c epg-source/work/sky.com.xml > sky-combined.xml.gz
-          gzip -n -9 -c epg-source/work/tv24.co.uk.xml > tv24.xml.gz
 
       - name: Build New Zealand source guide
         working-directory: epg-source
@@ -136,13 +101,13 @@ jobs:
       - name: Split and merge country feeds
         run: python3 build-international-guides.py
 
-      - name: Validate every published feed
+      - name: Validate published feeds
         run: |
           python3 - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
           from pathlib import Path
-          for name in ("uk", "freeview", "sky-combined", "tv24", "epgshare-uk", "epgshare-ie", "nz", "ca", "us", "combined"):
+          for name in ("sky-uk", "epgshare-ie", "nz", "ca", "us", "combined"):
               path = Path(f"{name}.xml.gz")
               assert path.is_file() and path.stat().st_size > 0, f"{path} missing"
               with gzip.open(path, "rb") as stream:
@@ -157,19 +122,16 @@ jobs:
         run: |
           git config user.name "EPG Automation"
           git config user.email "epg-automation@users.noreply.github.com"
-          # Other country workflows may publish while this long build is running.
-          # Rebase binary XMLTV outputs by refreshing the index from origin, then
-          # staging this run's freshly generated files. Retry if another push races us.
           for attempt in 1 2 3; do
             echo "Publish attempt $attempt"
             git fetch origin main
             git reset --mixed origin/main
-            git add uk.xml.gz freeview.xml.gz sky-combined.xml.gz tv24.xml.gz epgshare-uk.xml.gz epgshare-ie.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
+            git add sky-uk.xml.gz epgshare-ie.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
             if git diff --cached --quiet; then
               echo "Guides unchanged"
               exit 0
             fi
-            git commit -m "Update international country and combined EPG guides"
+            git commit -m "Update curated UK Sky and combined EPG guides"
             if git push origin HEAD:main; then
               echo "Published successfully"
               exit 0

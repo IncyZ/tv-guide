@@ -5,6 +5,12 @@ on:
   push:
     paths:
       - '.github/workflows/build-international-epgs.yml'
+      - 'build-international-guides.py'
+      - 'channels-north-america.xml'
+      - 'channels-north-america-extra.xml'
+      - 'channels-us.xml'
+      - 'channels-ca.xml'
+      - 'sky-uk.channels.xml'
   schedule:
     # Ireland and Ukraine run at 00:00 and 00:30 UTC.
     - cron: '0 2,14 * * *'

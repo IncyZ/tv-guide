@@ -1,0 +1,82 @@
+name: USA EPG
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/usa-epg.yml'
+      - 'channels-us.xml'
+  schedule:
+    - cron: '30 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-us-publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout TV guide repository
+        uses: actions/checkout@v4
+
+      - name: Checkout pinned EPG generator
+        uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          ref: 6a74973f1e0657184bf168e589a043ac66bac551
+          path: epg-source
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: epg-source/package-lock.json
+
+      - name: Install generator dependencies
+        working-directory: epg-source
+        run: npm ci
+
+      - name: Build USA guide only
+        working-directory: epg-source
+        run: npm run grab -- --channels=../channels-us.xml --output=us.xml --days=7 --maxConnections=5 --timeout=15000
+
+      - name: Compress and validate USA guide
+        run: |
+          test -s epg-source/us.xml
+          gzip -n -9 -c epg-source/us.xml > us.xml.gz
+          python3 - <<'PY'
+          import gzip
+          import xml.etree.ElementTree as ET
+          with gzip.open("us.xml.gz", "rb") as source:
+              root = ET.parse(source).getroot()
+          channels = len(root.findall("channel"))
+          programmes = len(root.findall("programme"))
+          print(f"USA: {channels} channels, {programmes} programmes")
+          if channels < 100 or programmes < 1000:
+              raise SystemExit("Coverage below safety threshold; keeping previous published guide")
+          PY
+
+      - name: Publish USA feed (preserve other country files)
+        run: |
+          git config user.name "EPG Automation"
+          git config user.email "epg-automation@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add us.xml.gz
+            if git diff --cached --quiet; then
+              echo "Guide unchanged"
+              exit 0
+            fi
+            git commit -m "Update USA EPG"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push race; retrying"
+          done
+          exit 1

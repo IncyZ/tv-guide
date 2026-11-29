@@ -46,8 +46,9 @@ def main() -> None:
     tmp_xml = ROOT / "uk.xml.tmp"
     tmp_gz = ROOT / "uk.xml.gz.tmp"
     tree.write(tmp_xml, encoding="utf-8", xml_declaration=True)
-    with open(tmp_xml, "rb") as source, gzip.open(tmp_gz, "wb", compresslevel=9, mtime=0) as target:
-        target.write(source.read())
+    with open(tmp_xml, "rb") as source, open(tmp_gz, "wb") as raw_target:
+        with gzip.GzipFile(fileobj=raw_target, mode="wb", compresslevel=9, mtime=0) as target:
+            target.write(source.read())
     tmp_xml.replace(xml_path)
     tmp_gz.replace(gz_path)
     print(f"UK standalone guide: {len(channels)} channels, {len(programmes)} programmes")

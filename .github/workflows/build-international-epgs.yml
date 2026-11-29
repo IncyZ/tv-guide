@@ -79,21 +79,6 @@ jobs:
               raise SystemExit("Curated Sky guide coverage below safety threshold")
           PY
 
-      - name: Download standalone Ireland epgshare guide
-        run: |
-          curl --fail --location --retry 3 --retry-delay 5 https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz --output epgshare-ie.xml.gz
-          python3 - <<'PY'
-          import gzip
-          import xml.etree.ElementTree as ET
-          with gzip.open("epgshare-ie.xml.gz", "rb") as source:
-              root = ET.parse(source).getroot()
-          channels = len(root.findall("channel"))
-          programmes = len(root.findall("programme"))
-          print(f"Ireland standalone: {channels} channels, {programmes} programmes")
-          if channels < 30 or programmes < 500:
-              raise SystemExit("Ireland standalone guide failed validation")
-          PY
-
       - name: Build New Zealand source guide
         working-directory: epg-source
         run: npm run grab -- --sites=sky.co.nz --output=work/{site}.xml --days=7 --maxConnections=2
@@ -107,7 +92,7 @@ jobs:
           import gzip
           import xml.etree.ElementTree as ET
           from pathlib import Path
-          for name in ("sky-uk", "epgshare-ie", "nz", "ca", "us", "combined"):
+          for name in ("sky-uk", "nz", "ca", "us", "combined"):
               path = Path(f"{name}.xml.gz")
               assert path.is_file() and path.stat().st_size > 0, f"{path} missing"
               with gzip.open(path, "rb") as stream:
@@ -126,7 +111,7 @@ jobs:
             echo "Publish attempt $attempt"
             git fetch origin main
             git reset --mixed origin/main
-            git add sky-uk.xml.gz epgshare-ie.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
+            git add sky-uk.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
             if git diff --cached --quiet; then
               echo "Guides unchanged"
               exit 0

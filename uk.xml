@@ -25055,8 +25055,8 @@
     <title lang="en">TOTP: 2000</title>
     <desc lang="en">Jamie Theakston presents the pop chart programme, first broadcast on 15 September 2000 and featuring Sonique, Richard Blackwood, *NSYNC, Spice Girls, Planet Perfecto and Modjo. [S]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/987e53da-9261-4b94-a674-27cc0b90b8ea/16-9/640" />
-    <episode-num system="xmltv_ns">1999.37.0/1</episode-num>
-    <episode-num system="onscreen">S2000E38</episode-num>
+    <episode-num system="xmltv_ns">1999.36.0/1</episode-num>
+    <episode-num system="onscreen">S2000E37</episode-num>
     <image>https://images.metadata.sky.com/pd-image/987e53da-9261-4b94-a674-27cc0b90b8ea/16-9/640</image>
   </programme>
   <programme start="20261204203000 +0000" stop="20261204210500 +0000" channel="BBCFour.uk@IrelandHD">
@@ -25461,12 +25461,10 @@
     <image>https://images.metadata.sky.com/pd-image/970e3dae-1b23-4159-bcad-6cdef0db295b/16-9/640</image>
   </programme>
   <programme start="20261129203000 +0000" stop="20261129210000 +0000" channel="BBCNews.uk@UKHD">
-    <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ed615bda-9c63-44d7-8df7-e66042421799/16-9/640" />
-    <episode-num system="xmltv_ns">0.12.0/1</episode-num>
-    <episode-num system="onscreen">S01E13</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/ed615bda-9c63-44d7-8df7-e66042421799/16-9/640</image>
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9b1466d4-62a1-4bb4-b2fc-60c379893778/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/9b1466d4-62a1-4bb4-b2fc-60c379893778/16-9/640</image>
   </programme>
   <programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="BBCNews.uk@UKHD">
     <title lang="en">BBC News</title>
@@ -27300,8 +27298,8 @@
     <title lang="en">Newswatch</title>
     <desc lang="en">Your views on the coverage of events by BBC News, answered by the editors and decision makers in charge. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6a13db5b-dd1f-414c-8026-20059811bf97/16-9/640" />
-    <episode-num system="xmltv_ns">0.44.0/1</episode-num>
-    <episode-num system="onscreen">S01E45</episode-num>
+    <episode-num system="xmltv_ns">0.43.0/1</episode-num>
+    <episode-num system="onscreen">S01E44</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6a13db5b-dd1f-414c-8026-20059811bf97/16-9/640</image>
   </programme>
   <programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="BBCNews.uk@UKHD">
@@ -27712,8 +27710,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/16-9/640" />
-    <episode-num system="xmltv_ns">0.20.0/1</episode-num>
-    <episode-num system="onscreen">S01E21</episode-num>
+    <episode-num system="xmltv_ns">0.19.0/1</episode-num>
+    <episode-num system="onscreen">S01E20</episode-num>
     <image>https://images.metadata.sky.com/pd-image/cc95b9a3-5a66-481f-88d5-310b9305edf2/16-9/640</image>
   </programme>
   <programme start="20261130193000 +0000" stop="20261130200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -27902,8 +27900,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5b5546ea-99bb-4446-8428-fa5dce20ba1e/16-9/640" />
-    <episode-num system="xmltv_ns">0.21.0/1</episode-num>
-    <episode-num system="onscreen">S01E22</episode-num>
+    <episode-num system="xmltv_ns">0.20.0/1</episode-num>
+    <episode-num system="onscreen">S01E21</episode-num>
     <image>https://images.metadata.sky.com/pd-image/5b5546ea-99bb-4446-8428-fa5dce20ba1e/16-9/640</image>
   </programme>
   <programme start="20261201193000 +0000" stop="20261201200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -28084,8 +28082,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and Clara Amfo bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/90b8a82f-0ddc-40ac-9006-73ab91b1ea9e/16-9/640" />
-    <episode-num system="xmltv_ns">0.22.0/1</episode-num>
-    <episode-num system="onscreen">S01E23</episode-num>
+    <episode-num system="xmltv_ns">0.21.0/1</episode-num>
+    <episode-num system="onscreen">S01E22</episode-num>
     <image>https://images.metadata.sky.com/pd-image/90b8a82f-0ddc-40ac-9006-73ab91b1ea9e/16-9/640</image>
   </programme>
   <programme start="20261202193000 +0000" stop="20261202200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -28268,8 +28266,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cdc3a251-ef2d-4694-88de-965256952a55/16-9/640" />
-    <episode-num system="xmltv_ns">0.23.0/1</episode-num>
-    <episode-num system="onscreen">S01E24</episode-num>
+    <episode-num system="xmltv_ns">0.22.0/1</episode-num>
+    <episode-num system="onscreen">S01E23</episode-num>
     <image>https://images.metadata.sky.com/pd-image/cdc3a251-ef2d-4694-88de-965256952a55/16-9/640</image>
   </programme>
   <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -28452,8 +28450,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and Clara Amfo bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/490cb505-176e-4b0d-abb4-f78d38618890/16-9/640" />
-    <episode-num system="xmltv_ns">0.24.0/1</episode-num>
-    <episode-num system="onscreen">S01E25</episode-num>
+    <episode-num system="xmltv_ns">0.23.0/1</episode-num>
+    <episode-num system="onscreen">S01E24</episode-num>
     <image>https://images.metadata.sky.com/pd-image/490cb505-176e-4b0d-abb4-f78d38618890/16-9/640</image>
   </programme>
   <programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -28542,8 +28540,8 @@
     <title lang="en">Saturday Kitchen Live: Countdown to Christmas</title>
     <desc lang="en">Matt Tebbutt is joined by chefs Tony Singh, Yotam Ottolenghi and Kate Jenkins, and by special guest Bob Mortimer. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/06db9675-29e3-4037-9a88-d999df255b1f/16-9/640" />
-    <episode-num system="xmltv_ns">0.51.0/1</episode-num>
-    <episode-num system="onscreen">S01E52</episode-num>
+    <episode-num system="xmltv_ns">0.50.0/1</episode-num>
+    <episode-num system="onscreen">S01E51</episode-num>
     <image>https://images.metadata.sky.com/pd-image/06db9675-29e3-4037-9a88-d999df255b1f/16-9/640</image>
   </programme>
   <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -28694,48 +28692,48 @@
     <title lang="en">Work and Pensions Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Pat McFadden, the work and pensions secretary, and his team of ministers on Monday 23 November. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d101fbff-7b7b-417a-9438-3420bee1c609/16-9/640" />
-    <episode-num system="xmltv_ns">0.655.0/1</episode-num>
-    <episode-num system="onscreen">S01E656</episode-num>
+    <episode-num system="xmltv_ns">0.654.0/1</episode-num>
+    <episode-num system="onscreen">S01E655</episode-num>
     <image>https://images.metadata.sky.com/pd-image/d101fbff-7b7b-417a-9438-3420bee1c609/16-9/640</image>
   </programme>
   <programme start="20261129031000 +0000" stop="20261129042500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Health and Social Care Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Yvette Cooper, the health and social care secretary, and her team of ministers on Tuesday 24 November. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d7e704bc-a965-4e14-8a16-497c4bf72c14/16-9/640" />
-    <episode-num system="xmltv_ns">0.659.0/1</episode-num>
-    <episode-num system="onscreen">S01E660</episode-num>
+    <episode-num system="xmltv_ns">0.658.0/1</episode-num>
+    <episode-num system="onscreen">S01E659</episode-num>
     <image>https://images.metadata.sky.com/pd-image/d7e704bc-a965-4e14-8a16-497c4bf72c14/16-9/640</image>
   </programme>
   <programme start="20261129042500 +0000" stop="20261129045000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Northern Ireland Office Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Chris Bryant, the Northern Ireland secretary, and his team of ministers on Wednesday 25 November. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/965deedf-9cc5-4215-b0e1-d3384fc8b8b3/16-9/640" />
-    <episode-num system="xmltv_ns">0.662.0/1</episode-num>
-    <episode-num system="onscreen">S01E663</episode-num>
+    <episode-num system="xmltv_ns">0.661.0/1</episode-num>
+    <episode-num system="onscreen">S01E662</episode-num>
     <image>https://images.metadata.sky.com/pd-image/965deedf-9cc5-4215-b0e1-d3384fc8b8b3/16-9/640</image>
   </programme>
   <programme start="20261129045000 +0000" stop="20261129060000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Business, Innovation, Science and Trade Questions</title>
     <desc lang="en">Coverage of questions to Jonathan Reynolds on Thursday 26 November. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/af34006f-8f99-4131-af27-f3565101ab46/16-9/640" />
-    <episode-num system="xmltv_ns">0.666.0/1</episode-num>
-    <episode-num system="onscreen">S01E667</episode-num>
+    <episode-num system="xmltv_ns">0.665.0/1</episode-num>
+    <episode-num system="onscreen">S01E666</episode-num>
     <image>https://images.metadata.sky.com/pd-image/af34006f-8f99-4131-af27-f3565101ab46/16-9/640</image>
   </programme>
   <programme start="20261129060000 +0000" stop="20261129103500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Westminster Hall</title>
     <desc lang="en">House of Commons proceedings in Westminster Hall, from Wednesday 25 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a2bf6060-d41f-43dc-af4a-e82a41d2fde4/16-9/640" />
-    <episode-num system="xmltv_ns">0.153.0/1</episode-num>
-    <episode-num system="onscreen">S01E154</episode-num>
+    <episode-num system="xmltv_ns">0.152.0/1</episode-num>
+    <episode-num system="onscreen">S01E153</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a2bf6060-d41f-43dc-af4a-e82a41d2fde4/16-9/640</image>
   </programme>
   <programme start="20261129103500 +0000" stop="20261129115000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Nuclear Test Veterans Statement</title>
     <desc lang="en">Coverage of a statement announcing the creation of an independent panel to investigate the historic claims made by members of the UK military on how nuclear weapons tests harmed their health. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/000b4840-52c8-47e1-9fdb-492f8dc0237e/16-9/640" />
-    <episode-num system="xmltv_ns">0.663.0/1</episode-num>
-    <episode-num system="onscreen">S01E664</episode-num>
+    <episode-num system="xmltv_ns">0.662.0/1</episode-num>
+    <episode-num system="onscreen">S01E663</episode-num>
     <image>https://images.metadata.sky.com/pd-image/000b4840-52c8-47e1-9fdb-492f8dc0237e/16-9/640</image>
   </programme>
   <programme start="20261129115000 +0000" stop="20261129124000 +0000" channel="BBCParliament.uk@HD">
@@ -28750,16 +28748,16 @@
     <title lang="en">Scottish Parliament - Milburn Review Statement</title>
     <desc lang="en">Statement in the Scottish Parliament on supporting young people into the labour market. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6d1ae7c4-4fea-4407-8b63-2f4581ef76cc/16-9/640" />
-    <episode-num system="xmltv_ns">0.203.0/1</episode-num>
-    <episode-num system="onscreen">S01E204</episode-num>
+    <episode-num system="xmltv_ns">0.202.0/1</episode-num>
+    <episode-num system="onscreen">S01E203</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6d1ae7c4-4fea-4407-8b63-2f4581ef76cc/16-9/640</image>
   </programme>
   <programme start="20261129131500 +0000" stop="20261129144000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Timms Review Statement</title>
     <desc lang="en">The statement on the Timms Review, which looked at Personal Independence Payments. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a7f92b5b-9b8c-4c52-8f2b-ef4ff88544b3/16-9/640" />
-    <episode-num system="xmltv_ns">0.660.0/1</episode-num>
-    <episode-num system="onscreen">S01E661</episode-num>
+    <episode-num system="xmltv_ns">0.659.0/1</episode-num>
+    <episode-num system="onscreen">S01E660</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a7f92b5b-9b8c-4c52-8f2b-ef4ff88544b3/16-9/640</image>
   </programme>
   <programme start="20261129144000 +0000" stop="20261129152000 +0000" channel="BBCParliament.uk@HD">
@@ -28798,16 +28796,16 @@
     <title lang="en">Northern Ireland Assembly -...</title>
     <desc lang="en">...Executive Office Questions. Questions in Stormont to the Northern Ireland executive, with the first minister, Michelle O'Neill, on Monday 23 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd35aa7-299c-4dbc-a688-54e17a993111/16-9/640" />
-    <episode-num system="xmltv_ns">0.236.0/1</episode-num>
-    <episode-num system="onscreen">S01E237</episode-num>
+    <episode-num system="xmltv_ns">0.235.0/1</episode-num>
+    <episode-num system="onscreen">S01E236</episode-num>
     <image>https://images.metadata.sky.com/pd-image/dcd35aa7-299c-4dbc-a688-54e17a993111/16-9/640</image>
   </programme>
   <programme start="20261129182500 +0000" stop="20261129210000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Foreign Affairs Committee with Ed Miliband</title>
     <desc lang="en">Foreign Affairs committee on the work of the Foreign, Commonwealth and Development Office. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/66f8f42c-656f-4739-9f8f-177a913beab6/16-9/640" />
-    <episode-num system="xmltv_ns">0.251.0/1</episode-num>
-    <episode-num system="onscreen">S01E252</episode-num>
+    <episode-num system="xmltv_ns">0.250.0/1</episode-num>
+    <episode-num system="onscreen">S01E251</episode-num>
     <image>https://images.metadata.sky.com/pd-image/66f8f42c-656f-4739-9f8f-177a913beab6/16-9/640</image>
   </programme>
   <programme start="20261129210000 +0000" stop="20261129232500 +0000" channel="BBCParliament.uk@HD">
@@ -28822,24 +28820,24 @@
     <title lang="en">Transport Committee Statement on Heathrow</title>
     <desc lang="en">Coverage of the Transport select committee statement in the House of Commons on the plans for the third runway at Heathrow, from Thursday 26 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e8d04213-cc9a-4197-b5f0-079423b22688/16-9/640" />
-    <episode-num system="xmltv_ns">0.672.0/1</episode-num>
-    <episode-num system="onscreen">S01E673</episode-num>
+    <episode-num system="xmltv_ns">0.671.0/1</episode-num>
+    <episode-num system="onscreen">S01E672</episode-num>
     <image>https://images.metadata.sky.com/pd-image/e8d04213-cc9a-4197-b5f0-079423b22688/16-9/640</image>
   </programme>
   <programme start="20261129235000 +0000" stop="20261130011500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Timms Review Statement</title>
     <desc lang="en">The statement on the Timms Review, which looked at Personal Independence Payments. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a7f92b5b-9b8c-4c52-8f2b-ef4ff88544b3/16-9/640" />
-    <episode-num system="xmltv_ns">0.660.0/1</episode-num>
-    <episode-num system="onscreen">S01E661</episode-num>
+    <episode-num system="xmltv_ns">0.659.0/1</episode-num>
+    <episode-num system="onscreen">S01E660</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a7f92b5b-9b8c-4c52-8f2b-ef4ff88544b3/16-9/640</image>
   </programme>
   <programme start="20261130011500 +0000" stop="20261130023500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Civil Service Pensions Urgent Question</title>
     <desc lang="en">Coverage of an urgent question in the House of Commons, tabled by Reform MP Richard Tice, on civil service pensions, on Tuesday 24 November. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5bd27e55-dcc4-4a18-952d-07d78561f483/16-9/640" />
-    <episode-num system="xmltv_ns">0.657.0/1</episode-num>
-    <episode-num system="onscreen">S01E658</episode-num>
+    <episode-num system="xmltv_ns">0.656.0/1</episode-num>
+    <episode-num system="onscreen">S01E657</episode-num>
     <image>https://images.metadata.sky.com/pd-image/5bd27e55-dcc4-4a18-952d-07d78561f483/16-9/640</image>
   </programme>
   <programme start="20261130023500 +0000" stop="20261130031500 +0000" channel="BBCParliament.uk@HD">
@@ -28878,16 +28876,16 @@
     <title lang="en">Westminster Hall</title>
     <desc lang="en">House of Commons proceedings in Westminster Hall including debates on access to stroke services in remote areas and on Islamophobia Awareness Month, from Thursday 26 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/33bd00cc-f55e-4c1b-832a-189a91f9eeac/16-9/640" />
-    <episode-num system="xmltv_ns">0.154.0/1</episode-num>
-    <episode-num system="onscreen">S01E155</episode-num>
+    <episode-num system="xmltv_ns">0.153.0/1</episode-num>
+    <episode-num system="onscreen">S01E154</episode-num>
     <image>https://images.metadata.sky.com/pd-image/33bd00cc-f55e-4c1b-832a-189a91f9eeac/16-9/640</image>
   </programme>
   <programme start="20261130081500 +0000" stop="20261130090000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Northern Ireland Assembly -...</title>
     <desc lang="en">...Executive Office Questions. Questions in Stormont to the Northern Ireland executive, with the first minister, Michelle O'Neill, on Monday 23 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd35aa7-299c-4dbc-a688-54e17a993111/16-9/640" />
-    <episode-num system="xmltv_ns">0.236.0/1</episode-num>
-    <episode-num system="onscreen">S01E237</episode-num>
+    <episode-num system="xmltv_ns">0.235.0/1</episode-num>
+    <episode-num system="onscreen">S01E236</episode-num>
     <image>https://images.metadata.sky.com/pd-image/dcd35aa7-299c-4dbc-a688-54e17a993111/16-9/640</image>
   </programme>
   <programme start="20261130090000 +0000" stop="20261130100500 +0000" channel="BBCParliament.uk@HD">
@@ -28926,40 +28924,40 @@
     <title lang="en">Live Northern Ireland Assembly</title>
     <desc lang="en">Coverage of proceedings in the Northern Ireland Assembly including members' statements, on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/06eda243-4b4d-46b4-9301-02beacae8d50/16-9/640" />
-    <episode-num system="xmltv_ns">0.238.0/1</episode-num>
-    <episode-num system="onscreen">S01E239</episode-num>
+    <episode-num system="xmltv_ns">0.237.0/1</episode-num>
+    <episode-num system="onscreen">S01E238</episode-num>
     <image>https://images.metadata.sky.com/pd-image/06eda243-4b4d-46b4-9301-02beacae8d50/16-9/640</image>
   </programme>
   <programme start="20261130140000 +0000" stop="20261130143000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Northern Ireland Assembly - Education Questions</title>
     <desc lang="en">Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640" />
-    <episode-num system="xmltv_ns">0.239.0/1</episode-num>
-    <episode-num system="onscreen">S01E240</episode-num>
+    <episode-num system="xmltv_ns">0.238.0/1</episode-num>
+    <episode-num system="onscreen">S01E239</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640</image>
   </programme>
   <programme start="20261130143000 +0000" stop="20261130153000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Defence Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Wes Streeting, the defence secretary, and his team of ministers on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1443dc1a-98c3-40b4-a595-3ac38b10f7d2/16-9/640" />
-    <episode-num system="xmltv_ns">0.678.0/1</episode-num>
-    <episode-num system="onscreen">S01E679</episode-num>
+    <episode-num system="xmltv_ns">0.677.0/1</episode-num>
+    <episode-num system="onscreen">S01E678</episode-num>
     <image>https://images.metadata.sky.com/pd-image/1443dc1a-98c3-40b4-a595-3ac38b10f7d2/16-9/640</image>
   </programme>
   <programme start="20261130153000 +0000" stop="20261130223000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live House of Commons</title>
     <desc lang="en">Coverage of the day's proceedings in the House of Commons including the first day of debate on the committee stage of the Finance Bill, on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d1015354-a004-4e4a-9e66-0b5a84dd6c80/16-9/640" />
-    <episode-num system="xmltv_ns">0.673.0/1</episode-num>
-    <episode-num system="onscreen">S01E674</episode-num>
+    <episode-num system="xmltv_ns">0.672.0/1</episode-num>
+    <episode-num system="onscreen">S01E673</episode-num>
     <image>https://images.metadata.sky.com/pd-image/d1015354-a004-4e4a-9e66-0b5a84dd6c80/16-9/640</image>
   </programme>
   <programme start="20261130223000 +0000" stop="20261130231500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Northern Ireland Assembly - Education Questions</title>
     <desc lang="en">Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640" />
-    <episode-num system="xmltv_ns">0.239.0/1</episode-num>
-    <episode-num system="onscreen">S01E240</episode-num>
+    <episode-num system="xmltv_ns">0.238.0/1</episode-num>
+    <episode-num system="onscreen">S01E239</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640</image>
   </programme>
   <programme start="20261130231500 +0000" stop="20261201000000 +0000" channel="BBCParliament.uk@HD">
@@ -28974,56 +28972,56 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords including the fourth day of debate on the committee stage of the Representation of the People Bill, on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/855fec7b-4a6d-49e3-93f3-307d5829a379/16-9/640" />
-    <episode-num system="xmltv_ns">0.821.0/1</episode-num>
-    <episode-num system="onscreen">S01E822</episode-num>
+    <episode-num system="xmltv_ns">0.820.0/1</episode-num>
+    <episode-num system="onscreen">S01E821</episode-num>
     <image>https://images.metadata.sky.com/pd-image/855fec7b-4a6d-49e3-93f3-307d5829a379/16-9/640</image>
   </programme>
   <programme start="20261201070000 +0000" stop="20261201080000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Defence Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Wes Streeting, the defence secretary, and his team of ministers on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1443dc1a-98c3-40b4-a595-3ac38b10f7d2/16-9/640" />
-    <episode-num system="xmltv_ns">0.678.0/1</episode-num>
-    <episode-num system="onscreen">S01E679</episode-num>
+    <episode-num system="xmltv_ns">0.677.0/1</episode-num>
+    <episode-num system="onscreen">S01E678</episode-num>
     <image>https://images.metadata.sky.com/pd-image/1443dc1a-98c3-40b4-a595-3ac38b10f7d2/16-9/640</image>
   </programme>
   <programme start="20261201080000 +0000" stop="20261201103000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Commons</title>
     <desc lang="en">Highlights of proceedings in the House of Commons from Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/580d6fb3-17c8-4e15-a0d7-d8d6fa9a8257/16-9/640" />
-    <episode-num system="xmltv_ns">0.683.0/1</episode-num>
-    <episode-num system="onscreen">S01E684</episode-num>
+    <episode-num system="xmltv_ns">0.682.0/1</episode-num>
+    <episode-num system="onscreen">S01E683</episode-num>
     <image>https://images.metadata.sky.com/pd-image/580d6fb3-17c8-4e15-a0d7-d8d6fa9a8257/16-9/640</image>
   </programme>
   <programme start="20261201103000 +0000" stop="20261201113000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Defence Committee on UK Defence in the Gulf</title>
     <desc lang="en">Coverage of the Defence select committee session on UK defence in the Gulf, on Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e93f0f28-1f1a-453b-a595-95701d9c6b1c/16-9/640" />
-    <episode-num system="xmltv_ns">0.253.0/1</episode-num>
-    <episode-num system="onscreen">S01E254</episode-num>
+    <episode-num system="xmltv_ns">0.252.0/1</episode-num>
+    <episode-num system="onscreen">S01E253</episode-num>
     <image>https://images.metadata.sky.com/pd-image/e93f0f28-1f1a-453b-a595-95701d9c6b1c/16-9/640</image>
   </programme>
   <programme start="20261201113000 +0000" stop="20261201123000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Foreign, Commonwealth and...</title>
     <desc lang="en">...Development Office Questions. Coverage of questions in the House of Commons to Ed Miliband, the foreign secretary, and his team of ministers on Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/82a64a78-0491-428b-8aa0-30a0b740dc40/16-9/640" />
-    <episode-num system="xmltv_ns">0.684.0/1</episode-num>
-    <episode-num system="onscreen">S01E685</episode-num>
+    <episode-num system="xmltv_ns">0.683.0/1</episode-num>
+    <episode-num system="onscreen">S01E684</episode-num>
     <image>https://images.metadata.sky.com/pd-image/82a64a78-0491-428b-8aa0-30a0b740dc40/16-9/640</image>
   </programme>
   <programme start="20261201123000 +0000" stop="20261201193000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live House of Commons</title>
     <desc lang="en">Coverage of the day's proceedings in the House of Commons on Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f1784016-ccfb-4c35-9e8c-102a585aa8ea/16-9/640" />
-    <episode-num system="xmltv_ns">0.679.0/1</episode-num>
-    <episode-num system="onscreen">S01E680</episode-num>
+    <episode-num system="xmltv_ns">0.678.0/1</episode-num>
+    <episode-num system="onscreen">S01E679</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f1784016-ccfb-4c35-9e8c-102a585aa8ea/16-9/640</image>
   </programme>
   <programme start="20261201193000 +0000" stop="20261201220000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live House of Lords</title>
     <desc lang="en">Coverage of proceedings in the House of Lords on Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/92caf9e5-1c31-429b-b9b5-ed0906409252/16-9/640" />
-    <episode-num system="xmltv_ns">0.827.0/1</episode-num>
-    <episode-num system="onscreen">S01E828</episode-num>
+    <episode-num system="xmltv_ns">0.826.0/1</episode-num>
+    <episode-num system="onscreen">S01E827</episode-num>
     <image>https://images.metadata.sky.com/pd-image/92caf9e5-1c31-429b-b9b5-ed0906409252/16-9/640</image>
   </programme>
   <programme start="20261201220000 +0000" stop="20261201230000 +0000" channel="BBCParliament.uk@HD">
@@ -29054,40 +29052,40 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords on Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ffaea1b7-8912-4f2d-8c04-87dab4e0e39c/16-9/640" />
-    <episode-num system="xmltv_ns">0.828.0/1</episode-num>
-    <episode-num system="onscreen">S01E829</episode-num>
+    <episode-num system="xmltv_ns">0.827.0/1</episode-num>
+    <episode-num system="onscreen">S01E828</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ffaea1b7-8912-4f2d-8c04-87dab4e0e39c/16-9/640</image>
   </programme>
   <programme start="20261202070000 +0000" stop="20261202080000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Foreign, Commonwealth and...</title>
     <desc lang="en">...Development Office Questions. Coverage of questions in the House of Commons to Ed Miliband, the foreign secretary, and his team of ministers on Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/82a64a78-0491-428b-8aa0-30a0b740dc40/16-9/640" />
-    <episode-num system="xmltv_ns">0.684.0/1</episode-num>
-    <episode-num system="onscreen">S01E685</episode-num>
+    <episode-num system="xmltv_ns">0.683.0/1</episode-num>
+    <episode-num system="onscreen">S01E684</episode-num>
     <image>https://images.metadata.sky.com/pd-image/82a64a78-0491-428b-8aa0-30a0b740dc40/16-9/640</image>
   </programme>
   <programme start="20261202080000 +0000" stop="20261202093000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Commons</title>
     <desc lang="en">Highlights of proceedings in the House of Commons from Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ce3ace1-166a-4bba-a9f6-6eadabf8dfbb/16-9/640" />
-    <episode-num system="xmltv_ns">0.685.0/1</episode-num>
-    <episode-num system="onscreen">S01E686</episode-num>
+    <episode-num system="xmltv_ns">0.684.0/1</episode-num>
+    <episode-num system="onscreen">S01E685</episode-num>
     <image>https://images.metadata.sky.com/pd-image/4ce3ace1-166a-4bba-a9f6-6eadabf8dfbb/16-9/640</image>
   </programme>
   <programme start="20261202093000 +0000" stop="20261202113000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Work and Pensions...</title>
     <desc lang="en">...Committee on the Milburn Review. Coverage of the Work and Pensions select committee session on the Milburn review on young people and work, on Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb7ff845-9149-433a-a7f8-c4d5fdc83ea7/16-9/640" />
-    <episode-num system="xmltv_ns">0.254.0/1</episode-num>
-    <episode-num system="onscreen">S01E255</episode-num>
+    <episode-num system="xmltv_ns">0.253.0/1</episode-num>
+    <episode-num system="onscreen">S01E254</episode-num>
     <image>https://images.metadata.sky.com/pd-image/cb7ff845-9149-433a-a7f8-c4d5fdc83ea7/16-9/640</image>
   </programme>
   <programme start="20261202113000 +0000" stop="20261202120000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Scotland Office Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Douglas Alexander, the Scottish secretary, and his team of ministers on Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/838e4403-e616-4fc9-9ed4-5a365b373cda/16-9/640" />
-    <episode-num system="xmltv_ns">0.690.0/1</episode-num>
-    <episode-num system="onscreen">S01E691</episode-num>
+    <episode-num system="xmltv_ns">0.689.0/1</episode-num>
+    <episode-num system="onscreen">S01E690</episode-num>
     <image>https://images.metadata.sky.com/pd-image/838e4403-e616-4fc9-9ed4-5a365b373cda/16-9/640</image>
   </programme>
   <programme start="20261202120000 +0000" stop="20261202123500 +0000" channel="BBCParliament.uk@HD">
@@ -29102,16 +29100,16 @@
     <title lang="en">Live House of Commons</title>
     <desc lang="en">Coverage of the day's proceedings in the House of Commons on Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0037fb79-2edc-4814-bade-3746417a0ecc/16-9/640" />
-    <episode-num system="xmltv_ns">0.686.0/1</episode-num>
-    <episode-num system="onscreen">S01E687</episode-num>
+    <episode-num system="xmltv_ns">0.685.0/1</episode-num>
+    <episode-num system="onscreen">S01E686</episode-num>
     <image>https://images.metadata.sky.com/pd-image/0037fb79-2edc-4814-bade-3746417a0ecc/16-9/640</image>
   </programme>
   <programme start="20261202193000 +0000" stop="20261202220000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live House of Lords</title>
     <desc lang="en">Coverage of proceedings in the House of Lords including the debate on the second reading of the Northern Ireland Troubles Bill, on Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e1c54d53-7348-4222-a594-05c8b997d830/16-9/640" />
-    <episode-num system="xmltv_ns">0.834.0/1</episode-num>
-    <episode-num system="onscreen">S01E835</episode-num>
+    <episode-num system="xmltv_ns">0.833.0/1</episode-num>
+    <episode-num system="onscreen">S01E834</episode-num>
     <image>https://images.metadata.sky.com/pd-image/e1c54d53-7348-4222-a594-05c8b997d830/16-9/640</image>
   </programme>
   <programme start="20261202220000 +0000" stop="20261202223500 +0000" channel="BBCParliament.uk@HD">
@@ -29134,16 +29132,16 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords including the debate on the second reading of the Northern Ireland Troubles Bill, on Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a7a56543-7339-4b0d-bcb0-f41ff1ed0464/16-9/640" />
-    <episode-num system="xmltv_ns">0.835.0/1</episode-num>
-    <episode-num system="onscreen">S01E836</episode-num>
+    <episode-num system="xmltv_ns">0.834.0/1</episode-num>
+    <episode-num system="onscreen">S01E835</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a7a56543-7339-4b0d-bcb0-f41ff1ed0464/16-9/640</image>
   </programme>
   <programme start="20261203070000 +0000" stop="20261203073000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Scotland Office Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Douglas Alexander, the Scottish secretary, and his team of ministers on Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/838e4403-e616-4fc9-9ed4-5a365b373cda/16-9/640" />
-    <episode-num system="xmltv_ns">0.690.0/1</episode-num>
-    <episode-num system="onscreen">S01E691</episode-num>
+    <episode-num system="xmltv_ns">0.689.0/1</episode-num>
+    <episode-num system="onscreen">S01E690</episode-num>
     <image>https://images.metadata.sky.com/pd-image/838e4403-e616-4fc9-9ed4-5a365b373cda/16-9/640</image>
   </programme>
   <programme start="20261203073000 +0000" stop="20261203080500 +0000" channel="BBCParliament.uk@HD">
@@ -29158,40 +29156,40 @@
     <title lang="en">House of Commons</title>
     <desc lang="en">Highlights of proceedings in the House of Commons from Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/551d736f-c8bc-41c1-80d3-fbf8884e5bfb/16-9/640" />
-    <episode-num system="xmltv_ns">0.691.0/1</episode-num>
-    <episode-num system="onscreen">S01E692</episode-num>
+    <episode-num system="xmltv_ns">0.690.0/1</episode-num>
+    <episode-num system="onscreen">S01E691</episode-num>
     <image>https://images.metadata.sky.com/pd-image/551d736f-c8bc-41c1-80d3-fbf8884e5bfb/16-9/640</image>
   </programme>
   <programme start="20261203093000 +0000" stop="20261203101000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Environment, Food and Rural Affairs Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Angela Eagle, the environment, food and rural affairs secretary, and her team of ministers on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4b49fa6d-d95d-4fd1-959a-8ea236873fc5/16-9/640" />
-    <episode-num system="xmltv_ns">0.698.0/1</episode-num>
-    <episode-num system="onscreen">S01E699</episode-num>
+    <episode-num system="xmltv_ns">0.697.0/1</episode-num>
+    <episode-num system="onscreen">S01E698</episode-num>
     <image>https://images.metadata.sky.com/pd-image/4b49fa6d-d95d-4fd1-959a-8ea236873fc5/16-9/640</image>
   </programme>
   <programme start="20261203101000 +0000" stop="20261203103000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Commissioners Questions</title>
     <desc lang="en">Coverage of Commissioners Questions in the House of Commons, on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/90184466-7bd7-47df-a1b8-c847176391b5/16-9/640" />
-    <episode-num system="xmltv_ns">0.696.0/1</episode-num>
-    <episode-num system="onscreen">S01E697</episode-num>
+    <episode-num system="xmltv_ns">0.695.0/1</episode-num>
+    <episode-num system="onscreen">S01E696</episode-num>
     <image>https://images.metadata.sky.com/pd-image/90184466-7bd7-47df-a1b8-c847176391b5/16-9/640</image>
   </programme>
   <programme start="20261203103000 +0000" stop="20261203113000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live Commons Business Questions</title>
     <desc lang="en">Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/16-9/640" />
-    <episode-num system="xmltv_ns">0.697.0/1</episode-num>
-    <episode-num system="onscreen">S01E698</episode-num>
+    <episode-num system="xmltv_ns">0.696.0/1</episode-num>
+    <episode-num system="onscreen">S01E697</episode-num>
     <image>https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/16-9/640</image>
   </programme>
   <programme start="20261203113000 +0000" stop="20261203173000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live House of Commons</title>
     <desc lang="en">Coverage of the day's proceedings in the House of Commons including the debate on the second reading of the Energy Independence Bill, on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c159efc7-fbab-4fb0-b5d8-65c8e24fb075/16-9/640" />
-    <episode-num system="xmltv_ns">0.693.0/1</episode-num>
-    <episode-num system="onscreen">S01E694</episode-num>
+    <episode-num system="xmltv_ns">0.692.0/1</episode-num>
+    <episode-num system="onscreen">S01E693</episode-num>
     <image>https://images.metadata.sky.com/pd-image/c159efc7-fbab-4fb0-b5d8-65c8e24fb075/16-9/640</image>
   </programme>
   <programme start="20261203173000 +0000" stop="20261203180000 +0000" channel="BBCParliament.uk@HD">
@@ -29214,88 +29212,88 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7432cf66-d90e-474d-9454-c576128664ae/16-9/640" />
-    <episode-num system="xmltv_ns">0.841.0/1</episode-num>
-    <episode-num system="onscreen">S01E842</episode-num>
+    <episode-num system="xmltv_ns">0.840.0/1</episode-num>
+    <episode-num system="onscreen">S01E841</episode-num>
     <image>https://images.metadata.sky.com/pd-image/7432cf66-d90e-474d-9454-c576128664ae/16-9/640</image>
   </programme>
   <programme start="20261204020000 +0000" stop="20261204024000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Environment, Food and Rural Affairs Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Angela Eagle, the environment, food and rural affairs secretary, and her team of ministers on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4b49fa6d-d95d-4fd1-959a-8ea236873fc5/16-9/640" />
-    <episode-num system="xmltv_ns">0.698.0/1</episode-num>
-    <episode-num system="onscreen">S01E699</episode-num>
+    <episode-num system="xmltv_ns">0.697.0/1</episode-num>
+    <episode-num system="onscreen">S01E698</episode-num>
     <image>https://images.metadata.sky.com/pd-image/4b49fa6d-d95d-4fd1-959a-8ea236873fc5/16-9/640</image>
   </programme>
   <programme start="20261204024000 +0000" stop="20261204030000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Commissioners Questions</title>
     <desc lang="en">Coverage of Commissioners Questions in the House of Commons, on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/90184466-7bd7-47df-a1b8-c847176391b5/16-9/640" />
-    <episode-num system="xmltv_ns">0.696.0/1</episode-num>
-    <episode-num system="onscreen">S01E697</episode-num>
+    <episode-num system="xmltv_ns">0.695.0/1</episode-num>
+    <episode-num system="onscreen">S01E696</episode-num>
     <image>https://images.metadata.sky.com/pd-image/90184466-7bd7-47df-a1b8-c847176391b5/16-9/640</image>
   </programme>
   <programme start="20261204030000 +0000" stop="20261204040000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Commons Business Questions</title>
     <desc lang="en">Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/16-9/640" />
-    <episode-num system="xmltv_ns">0.697.0/1</episode-num>
-    <episode-num system="onscreen">S01E698</episode-num>
+    <episode-num system="xmltv_ns">0.696.0/1</episode-num>
+    <episode-num system="onscreen">S01E697</episode-num>
     <image>https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/16-9/640</image>
   </programme>
   <programme start="20261204040000 +0000" stop="20261204063000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Commons</title>
     <desc lang="en">Highlights of proceedings in the House of Commons from Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7764b23c-4daf-4cdd-803a-140c2cca5e06/16-9/640" />
-    <episode-num system="xmltv_ns">0.692.0/1</episode-num>
-    <episode-num system="onscreen">S01E693</episode-num>
+    <episode-num system="xmltv_ns">0.691.0/1</episode-num>
+    <episode-num system="onscreen">S01E692</episode-num>
     <image>https://images.metadata.sky.com/pd-image/7764b23c-4daf-4cdd-803a-140c2cca5e06/16-9/640</image>
   </programme>
   <programme start="20261204063000 +0000" stop="20261204093000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Westminster Hall</title>
     <desc lang="en">House of Commons proceedings in Westminster Hall, from Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7c53989b-b478-4de6-a88a-68d82e1bcd7e/16-9/640" />
-    <episode-num system="xmltv_ns">0.155.0/1</episode-num>
-    <episode-num system="onscreen">S01E156</episode-num>
+    <episode-num system="xmltv_ns">0.154.0/1</episode-num>
+    <episode-num system="onscreen">S01E155</episode-num>
     <image>https://images.metadata.sky.com/pd-image/7c53989b-b478-4de6-a88a-68d82e1bcd7e/16-9/640</image>
   </programme>
   <programme start="20261204093000 +0000" stop="20261204150000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live House of Commons</title>
     <desc lang="en">Coverage of the day's proceedings in the House of Commons on Friday 4 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5ed57d18-66a7-4a54-9b13-af1e572ecca7/16-9/640" />
-    <episode-num system="xmltv_ns">0.699.0/1</episode-num>
-    <episode-num system="onscreen">S01E700</episode-num>
+    <episode-num system="xmltv_ns">0.698.0/1</episode-num>
+    <episode-num system="onscreen">S01E699</episode-num>
     <image>https://images.metadata.sky.com/pd-image/5ed57d18-66a7-4a54-9b13-af1e572ecca7/16-9/640</image>
   </programme>
   <programme start="20261204150000 +0000" stop="20261204170000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords - Contribution...</title>
     <desc lang="en">...of Children and Young People, Part 1. Coverage of the debate on the contribution of children and young people to society. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6722953f-d554-4355-b47b-41155ae7c13c/16-9/640" />
-    <episode-num system="xmltv_ns">0.850.0/1</episode-num>
-    <episode-num system="onscreen">S01E851</episode-num>
+    <episode-num system="xmltv_ns">0.849.0/1</episode-num>
+    <episode-num system="onscreen">S01E850</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6722953f-d554-4355-b47b-41155ae7c13c/16-9/640</image>
   </programme>
   <programme start="20261204170000 +0000" stop="20261204190000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords - Contribution...</title>
     <desc lang="en">...of Children and Young People, Part 2. Coverage of the debate on the contribution of children and young people to society. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6722953f-d554-4355-b47b-41155ae7c13c/16-9/640" />
-    <episode-num system="xmltv_ns">0.850.0/1</episode-num>
-    <episode-num system="onscreen">S01E851</episode-num>
+    <episode-num system="xmltv_ns">0.849.0/1</episode-num>
+    <episode-num system="onscreen">S01E850</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6722953f-d554-4355-b47b-41155ae7c13c/16-9/640</image>
   </programme>
   <programme start="20261204190000 +0000" stop="20261204200000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords - Contribution...</title>
     <desc lang="en">...of Children and Young People, Part 3. Coverage of the debate on the contribution of children and young people to society. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6722953f-d554-4355-b47b-41155ae7c13c/16-9/640" />
-    <episode-num system="xmltv_ns">0.850.0/1</episode-num>
-    <episode-num system="onscreen">S01E851</episode-num>
+    <episode-num system="xmltv_ns">0.849.0/1</episode-num>
+    <episode-num system="onscreen">S01E850</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6722953f-d554-4355-b47b-41155ae7c13c/16-9/640</image>
   </programme>
   <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Select Committees</title>
     <desc lang="en">Recorded coverage of select committee proceedings. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6adb7ac8-1cda-48bb-8630-ddc77e0b28b8/16-9/640" />
-    <episode-num system="xmltv_ns">0.255.0/1</episode-num>
-    <episode-num system="onscreen">S01E256</episode-num>
+    <episode-num system="xmltv_ns">0.254.0/1</episode-num>
+    <episode-num system="onscreen">S01E255</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6adb7ac8-1cda-48bb-8630-ddc77e0b28b8/16-9/640</image>
   </programme>
   <programme start="20261204210000 +0000" stop="20261204213000 +0000" channel="BBCParliament.uk@HD">
@@ -29318,8 +29316,8 @@
     <title lang="en">Scottish Parliament</title>
     <desc lang="en">Highlights from the Scottish Parliament. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6c1a70ba-6710-4993-9653-60b2beca1a4d/16-9/640" />
-    <episode-num system="xmltv_ns">0.206.0/1</episode-num>
-    <episode-num system="onscreen">S01E207</episode-num>
+    <episode-num system="xmltv_ns">0.205.0/1</episode-num>
+    <episode-num system="onscreen">S01E206</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6c1a70ba-6710-4993-9653-60b2beca1a4d/16-9/640</image>
   </programme>
   <programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="BBCParliament.uk@HD">
@@ -29342,24 +29340,24 @@
     <title lang="en">Northern Ireland Assembly - Education Questions</title>
     <desc lang="en">Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640" />
-    <episode-num system="xmltv_ns">0.239.0/1</episode-num>
-    <episode-num system="onscreen">S01E240</episode-num>
+    <episode-num system="xmltv_ns">0.238.0/1</episode-num>
+    <episode-num system="onscreen">S01E239</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640</image>
   </programme>
   <programme start="20261205051500 +0000" stop="20261205060000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Northern Ireland Assembly</title>
     <desc lang="en">Highlights from the Northern Ireland Assembly. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6f182e80-b3e5-44e3-878a-f4563c537776/16-9/640" />
-    <episode-num system="xmltv_ns">0.240.0/1</episode-num>
-    <episode-num system="onscreen">S01E241</episode-num>
+    <episode-num system="xmltv_ns">0.239.0/1</episode-num>
+    <episode-num system="onscreen">S01E240</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6f182e80-b3e5-44e3-878a-f4563c537776/16-9/640</image>
   </programme>
   <programme start="20261205060000 +0000" stop="20261205110000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Westminster Hall</title>
     <desc lang="en">House of Commons proceedings in Westminster Hall, including a debate on nursing staff, from Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fe618613-8ede-4e22-812d-d927900eff95/16-9/640" />
-    <episode-num system="xmltv_ns">0.156.0/1</episode-num>
-    <episode-num system="onscreen">S01E157</episode-num>
+    <episode-num system="xmltv_ns">0.155.0/1</episode-num>
+    <episode-num system="onscreen">S01E156</episode-num>
     <image>https://images.metadata.sky.com/pd-image/fe618613-8ede-4e22-812d-d927900eff95/16-9/640</image>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205113500 +0000" channel="BBCParliament.uk@HD">
@@ -29398,32 +29396,32 @@
     <title lang="en">Northern Ireland Assembly - Education Questions</title>
     <desc lang="en">Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640" />
-    <episode-num system="xmltv_ns">0.239.0/1</episode-num>
-    <episode-num system="onscreen">S01E240</episode-num>
+    <episode-num system="xmltv_ns">0.238.0/1</episode-num>
+    <episode-num system="onscreen">S01E239</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640</image>
   </programme>
   <programme start="20261205142000 +0000" stop="20261205150500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Commons</title>
     <desc lang="en">Coverage of a statement in the House of Commons. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/657265ea-aecd-4193-b797-a92050662281/16-9/640" />
-    <episode-num system="xmltv_ns">0.700.0/1</episode-num>
-    <episode-num system="onscreen">S01E701</episode-num>
+    <episode-num system="xmltv_ns">0.699.0/1</episode-num>
+    <episode-num system="onscreen">S01E700</episode-num>
     <image>https://images.metadata.sky.com/pd-image/657265ea-aecd-4193-b797-a92050662281/16-9/640</image>
   </programme>
   <programme start="20261205150500 +0000" stop="20261205155000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords</title>
     <desc lang="en">Coverage of a debate in the House of Lords. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3a083c34-90cc-4ce6-a5c2-ba464bb083ad/16-9/640" />
-    <episode-num system="xmltv_ns">0.851.0/1</episode-num>
-    <episode-num system="onscreen">S01E852</episode-num>
+    <episode-num system="xmltv_ns">0.850.0/1</episode-num>
+    <episode-num system="onscreen">S01E851</episode-num>
     <image>https://images.metadata.sky.com/pd-image/3a083c34-90cc-4ce6-a5c2-ba464bb083ad/16-9/640</image>
   </programme>
   <programme start="20261205155000 +0000" stop="20261205163500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Scottish Parliament</title>
     <desc lang="en">Coverage of a statement in the Scottish Parliament. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4f79ba3b-c1ff-4a1c-85dd-d1765a2ebacb/16-9/640" />
-    <episode-num system="xmltv_ns">0.207.0/1</episode-num>
-    <episode-num system="onscreen">S01E208</episode-num>
+    <episode-num system="xmltv_ns">0.206.0/1</episode-num>
+    <episode-num system="onscreen">S01E207</episode-num>
     <image>https://images.metadata.sky.com/pd-image/4f79ba3b-c1ff-4a1c-85dd-d1765a2ebacb/16-9/640</image>
   </programme>
   <programme start="20261205163500 +0000" stop="20261205171500 +0000" channel="BBCParliament.uk@HD">
@@ -29438,16 +29436,16 @@
     <title lang="en">Northern Ireland Assembly</title>
     <desc lang="en">Coverage of a statement in the Northern Ireland Assembly. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/34a7d9fc-b728-48da-a615-0cd822ed0bb8/16-9/640" />
-    <episode-num system="xmltv_ns">0.241.0/1</episode-num>
-    <episode-num system="onscreen">S01E242</episode-num>
+    <episode-num system="xmltv_ns">0.240.0/1</episode-num>
+    <episode-num system="onscreen">S01E241</episode-num>
     <image>https://images.metadata.sky.com/pd-image/34a7d9fc-b728-48da-a615-0cd822ed0bb8/16-9/640</image>
   </programme>
   <programme start="20261205180000 +0000" stop="20261205235500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Select Committees</title>
     <desc lang="en">Recorded coverage of select committee proceedings. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5384d3a3-4487-4c40-81ca-8d012dcefbfb/16-9/640" />
-    <episode-num system="xmltv_ns">0.256.0/1</episode-num>
-    <episode-num system="onscreen">S01E257</episode-num>
+    <episode-num system="xmltv_ns">0.255.0/1</episode-num>
+    <episode-num system="onscreen">S01E256</episode-num>
     <image>https://images.metadata.sky.com/pd-image/5384d3a3-4487-4c40-81ca-8d012dcefbfb/16-9/640</image>
   </programme>
   <programme start="20261205235500 +0000" stop="20261206003000 +0000" channel="BBCParliament.uk@HD">
@@ -29958,8 +29956,8 @@
     <title lang="en">Sportscene: Premiership Highlights</title>
     <desc lang="en">Highlights from the day's fixtures in the Scottish Premiership, including Aberdeen v Dundee United, Celtic v St Johnstone, Dundee v Falkirk, Motherwell v Kilmarnock and St Mirren v Hearts. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bebdbef5-8c81-4df9-989a-4a53d6999030/16-9/640" />
-    <episode-num system="xmltv_ns">0.19.0/1</episode-num>
-    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.18.0/1</episode-num>
+    <episode-num system="onscreen">S01E19</episode-num>
     <image>https://images.metadata.sky.com/pd-image/bebdbef5-8c81-4df9-989a-4a53d6999030/16-9/640</image>
   </programme>
   <programme start="20261205203000 +0000" stop="20261205213000 +0000" channel="BBCScotland.uk@HD">
@@ -30913,8 +30911,8 @@
     <title lang="en">Snooker: UK Championship Extra 2026</title>
     <desc lang="en">Highlights from day 1 of the 2026 UK Snooker Championship. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/722264db-e516-41c8-8342-3c2f8a884a98/16-9/640" />
-    <episode-num system="xmltv_ns">0.28.0/1</episode-num>
-    <episode-num system="onscreen">S01E29</episode-num>
+    <episode-num system="xmltv_ns">0.24.0/1</episode-num>
+    <episode-num system="onscreen">S01E25</episode-num>
     <image>https://images.metadata.sky.com/pd-image/722264db-e516-41c8-8342-3c2f8a884a98/16-9/640</image>
   </programme>
   <programme start="20261129024500 +0000" stop="20261129034500 +0000" channel="BBCTwo.uk@HD">
@@ -30981,7 +30979,7 @@
     <icon src="https://images.metadata.sky.com/pd-image/10295ee1-abb2-4e49-8c7c-ffd345b733d4/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/10295ee1-abb2-4e49-8c7c-ffd345b733d4/16-9/640</image>
   </programme>
-  <programme start="20261129130000 +0000" stop="20261129180000 +0000" channel="BBCTwo.uk@HD">
+  <programme start="20261129130000 +0000" stop="20261129181500 +0000" channel="BBCTwo.uk@HD">
     <title lang="en">Snooker: UK Championship 2026</title>
     <desc lang="en">Live coverage from day 2 of the 2026 UK Snooker Championship. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e770d41d-e7c8-4aa3-97ce-62abb343e169/16-9/640" />
@@ -30989,13 +30987,13 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://images.metadata.sky.com/pd-image/e770d41d-e7c8-4aa3-97ce-62abb343e169/16-9/640</image>
   </programme>
-  <programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="BBCTwo.uk@HD">
-    <title lang="en">Celebrity Race Across the World</title>
-    <desc lang="en">5/6. In the penultimate leg, the teams descend on the checkpoint in the dead of night. [S,AD] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/acab469b-4314-4cdb-b0cc-c7e0a5716e66/16-9/640" />
-    <episode-num system="xmltv_ns">3.4.0/1</episode-num>
-    <episode-num system="onscreen">S04E05</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/acab469b-4314-4cdb-b0cc-c7e0a5716e66/16-9/640</image>
+  <programme start="20261129181500 +0000" stop="20261129190000 +0000" channel="BBCTwo.uk@HD">
+    <title lang="en">Forest Elephants</title>
+    <desc lang="en">14/14. Documentary about Central Africa's forest elephants, as new acoustic research sheds light on their social lives and unique vocalisations. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6e3d50ee-3a1f-4596-a6d5-4d1bcfe207a5/16-9/640" />
+    <episode-num system="xmltv_ns">2009.13.0/1</episode-num>
+    <episode-num system="onscreen">S2010E14</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/6e3d50ee-3a1f-4596-a6d5-4d1bcfe207a5/16-9/640</image>
   </programme>
   <programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="BBCTwo.uk@HD">
     <title lang="en">Why Sinkholes Collapse</title>
@@ -31039,8 +31037,8 @@
     <title lang="en">Snooker: UK Championship Extra 2026</title>
     <desc lang="en">Highlights from day 2 of the 2026 UK Snooker Championship. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a6a1c007-ccb2-4b8b-b9b9-98c9c34611a6/16-9/640" />
-    <episode-num system="xmltv_ns">0.33.0/1</episode-num>
-    <episode-num system="onscreen">S01E34</episode-num>
+    <episode-num system="xmltv_ns">0.30.0/1</episode-num>
+    <episode-num system="onscreen">S01E31</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a6a1c007-ccb2-4b8b-b9b9-98c9c34611a6/16-9/640</image>
   </programme>
   <programme start="20261130024000 +0000" stop="20261130034000 +0000" channel="BBCTwo.uk@HD">
@@ -31983,8 +31981,8 @@
     <title lang="en">TOTP: Christmas Hits</title>
     <desc lang="en">A compilation of performances from Christmas shows, including The Rolling Stones, Coldplay, Madness, Chas &amp; Dave, Slade, Pet Shop Boys and Frankie Goes to Hollywood. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/786e29b4-170e-4158-ab35-e4cd7c97971d/16-9/640" />
-    <episode-num system="xmltv_ns">0.43.0/1</episode-num>
-    <episode-num system="onscreen">S01E44</episode-num>
+    <episode-num system="xmltv_ns">0.42.0/1</episode-num>
+    <episode-num system="onscreen">S01E43</episode-num>
     <image>https://images.metadata.sky.com/pd-image/786e29b4-170e-4158-ab35-e4cd7c97971d/16-9/640</image>
   </programme>
   <programme start="20261129000000 +0000" stop="20261129050000 +0000" channel="BestDirect.uk@SD">
@@ -46199,9 +46197,6 @@
   </programme>
   <programme start="20261205185800 +0000" stop="20261206005800 +0000" channel="CBBC.ie@HD">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-  <programme start="20261128185800 +0000" stop="20261129005800 +0000" channel="CBeebies.ie@HD">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
   <programme start="20261129005800 +0000" stop="20261129052959 +0000" channel="CBeebies.ie@HD">
     <title lang="en">..programmes start at 6.00am</title>
@@ -122884,7 +122879,7 @@
   </programme>
   <programme start="20261129130600 +0000" stop="20261129140000 +0000" channel="GB#2122">
     <title lang="en">Newshour</title>
-    <desc lang="en">Interviews, news and analysis of the day's global events.</desc>
+    <desc lang="en">Benjamin Netanyahu and Gadi Eisenkot held talks on Sunday.</desc>
   </programme>
   <programme start="20261129140000 +0000" stop="20261129140600 +0000" channel="GB#2122">
     <title lang="en">BBC News</title>
@@ -147290,7 +147285,11 @@
     <title lang="en">Quran Recitation</title>
     <desc lang="en">Reading from holy book of Quran .</desc>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202063000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202060000 +0000" stop="20261202060500 +0000" channel="IonTV.uk@SD">
+    <title lang="en">Azan-e-Fajr</title>
+    <desc lang="en">Call to Prayer</desc>
+  </programme>
+  <programme start="20261202060500 +0000" stop="20261202063000 +0000" channel="IonTV.uk@SD">
     <title lang="en">iON News Time</title>
     <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
@@ -147318,11 +147317,11 @@
     <title lang="en">News 24</title>
     <desc lang="en">The news covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
-  <programme start="20261202110000 +0000" stop="20261202115100 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202110000 +0000" stop="20261202115500 +0000" channel="IonTV.uk@SD">
     <title lang="en">Akhsaru Tafaseer</title>
     <desc lang="en">Quranic Explanation in English</desc>
   </programme>
-  <programme start="20261202115100 +0000" stop="20261202120000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202115500 +0000" stop="20261202120000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Zuhr</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
@@ -147338,39 +147337,35 @@
     <title lang="en">News 24</title>
     <desc lang="en">The news covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202142000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202140000 +0000" stop="20261202140900 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
     <desc lang="en">Islamic Discussion By Mizanur Rahman Azhari</desc>
   </programme>
-  <programme start="20261202142000 +0000" stop="20261202142500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202140900 +0000" stop="20261202141400 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Asr</title>
     <desc lang="en">Daily prayer call.</desc>
   </programme>
-  <programme start="20261202142500 +0000" stop="20261202150000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202141400 +0000" stop="20261202150000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
     <desc lang="en">Islamic Discussion By Mizanur Rahman Azhari</desc>
   </programme>
-  <programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202150000 +0000" stop="20261202155800 +0000" channel="IonTV.uk@SD">
     <title lang="en">Amra Hokkol Sylheti</title>
     <desc lang="en">Program focusing on Sylheti heritage, culture, language and way of life, also covering common socio political issues.</desc>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202161000 +0000" channel="IonTV.uk@SD">
-    <title lang="en">Telefilm</title>
-    <desc lang="en">Short version of a full-length film being adapted for TV broadcast. Each episode has got a different storyline as well as cast, writer and director.</desc>
-  </programme>
-  <programme start="20261202161000 +0000" stop="20261202161500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202155800 +0000" stop="20261202160300 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Maghrib</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261202161500 +0000" stop="20261202174400 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202160300 +0000" stop="20261202173500 +0000" channel="IonTV.uk@SD">
     <title lang="en">Telefilm</title>
     <desc lang="en">Short version of a full-length film being adapted for TV broadcast. Each episode has got a different storyline as well as cast, writer and director.</desc>
   </programme>
-  <programme start="20261202174400 +0000" stop="20261202174900 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202173500 +0000" stop="20261202174000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Isha</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261202174900 +0000" stop="20261202180000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261202174000 +0000" stop="20261202180000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Telefilm</title>
     <desc lang="en">Short version of a full-length film being adapted for TV broadcast. Each episode has got a different storyline as well as cast, writer and director.</desc>
   </programme>
@@ -147418,15 +147413,7 @@
     <title lang="en">Movie Time</title>
     <desc lang="en">Full length popular Bangla movie, featuring legendary actor/actress from Bangla movie industry.</desc>
   </programme>
-  <programme start="20261203050000 +0000" stop="20261203054000 +0000" channel="IonTV.uk@SD">
-    <title lang="en">Quran Recitation</title>
-    <desc lang="en">Reading from holy book of Quran .</desc>
-  </programme>
-  <programme start="20261203054000 +0000" stop="20261203054500 +0000" channel="IonTV.uk@SD">
-    <title lang="en">Azan-e-Fajr</title>
-    <desc lang="en">Call to Prayer</desc>
-  </programme>
-  <programme start="20261203054500 +0000" stop="20261203060000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261203050000 +0000" stop="20261203060000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Quran Recitation</title>
     <desc lang="en">Reading from holy book of Quran .</desc>
   </programme>
@@ -147906,6 +147893,8 @@
     <title lang="en">Scotland v Argentina: Nations Championship</title>
     <desc lang="en">Jill Douglas presents live coverage of the Nations Championship as Scotland face Argentina in the seventh place play-off at the Allianz Stadium.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ec39499-1723-403a-a156-631f7b521f52/16-9/640" />
+    <episode-num system="xmltv_ns">0.40.0/1</episode-num>
+    <episode-num system="onscreen">S01E41</episode-num>
     <image>https://images.metadata.sky.com/pd-image/4ec39499-1723-403a-a156-631f7b521f52/16-9/640</image>
   </programme>
   <programme start="20261129153000 +0000" stop="20261129154500 +0000" channel="ITV1.uk@AngliaHD">
@@ -147914,19 +147903,21 @@
     <icon src="https://images.metadata.sky.com/pd-image/bf5d8bd7-c9d7-4b3a-96a2-a13c39f24d27/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/bf5d8bd7-c9d7-4b3a-96a2-a13c39f24d27/16-9/640</image>
   </programme>
-  <programme start="20261129154500 +0000" stop="20261129191000 +0000" channel="ITV1.uk@AngliaHD">
+  <programme start="20261129154500 +0000" stop="20261129193500 +0000" channel="ITV1.uk@AngliaHD">
     <title lang="en">France v South Africa: Nations Championship</title>
     <desc lang="en">Two weeks on from France's epic victory over South Africa in Paris , the two sides meet again in the final of the Nations Championship at the Allianz Stadium.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bc9044ad-965c-46c0-a10c-ad2846e101d2/16-9/640" />
+    <episode-num system="xmltv_ns">0.41.0/1</episode-num>
+    <episode-num system="onscreen">S01E42</episode-num>
     <image>https://images.metadata.sky.com/pd-image/bc9044ad-965c-46c0-a10c-ad2846e101d2/16-9/640</image>
   </programme>
-  <programme start="20261129191000 +0000" stop="20261129200000 +0000" channel="ITV1.uk@AngliaHD">
-    <title lang="en">Who Wants to Be a...</title>
-    <desc lang="en">...Millionaire? Celebrity Special. A line-up of brave famous faces - including Celebrity Traitor Joe Marler and comedian Katherine Ryan - face the quiz hosted by Jeremy Clarkson. S36 Ep1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6533de25-56a6-4675-ae00-e0f6c9319641/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/6533de25-56a6-4675-ae00-e0f6c9319641/16-9/640</image>
+  <programme start="20261129193500 +0000" stop="20261129200500 +0000" channel="ITV1.uk@AngliaHD">
+    <title lang="en">Millionaire Hot Seat</title>
+    <desc lang="en">Jeremy Clarkson hosts the quiz where six players race to answer timed questions and hope to win one million pounds, but it all comes down to who's in the Hot Seat at the end. S1 Ep3</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7be0e28c-92d3-4543-9b03-4c18569f9804/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/7be0e28c-92d3-4543-9b03-4c18569f9804/16-9/640</image>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261129203000 +0000" channel="ITV1.uk@AngliaHD">
+  <programme start="20261129200500 +0000" stop="20261129203000 +0000" channel="ITV1.uk@AngliaHD">
     <title lang="en">Emmerdale</title>
     <desc lang="en">Fearing exposure, Caleb attempts to beat Sadie to the punch. Tom watches the Dingles from afar. Thea privately suspects Joe paid off Steve.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/11de0b0c-a3b1-41a1-8e16-21cdd535b91f/16-9/640" />
@@ -149054,6 +149045,8 @@
     <title lang="en">Scotland v Argentina: Nations Championship</title>
     <desc lang="en">Jill Douglas presents live coverage of the Nations Championship as Scotland face Argentina in the seventh place play-off at the Allianz Stadium.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ec39499-1723-403a-a156-631f7b521f52/16-9/640" />
+    <episode-num system="xmltv_ns">0.40.0/1</episode-num>
+    <episode-num system="onscreen">S01E41</episode-num>
     <image>https://images.metadata.sky.com/pd-image/4ec39499-1723-403a-a156-631f7b521f52/16-9/640</image>
   </programme>
   <programme start="20261129163000 +0000" stop="20261129164500 +0000" channel="ITV1.uk@LondonPlus1">
@@ -149062,19 +149055,21 @@
     <icon src="https://images.metadata.sky.com/pd-image/0c1e3652-7315-4e97-8472-2c485eeb5ebd/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/0c1e3652-7315-4e97-8472-2c485eeb5ebd/16-9/640</image>
   </programme>
-  <programme start="20261129164500 +0000" stop="20261129201000 +0000" channel="ITV1.uk@LondonPlus1">
+  <programme start="20261129164500 +0000" stop="20261129203500 +0000" channel="ITV1.uk@LondonPlus1">
     <title lang="en">France v South Africa: Nations Championship</title>
     <desc lang="en">Two weeks on from France's epic victory over South Africa in Paris , the two sides meet again in the final of the Nations Championship at the Allianz Stadium.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bc9044ad-965c-46c0-a10c-ad2846e101d2/16-9/640" />
+    <episode-num system="xmltv_ns">0.41.0/1</episode-num>
+    <episode-num system="onscreen">S01E42</episode-num>
     <image>https://images.metadata.sky.com/pd-image/bc9044ad-965c-46c0-a10c-ad2846e101d2/16-9/640</image>
   </programme>
-  <programme start="20261129201000 +0000" stop="20261129210000 +0000" channel="ITV1.uk@LondonPlus1">
-    <title lang="en">Who Wants to Be a...</title>
-    <desc lang="en">...Millionaire? Celebrity Special. A line-up of brave famous faces - including Celebrity Traitor Joe Marler and comedian Katherine Ryan - face the quiz hosted by Jeremy Clarkson. S36 Ep1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6533de25-56a6-4675-ae00-e0f6c9319641/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/6533de25-56a6-4675-ae00-e0f6c9319641/16-9/640</image>
+  <programme start="20261129203500 +0000" stop="20261129210500 +0000" channel="ITV1.uk@LondonPlus1">
+    <title lang="en">Millionaire Hot Seat</title>
+    <desc lang="en">Jeremy Clarkson hosts the quiz where six players race to answer timed questions and hope to win one million pounds, but it all comes down to who's in the Hot Seat at the end. S1 Ep3</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7deeba85-5c1d-41f6-a4d0-8866bc29a0ec/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/7deeba85-5c1d-41f6-a4d0-8866bc29a0ec/16-9/640</image>
   </programme>
-  <programme start="20261129210000 +0000" stop="20261129213000 +0000" channel="ITV1.uk@LondonPlus1">
+  <programme start="20261129210500 +0000" stop="20261129213000 +0000" channel="ITV1.uk@LondonPlus1">
     <title lang="en">Emmerdale</title>
     <desc lang="en">Fearing exposure, Caleb attempts to beat Sadie to the punch. Tom watches the Dingles from afar. Thea privately suspects Joe paid off Steve.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/11de0b0c-a3b1-41a1-8e16-21cdd535b91f/16-9/640" />
@@ -155338,19 +155333,25 @@
     <icon src="https://images.metadata.sky.com/pd-image/eb8bb6fe-9389-3789-af0f-1cd40070b2d2/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/eb8bb6fe-9389-3789-af0f-1cd40070b2d2/16-9/640</image>
   </programme>
-  <programme start="20261129130000 +0000" stop="20261129170000 +0000" channel="ITV4.uk@HD">
+  <programme start="20261129130000 +0000" stop="20261129172000 +0000" channel="ITV4.uk@HD">
     <title lang="en">Darts: Players Championship</title>
     <desc lang="en">Pete Graves, Chris Mason, Mark Webster and Glen Durrant present the quarter-finals at Butlin's Minehead, as the players take one step closer to the trophy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0ceb3518-ea13-48fd-b8b2-691b277201a2/16-9/640" />
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
     <image>https://images.metadata.sky.com/pd-image/0ceb3518-ea13-48fd-b8b2-691b277201a2/16-9/640</image>
   </programme>
-  <programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="ITV4.uk@HD">
-    <title lang="en">Junk and Disorderly</title>
-    <desc lang="en">From museum rummaging to auction deals, Henry and Skid load up on fresh finds and head to Newark Autojumble to keep the momentum going. S4 Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9baa780a-19bf-45bb-a50f-1cfeb97bf8b6/16-9/640" />
-    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
-    <episode-num system="onscreen">S04E06</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/9baa780a-19bf-45bb-a50f-1cfeb97bf8b6/16-9/640</image>
+  <programme start="20261129172000 +0000" stop="20261129173000 +0000" channel="ITV4.uk@HD">
+    <title lang="en">Snooker v Darts</title>
+    <desc lang="en">Neil Foulds and Chris Mason discuss whether it's harder to get a 147 break in snooker or complete a nine-dart finish in darts.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0427e767-e7ae-43d8-8cce-fb5b33516987/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/0427e767-e7ae-43d8-8cce-fb5b33516987/16-9/640</image>
+  </programme>
+  <programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="ITV4.uk@HD">
+    <title lang="en">River Monsters</title>
+    <desc lang="en">Amazon Assassins: Legends tell of an evil spirit in a great fish in the depths of the Amazon - Jeremy Wade has encountered this creature before and is taking no chances this time. S1 Ep4</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2df63cea-4d03-402a-b1f9-3305e9bc80f7/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/2df63cea-4d03-402a-b1f9-3305e9bc80f7/16-9/640</image>
   </programme>
   <programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="ITV4.uk@HD">
     <title lang="en">American Pickers</title>
@@ -156500,19 +156501,25 @@
     <icon src="https://images.metadata.sky.com/pd-image/eb8bb6fe-9389-3789-af0f-1cd40070b2d2/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/eb8bb6fe-9389-3789-af0f-1cd40070b2d2/16-9/640</image>
   </programme>
-  <programme start="20261129140000 +0000" stop="20261129180000 +0000" channel="ITV4.uk@Plus1">
+  <programme start="20261129140000 +0000" stop="20261129182000 +0000" channel="ITV4.uk@Plus1">
     <title lang="en">Darts: Players Championship</title>
     <desc lang="en">Pete Graves, Chris Mason, Mark Webster and Glen Durrant present the quarter-finals at Butlin's Minehead, as the players take one step closer to the trophy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0ceb3518-ea13-48fd-b8b2-691b277201a2/16-9/640" />
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
     <image>https://images.metadata.sky.com/pd-image/0ceb3518-ea13-48fd-b8b2-691b277201a2/16-9/640</image>
   </programme>
-  <programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="ITV4.uk@Plus1">
-    <title lang="en">Junk and Disorderly</title>
-    <desc lang="en">From museum rummaging to auction deals, Henry and Skid load up on fresh finds and head to Newark Autojumble to keep the momentum going. S4 Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9baa780a-19bf-45bb-a50f-1cfeb97bf8b6/16-9/640" />
-    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
-    <episode-num system="onscreen">S04E06</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/9baa780a-19bf-45bb-a50f-1cfeb97bf8b6/16-9/640</image>
+  <programme start="20261129182000 +0000" stop="20261129183000 +0000" channel="ITV4.uk@Plus1">
+    <title lang="en">Snooker v Darts</title>
+    <desc lang="en">Neil Foulds and Chris Mason discuss whether it's harder to get a 147 break in snooker or complete a nine-dart finish in darts.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2fab6c97-d18d-4e04-8547-39bfd921ee12/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/2fab6c97-d18d-4e04-8547-39bfd921ee12/16-9/640</image>
+  </programme>
+  <programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="ITV4.uk@Plus1">
+    <title lang="en">River Monsters</title>
+    <desc lang="en">Amazon Assassins: Legends tell of an evil spirit in a great fish in the depths of the Amazon - Jeremy Wade has encountered this creature before and is taking no chances this time. S1 Ep4</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/272c4b0b-1d3e-4dc4-9bc4-2bdd1809f2ac/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/272c4b0b-1d3e-4dc4-9bc4-2bdd1809f2ac/16-9/640</image>
   </programme>
   <programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="ITV4.uk@Plus1">
     <title lang="en">American Pickers</title>
@@ -215120,12 +215127,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/1ec39c90-4e93-4f04-936a-d6dbc1c5b86d/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/1ec39c90-4e93-4f04-936a-d6dbc1c5b86d/16-9/640</image>
   </programme>
-  <programme start="20261128210000 +0000" stop="20261129010000 +0000" channel="Now70s.uk@SD">
-    <title lang="en">Ultimate Love Songs! 1970-1979</title>
-    <desc lang="en">From 'Ticket To Ride' in 1970 to 'Please Don't Go' in 1979 - these are simply the 50 biggest love &amp; break-up songs of the decade, in order.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/afccc38d-b1c6-4e59-903c-f1488a38afba/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/afccc38d-b1c6-4e59-903c-f1488a38afba/16-9/640</image>
-  </programme>
   <programme start="20261129010000 +0000" stop="20261129023500 +0000" channel="Now70s.uk@SD">
     <title lang="en">Simon Bates' Rock Ballads! 1970-79</title>
     <desc lang="en">We didn't yet call them Power Ballads, but some masters of the genre - Boston, Toto &amp; Whitesnake - were already at it! Simes has twenty-five power pop love songs and ballads - in order.</desc>
@@ -216079,12 +216080,6 @@
     <desc lang="en">Trying to impress with your cool moves? Give these a go, as we party hard on NOW 80s.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2437201c-98db-4280-8154-ab7f5b6fd4e5/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/2437201c-98db-4280-8154-ab7f5b6fd4e5/16-9/640</image>
-  </programme>
-  <programme start="20261128190000 +0000" stop="20261129000500 +0000" channel="Now90s00s.uk@Poland">
-    <title lang="en">Every No.1 Beat of the 00s!</title>
-    <desc lang="en">Kiss FM legend Bam Bam with a mammoth session of no.1 beats that made the decade we now call the noughties! Chicane to Gaga, via Spiller, Madonna &amp; Cascada</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/106d7de7-37ee-37e5-b308-caf211287b0d/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/106d7de7-37ee-37e5-b308-caf211287b0d/16-9/640</image>
   </programme>
   <programme start="20261129000500 +0000" stop="20261129010000 +0000" channel="Now90s00s.uk@Poland">
     <title lang="en">Murder On The Dancefloor!</title>
@@ -217371,64 +217366,64 @@
     <desc lang="en">NTV Europe News is being considered as the main news broadcast of NTV Europe which covers a range of contemporary issues across the globe including Britain and Bangladesh.</desc>
   </programme>
   <programme start="20261130083000 +0000" stop="20261130090000 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">7 Kilo 1 Gram</title>
-    <desc lang="en">New NTV Bangla Drama Serial 2026 | Mosharraf Karim | Tanha Tasnia</desc>
+    <title lang="en">Ghore Baheree</title>
+    <desc lang="en">official Ghore Baire Drama Serial playlist</desc>
   </programme>
   <programme start="20261130090000 +0000" stop="20261130093000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">NTV NEWS- Sokaler Khobor</title>
     <desc lang="en">NTV Morning News from Bangladesh.</desc>
   </programme>
   <programme start="20261130093000 +0000" stop="20261130110000 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Golpota Theke Jay</title>
-    <desc lang="en">NTV Special Telefilm starring Khairul Bashar, Sadnima Binte Noman, Arif Papon and many more. Directed by Shubroto Sanjib.</desc>
+    <title lang="en">Jochona O Jol</title>
+    <desc lang="en">NTV Popular Bangla Telefilm</desc>
   </programme>
-  <programme start="20261130110000 +0000" stop="20261130114900 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Top Shomrat</title>
-    <desc lang="en">Bangla Movie</desc>
-  </programme>
-  <programme start="20261130114900 +0000" stop="20261130115400 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Adhan-e-Zuhr</title>
-    <desc lang="en">Call to prayer</desc>
+  <programme start="20261130110000 +0000" stop="20261130115400 +0000" channel="NTVEurope.bd@SD">
+    <title lang="en">Shokter Vokto</title>
+    <desc lang="en">Popular Bangla Movie</desc>
   </programme>
   <programme start="20261130115400 +0000" stop="20261130120000 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Top Shomrat</title>
-    <desc lang="en">Bangla Movie</desc>
+    <title lang="en">Adhan-e-Zuhr</title>
+    <desc lang="en">Call to prayer</desc>
   </programme>
   <programme start="20261130120000 +0000" stop="20261130123000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">NTV NEWS-Dupurer Khobor</title>
     <desc lang="en">NTV afternoon news from Bangladesh.</desc>
   </programme>
   <programme start="20261130123000 +0000" stop="20261130125400 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Top Shomrat</title>
-    <desc lang="en">Bangla Movie</desc>
+    <title lang="en">Shokter Vokto</title>
+    <desc lang="en">Popular Bangla Movie</desc>
   </programme>
   <programme start="20261130125400 +0000" stop="20261130140000 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Top Shomrat</title>
-    <desc lang="en">Bangla Movie</desc>
+    <title lang="en">Shokter Vokto</title>
+    <desc lang="en">Popular Bangla Movie</desc>
   </programme>
-  <programme start="20261130140000 +0000" stop="20261130143000 +0000" channel="NTVEurope.bd@SD">
+  <programme start="20261130140000 +0000" stop="20261130141000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">NTV Filler Programme</title>
     <desc lang="en">Selected programme clips from the NTV library.</desc>
   </programme>
-  <programme start="20261130143000 +0000" stop="20261130143200 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Desher Khobor</title>
-    <desc lang="en">NTV local news from Bangladesh.</desc>
-  </programme>
-  <programme start="20261130143200 +0000" stop="20261130143700 +0000" channel="NTVEurope.bd@SD">
+  <programme start="20261130141000 +0000" stop="20261130141700 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Adhan-e-Asr</title>
     <desc lang="en">Call to prayer</desc>
   </programme>
-  <programme start="20261130143700 +0000" stop="20261130150000 +0000" channel="NTVEurope.bd@SD">
+  <programme start="20261130141700 +0000" stop="20261130143000 +0000" channel="NTVEurope.bd@SD">
+    <title lang="en">NTV Filler Programme</title>
+    <desc lang="en">Selected programme clips from the NTV library.</desc>
+  </programme>
+  <programme start="20261130143000 +0000" stop="20261130150000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Desher Khobor</title>
     <desc lang="en">NTV local news from Bangladesh.</desc>
   </programme>
-  <programme start="20261130150000 +0000" stop="20261130162300 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Joitar Dinratri</title>
+  <programme start="20261130150000 +0000" stop="20261130155900 +0000" channel="NTVEurope.bd@SD">
+    <title lang="en">Nil Pori Nilanjona</title>
     <desc lang="en">NTV Popular Bangla Telefilm</desc>
   </programme>
-  <programme start="20261130162300 +0000" stop="20261130163000 +0000" channel="NTVEurope.bd@SD">
+  <programme start="20261130155900 +0000" stop="20261130160400 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Adhan-e-Maghrib</title>
     <desc lang="en">Call to prayer</desc>
+  </programme>
+  <programme start="20261130160400 +0000" stop="20261130163000 +0000" channel="NTVEurope.bd@SD">
+    <title lang="en">Pari</title>
+    <desc lang="en">NTV Popular Bangla Telefilm</desc>
   </programme>
   <programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">NTV NEWS-Shondhar Khobor</title>
@@ -217438,17 +217433,21 @@
     <title lang="en">Food Caravan</title>
     <desc lang="en">A cooking show featuring special recipes presented by Shahbin Mahfuza Jaybin and directed by Abu Rayhan Jewel.</desc>
   </programme>
-  <programme start="20261130173000 +0000" stop="20261130175500 +0000" channel="NTVEurope.bd@SD">
+  <programme start="20261130173000 +0000" stop="20261130173600 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Alokpath</title>
     <desc lang="en">An Islamic talk show directed by Abul Kalam Azad.</desc>
   </programme>
-  <programme start="20261130175500 +0000" stop="20261130180000 +0000" channel="NTVEurope.bd@SD">
+  <programme start="20261130173600 +0000" stop="20261130174100 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Adhan-e-Isha</title>
     <desc lang="en">Call to prayer</desc>
   </programme>
+  <programme start="20261130174100 +0000" stop="20261130180000 +0000" channel="NTVEurope.bd@SD">
+    <title lang="en">Alokpath</title>
+    <desc lang="en">An Islamic talk show directed by Abul Kalam Azad.</desc>
+  </programme>
   <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Moyla Wala</title>
-    <desc lang="en">NTV Family Drama</desc>
+    <title lang="en">Aynanama</title>
+    <desc lang="en">NTV Special natok starring Shamim Hassan Sarkar, Samanta Parvez, Pavel Islam and many more. Directed by Shahidun Nabi.</desc>
   </programme>
   <programme start="20261130190000 +0000" stop="20261130191500 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">NTV Evening News (ENGLISH</title>
@@ -217483,16 +217482,16 @@
     <desc lang="en">A talk show featuring current Bangladeshi issues and affairs.</desc>
   </programme>
   <programme start="20261201000000 +0000" stop="20261201010000 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Top Shomrat</title>
-    <desc lang="en">Bangla Movie</desc>
+    <title lang="en">Shokter Vokto</title>
+    <desc lang="en">Popular Bangla Movie</desc>
   </programme>
   <programme start="20261201010000 +0000" stop="20261201013000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">NTV NEWS-Moddhorater Khobor</title>
     <desc lang="en">NTV midnight news from Bangladesh.</desc>
   </programme>
   <programme start="20261201013000 +0000" stop="20261201030000 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Top Shomrat</title>
-    <desc lang="en">Bangla Movie</desc>
+    <title lang="en">Shokter Vokto</title>
+    <desc lang="en">Popular Bangla Movie</desc>
   </programme>
   <programme start="20261201030000 +0000" stop="20261201033000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Biggane Anandho</title>
@@ -217510,17 +217509,17 @@
     <title lang="en">Chatrabash</title>
     <desc lang="en">NTV Drama serial starring Prottoy Heron, Makhnun Sultana Mahima, Tanzim Hasan Anik, Rayhan Khan and others. Directed Mabrur Rashid Bannah.</desc>
   </programme>
-  <programme start="20261201050000 +0000" stop="20261201052700 +0000" channel="NTVEurope.bd@SD">
+  <programme start="20261201050000 +0000" stop="20261201053000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Gallary</title>
     <desc lang="en">Discussion on sports from around the world. Presented by Nasimul Hasan and produced by Saiful Islam Pollab.</desc>
   </programme>
-  <programme start="20261201052700 +0000" stop="20261201053000 +0000" channel="NTVEurope.bd@SD">
-    <title lang="en">Adhan-a-Fajr</title>
-    <desc lang="en">Call to prayer</desc>
-  </programme>
-  <programme start="20261201053000 +0000" stop="20261201060000 +0000" channel="NTVEurope.bd@SD">
+  <programme start="20261201053000 +0000" stop="20261201055800 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Todays Kitchen</title>
     <desc lang="en">A cooking show featuring special recipes.Directed by Abu Rayhan Jewel.</desc>
+  </programme>
+  <programme start="20261201055800 +0000" stop="20261201060000 +0000" channel="NTVEurope.bd@SD">
+    <title lang="en">Adhan-a-Fajr</title>
+    <desc lang="en">Call to prayer</desc>
   </programme>
   <programme start="20261201060000 +0000" stop="20261201063000 +0000" channel="NTVEurope.bd@SD">
     <title lang="en">Apnar Jiggasha</title>
@@ -228721,8 +228720,8 @@
     <desc lang="en">Uncover incredible Black Friday deals on kitchen and dining essentials. Upgrade your culinary space with top-notch cookware, elegant dinnerware, and stylish gadgets at unbeatable prices!</desc>
   </programme>
   <programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="QVCExtra.uk@SD">
-    <title lang="en">Kitchen Big Brands</title>
-    <desc lang="en">Kit out your kitchen with cutting-edge cookware, appliances, knives and much more from big-name brands to wow you! Cook up a storm this season and find something fabulous in this show.</desc>
+    <title lang="en">Black Friday Home Deals</title>
+    <desc lang="en">Update your homeware with our unmissable Black Friday Home deals!</desc>
   </programme>
   <programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="QVCExtra.uk@SD">
     <title lang="en">Festive Food Black Friday Deals</title>
@@ -229477,8 +229476,8 @@
     <desc lang="en">Join stylish Samantha Ovens as she brings fresh fashion finds, easy outfit ideas and confidence-boosting tips to help you refresh your wardrobe and express your personal style every day.</desc>
   </programme>
   <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="QVCStyle.uk@HD">
-    <title lang="en">Fashion Deals</title>
-    <desc lang="en">Refresh your wardrobe with fabulous fashion deals. Discover stylish finds and great-value pieces designed to bring confidence to every look.</desc>
+    <title lang="en">Fashion Sale up to 40% off</title>
+    <desc lang="en">Elevate your style with our Fashion Sale, offering up to 40% off! Be quick, there are limited quantities left, so seize these fabulous deals now!</desc>
   </programme>
   <programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="QVCStyle.uk@HD">
     <title lang="en">Black Friday Accessories Deals</title>
@@ -278910,8 +278909,8 @@
     <image>https://images.metadata.sky.com/pd-image/02aa8328-e700-40b9-9fa7-573fe68d23fd/16-9/640</image>
   </programme>
   <programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="SkySportsCricket.uk@HD">
-    <title lang="en">WBBL Brisbane.H v Perth.S Hlts</title>
-    <desc lang="en">The Scorchers look to maintain their momentum heading into the business end of the campaign, traveling to face a struggling Brisbane Heat side in the WBBL. (29.11)</desc>
+    <title lang="en">WBBL Sydney.T v Sydney.S Hlts</title>
+    <desc lang="en">The Thunder and Sixers go toe to toe in an all-Sydney WBBL affair. Both teams find themselves in winning form, carrying victories over the Strikers and Stars respectively. (28.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f1bbffe1-4128-4098-8e4b-fd0a222d99fd/16-9/640" />
     <episode-num system="xmltv_ns">0.38.0/1</episode-num>
     <episode-num system="onscreen">S01E39</episode-num>
@@ -278926,8 +278925,8 @@
     <image>https://images.metadata.sky.com/pd-image/196124cf-519a-4178-8367-e16f97bbff47/16-9/640</image>
   </programme>
   <programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="SkySportsCricket.uk@HD">
-    <title lang="en">WBBL Brisbane.H v Perth.S Hlts</title>
-    <desc lang="en">The Scorchers look to maintain their momentum heading into the business end of the campaign, traveling to face a struggling Brisbane Heat side in the WBBL. (29.11)</desc>
+    <title lang="en">WBBL Sydney.T v Sydney.S Hlts</title>
+    <desc lang="en">The Thunder and Sixers go toe to toe in an all-Sydney WBBL affair. Both teams find themselves in winning form, carrying victories over the Strikers and Stars respectively. (28.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f1bbffe1-4128-4098-8e4b-fd0a222d99fd/16-9/640" />
     <episode-num system="xmltv_ns">0.38.0/1</episode-num>
     <episode-num system="onscreen">S01E39</episode-num>
@@ -278942,8 +278941,8 @@
     <image>https://images.metadata.sky.com/pd-image/196124cf-519a-4178-8367-e16f97bbff47/16-9/640</image>
   </programme>
   <programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="SkySportsCricket.uk@HD">
-    <title lang="en">WBBL Brisbane.H v Perth.S Hlts</title>
-    <desc lang="en">The Scorchers look to maintain their momentum heading into the business end of the campaign, traveling to face a struggling Brisbane Heat side in the WBBL. (29.11)</desc>
+    <title lang="en">WBBL Sydney.T v Sydney.S Hlts</title>
+    <desc lang="en">The Thunder and Sixers go toe to toe in an all-Sydney WBBL affair. Both teams find themselves in winning form, carrying victories over the Strikers and Stars respectively. (28.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f1bbffe1-4128-4098-8e4b-fd0a222d99fd/16-9/640" />
     <episode-num system="xmltv_ns">0.38.0/1</episode-num>
     <episode-num system="onscreen">S01E39</episode-num>
@@ -278958,8 +278957,8 @@
     <image>https://images.metadata.sky.com/pd-image/196124cf-519a-4178-8367-e16f97bbff47/16-9/640</image>
   </programme>
   <programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="SkySportsCricket.uk@HD">
-    <title lang="en">WBBL Brisbane.H v Perth.S Hlts</title>
-    <desc lang="en">The Scorchers look to maintain their momentum heading into the business end of the campaign, traveling to face a struggling Brisbane Heat side in the WBBL. (29.11)</desc>
+    <title lang="en">WBBL Sydney.T v Sydney.S Hlts</title>
+    <desc lang="en">The Thunder and Sixers go toe to toe in an all-Sydney WBBL affair. Both teams find themselves in winning form, carrying victories over the Strikers and Stars respectively. (28.11)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f1bbffe1-4128-4098-8e4b-fd0a222d99fd/16-9/640" />
     <episode-num system="xmltv_ns">0.38.0/1</episode-num>
     <episode-num system="onscreen">S01E39</episode-num>
@@ -306991,14 +306990,6 @@
     <episode-num system="onscreen">S2026E444</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6321e950-cc23-4796-bb69-021b5b48c962/16-9/640</image>
   </programme>
-  <programme start="20261128210000 +0000" stop="20261129004500 +0000" channel="SkySportsRacing.uk@IrelandHD">
-    <title lang="en">Stateside Live</title>
-    <desc lang="en">Live US racing from Laurel Park, Gulfstream, Fair Grounds, Churchill Downs, Woodbine, Belmont, Tampa, Oaklawn, Charles Town, Turf Paradise, Remington and Del Mar.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/03f352a9-b72e-4977-aaae-762794416b81/16-9/640" />
-    <episode-num system="xmltv_ns">0.324.0/1</episode-num>
-    <episode-num system="onscreen">S01E325</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/03f352a9-b72e-4977-aaae-762794416b81/16-9/640</image>
-  </programme>
   <programme start="20261129004500 +0000" stop="20261129010000 +0000" channel="SkySportsRacing.uk@IrelandHD">
     <title lang="en">Unbridled With Matt And Paddy</title>
     <desc lang="en">Matt Chapman and Paddy Brennan discuss the week's big talking points from the National Hunt season.</desc>
@@ -313631,6 +313622,8 @@
     <title lang="en">Scotland v Argentina: Nations Championship</title>
     <desc lang="en">Jill Douglas presents live coverage of the Nations Championship as Scotland face Argentina in the seventh place play-off at the Allianz Stadium.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ec39499-1723-403a-a156-631f7b521f52/16-9/640" />
+    <episode-num system="xmltv_ns">0.40.0/1</episode-num>
+    <episode-num system="onscreen">S01E41</episode-num>
     <image>https://images.metadata.sky.com/pd-image/4ec39499-1723-403a-a156-631f7b521f52/16-9/640</image>
   </programme>
   <programme start="20261129153000 +0000" stop="20261129154500 +0000" channel="STV.uk@HD">
@@ -313639,19 +313632,21 @@
     <icon src="https://images.metadata.sky.com/pd-image/5380e91d-ddd2-4a6a-94c5-489efac249f1/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/5380e91d-ddd2-4a6a-94c5-489efac249f1/16-9/640</image>
   </programme>
-  <programme start="20261129154500 +0000" stop="20261129191000 +0000" channel="STV.uk@HD">
+  <programme start="20261129154500 +0000" stop="20261129193500 +0000" channel="STV.uk@HD">
     <title lang="en">France v South Africa: Nations Championship</title>
     <desc lang="en">Two weeks on from France's epic victory over South Africa in Paris , the two sides meet again in the final of the Nations Championship at the Allianz Stadium.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bc9044ad-965c-46c0-a10c-ad2846e101d2/16-9/640" />
+    <episode-num system="xmltv_ns">0.41.0/1</episode-num>
+    <episode-num system="onscreen">S01E42</episode-num>
     <image>https://images.metadata.sky.com/pd-image/bc9044ad-965c-46c0-a10c-ad2846e101d2/16-9/640</image>
   </programme>
-  <programme start="20261129191000 +0000" stop="20261129200000 +0000" channel="STV.uk@HD">
-    <title lang="en">Who Wants to Be a...</title>
-    <desc lang="en">...Millionaire? Celebrity Special. A line-up of brave famous faces - including Celebrity Traitor Joe Marler and comedian Katherine Ryan - face the quiz hosted by Jeremy Clarkson. S36 Ep1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6533de25-56a6-4675-ae00-e0f6c9319641/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/6533de25-56a6-4675-ae00-e0f6c9319641/16-9/640</image>
+  <programme start="20261129193500 +0000" stop="20261129200500 +0000" channel="STV.uk@HD">
+    <title lang="en">Millionaire Hot Seat</title>
+    <desc lang="en">Jeremy Clarkson hosts the quiz where six players race to answer timed questions and hope to win one million pounds, but it all comes down to who's in the Hot Seat at the end. S1 Ep3</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9af8ea70-54a6-49c8-9250-ab12b540b04a/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/9af8ea70-54a6-49c8-9250-ab12b540b04a/16-9/640</image>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261129203000 +0000" channel="STV.uk@HD">
+  <programme start="20261129200500 +0000" stop="20261129203000 +0000" channel="STV.uk@HD">
     <title lang="en">Emmerdale</title>
     <desc lang="en">Fearing exposure, Caleb attempts to beat Sadie to the punch. Tom watches the Dingles from afar. Thea privately suspects Joe paid off Steve.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/11de0b0c-a3b1-41a1-8e16-21cdd535b91f/16-9/640" />
@@ -321440,14 +321435,14 @@
   <programme start="20261203100000 +0000" stop="20261203103000 +0000" channel="TNTSports1.uk@HD">
     <title lang="en">ILT20 Highlights</title>
     <desc lang="en">Highlights from the 2026 DP World ILT20 clash between Abu Dhabi Knight Riders and Desert Vipers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/48147e1d-0753-4101-bde0-ca33695943d8/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/48147e1d-0753-4101-bde0-ca33695943d8/16-9/640</image>
+    <icon src="https://images.metadata.sky.com/pd-image/8cada533-b3c6-4f58-9f7b-1a129b755f61/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/8cada533-b3c6-4f58-9f7b-1a129b755f61/16-9/640</image>
   </programme>
   <programme start="20261203103000 +0000" stop="20261203110000 +0000" channel="TNTSports1.uk@HD">
     <title lang="en">ILT20 Highlights</title>
     <desc lang="en">Highlights from the 2026 DP World ILT20 as Dubai Capitals go head-to-head with MI Emirates.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fc398272-493e-4cee-9fc3-cdf42e542bf2/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/fc398272-493e-4cee-9fc3-cdf42e542bf2/16-9/640</image>
+    <icon src="https://images.metadata.sky.com/pd-image/a46eed1e-5fe1-459f-b20f-7fa38faca30f/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/a46eed1e-5fe1-459f-b20f-7fa38faca30f/16-9/640</image>
   </programme>
   <programme start="20261203110000 +0000" stop="20261203113000 +0000" channel="TNTSports1.uk@HD">
     <title lang="en">Serie A - Full Impact</title>
@@ -321965,31 +321960,31 @@
     <icon src="https://images.metadata.sky.com/pd-image/bb62a3b6-c8a2-472f-a4b6-273119ca011d/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/bb62a3b6-c8a2-472f-a4b6-273119ca011d/16-9/640</image>
   </programme>
-  <programme start="20261129121500 +0000" stop="20261129150000 +0000" channel="TNTSports2.uk@HD">
+  <programme start="20261129121500 +0000" stop="20261129152000 +0000" channel="TNTSports2.uk@HD">
     <title lang="en">Live MotoGP: GP of Valencia</title>
     <desc lang="en">The 2026 MotoGP season reaches its finale at Circuit Ricardo Tormo, as the world's best riders battle for one last victory in Valencia.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cadc982b-6c9f-46fe-9931-688722bb80f4/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/cadc982b-6c9f-46fe-9931-688722bb80f4/16-9/640</image>
   </programme>
-  <programme start="20261129150000 +0000" stop="20261129151500 +0000" channel="TNTSports2.uk@HD">
+  <programme start="20261129152000 +0000" stop="20261129154500 +0000" channel="TNTSports2.uk@HD">
     <title lang="en">MotoGP Rewind: Portugal 2026</title>
     <desc lang="en">A look back at the best action from the penultimate round of the MotoGP season at Autodromo Internacional do Algarve.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ab3cf13-9390-4a9e-99a5-9362da4fb4ab/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/4ab3cf13-9390-4a9e-99a5-9362da4fb4ab/16-9/640</image>
   </programme>
-  <programme start="20261129151500 +0000" stop="20261129170000 +0000" channel="TNTSports2.uk@HD">
+  <programme start="20261129154500 +0000" stop="20261129173000 +0000" channel="TNTSports2.uk@HD">
     <title lang="en">Live: Alpine Skiing World Cup</title>
     <desc lang="en">Run one of the women's slalom as the Alpine Skiing World Cup makes its fourth stop of the season in Killington, USA.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/49f77fda-c92d-4c3e-9a4f-cd3692e2db2d/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/49f77fda-c92d-4c3e-9a4f-cd3692e2db2d/16-9/640</image>
   </programme>
-  <programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="TNTSports2.uk@HD">
+  <programme start="20261129173000 +0000" stop="20261129183000 +0000" channel="TNTSports2.uk@HD">
     <title lang="en">Australia v England - 4th T20</title>
     <desc lang="en">Fresh from a seven-wicket win at the Gabba, Harry Brook's England aim to clinch the series against Australia in the fourth T20 international at the SCG.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5857d467-0183-4329-a59c-210f26832857/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/5857d467-0183-4329-a59c-210f26832857/16-9/640</image>
   </programme>
-  <programme start="20261129180000 +0000" stop="20261129181500 +0000" channel="TNTSports2.uk@HD">
+  <programme start="20261129183000 +0000" stop="20261129184500 +0000" channel="TNTSports2.uk@HD">
     <title lang="en">Playing For Our Future - Football</title>
     <desc lang="en">What does the future hold for football in the battle against global warming? Reshmin Chowdhury meets people at all levels to discuss how football can be a force for change. 1/2</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a5a97f6-a690-468d-8354-eb0d0180cfa6/16-9/640" />
@@ -321997,7 +321992,7 @@
     <episode-num system="onscreen">S02E55</episode-num>
     <image>https://images.metadata.sky.com/pd-image/2a5a97f6-a690-468d-8354-eb0d0180cfa6/16-9/640</image>
   </programme>
-  <programme start="20261129181500 +0000" stop="20261129194500 +0000" channel="TNTSports2.uk@HD">
+  <programme start="20261129184500 +0000" stop="20261129194500 +0000" channel="TNTSports2.uk@HD">
     <title lang="en">Live: Alpine Skiing World Cup</title>
     <desc lang="en">Run two of the women's slalom as the Alpine Skiing World Cup makes its fourth stop of the season in Killington, USA.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/37450e47-5b22-420e-87ea-f1089a24cc28/16-9/640" />
@@ -323167,21 +323162,13 @@
     <episode-num system="onscreen">S2026E14</episode-num>
     <image>https://images.metadata.sky.com/pd-image/1148c34c-d1eb-4178-87cb-524e1dfa1f54/16-9/640</image>
   </programme>
-  <programme start="20261129130000 +0000" stop="20261129163000 +0000" channel="TNTSports3.uk@HD">
+  <programme start="20261129130000 +0000" stop="20261129181500 +0000" channel="TNTSports3.uk@HD">
     <title lang="en">Live Snooker: UK Championship</title>
     <desc lang="en">Record eight-time winner Ronnie O'Sullivan begins his bid for a ninth UK Championship title against qualifier Jack Lisowski at the York Barbican.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700b5ce1-9d24-4afa-ae64-b2688e0dd598/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/700b5ce1-9d24-4afa-ae64-b2688e0dd598/16-9/640</image>
   </programme>
-  <programme start="20261129163000 +0000" stop="20261129173000 +0000" channel="TNTSports3.uk@HD">
-    <title lang="en">UEFA Champions League Highlights</title>
-    <desc lang="en">Highlights from Wednesday's UEFA Champions League fixtures, including Sporting v Man United, Club Brugge v Liverpool, and Sabah v Barcelona.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d003facc-e436-457a-b9ae-b2f1a96b691d/16-9/640" />
-    <episode-num system="xmltv_ns">25.10.0/1</episode-num>
-    <episode-num system="onscreen">S26E11</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/d003facc-e436-457a-b9ae-b2f1a96b691d/16-9/640</image>
-  </programme>
-  <programme start="20261129173000 +0000" stop="20261129183000 +0000" channel="TNTSports3.uk@HD">
+  <programme start="20261129181500 +0000" stop="20261129183000 +0000" channel="TNTSports3.uk@HD">
     <title lang="en">2026 MotoGP Awards</title>
     <desc lang="en">Coverage of the 2026 MotoGP Awards, celebrating the standout performers from the MotoGP, Moto2, and Moto3 World Championships.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/38fcdb53-0b3d-4357-b756-8c7c4f6b3437/16-9/640" />
@@ -323375,7 +323362,7 @@
   </programme>
   <programme start="20261130130000 +0000" stop="20261130163000 +0000" channel="TNTSports3.uk@HD">
     <title lang="en">Live Snooker: UK Championship</title>
-    <desc lang="en">Snooker action from the UK Championship.</desc>
+    <desc lang="en">Three-time winner Ding Junhui takes on 15th seed Ali Carter in round one of the 50th UK Championship, with a place in the last 16 at stake.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9b0efd0b-e290-4ef5-b8d0-e40802a756bb/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/9b0efd0b-e290-4ef5-b8d0-e40802a756bb/16-9/640</image>
   </programme>
@@ -323413,7 +323400,7 @@
   </programme>
   <programme start="20261130190000 +0000" stop="20261130223000 +0000" channel="TNTSports3.uk@HD">
     <title lang="en">Live Snooker: UK Championship</title>
-    <desc lang="en">Snooker action from the UK Championship.</desc>
+    <desc lang="en">Seventh seed Shaun Murphy meets qualifier Thepchaiya Un-Nooh in a best-of-11-frame first-round tie in the evening session at the York Barbican.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/375a12c5-8aa5-4d57-ac1f-d5fbbfd89dd4/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/375a12c5-8aa5-4d57-ac1f-d5fbbfd89dd4/16-9/640</image>
   </programme>
@@ -324318,8 +324305,8 @@
   <programme start="20261129010000 +0000" stop="20261129013000 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">The Rugby Breakdown: Best Of</title>
     <desc lang="en">A look back at the best of The Rugby Breakdown, featuring exclusive behind-the-scenes access to Gallagher PREM sides and their players.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6b1dd3bb-fd5a-4141-8e9b-2672837a907d/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/6b1dd3bb-fd5a-4141-8e9b-2672837a907d/16-9/640</image>
+    <icon src="https://images.metadata.sky.com/pd-image/52f42855-0b3d-4d8a-81a1-cbeb5d933ff5/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/52f42855-0b3d-4d8a-81a1-cbeb5d933ff5/16-9/640</image>
   </programme>
   <programme start="20261129013000 +0000" stop="20261129023000 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">Trailfinders W v Harlequins W</title>
@@ -324461,37 +324448,37 @@
     <icon src="https://images.metadata.sky.com/pd-image/52f42855-0b3d-4d8a-81a1-cbeb5d933ff5/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/52f42855-0b3d-4d8a-81a1-cbeb5d933ff5/16-9/640</image>
   </programme>
-  <programme start="20261129184500 +0000" stop="20261129190000 +0000" channel="TNTSports4.uk@HD">
-    <title lang="en">TNT Sports Cricket Reload</title>
-    <desc lang="en">A look at the best bowling action from the first Test between New Zealand and India in Wellington, including five wickets taken by Jasprit Bumrah.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a6ed89c8-2f30-484f-b6eb-82167c1355a6/16-9/640" />
-    <episode-num system="xmltv_ns">24.221.0/1</episode-num>
-    <episode-num system="onscreen">S25E222</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/a6ed89c8-2f30-484f-b6eb-82167c1355a6/16-9/640</image>
-  </programme>
-  <programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="TNTSports4.uk@HD">
-    <title lang="en">Australia v England - 4th T20</title>
-    <desc lang="en">Fresh from a seven-wicket win at the Gabba, Harry Brook's England aim to clinch the series against Australia in the fourth T20 international at the SCG.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5857d467-0183-4329-a59c-210f26832857/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/5857d467-0183-4329-a59c-210f26832857/16-9/640</image>
-  </programme>
-  <programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="TNTSports4.uk@HD">
+  <programme start="20261129184500 +0000" stop="20261129194500 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">2nd Test: New Zealand v India</title>
     <desc lang="en">It's back to the Hagley Oval in Christchurch for Day Three of the 2nd Test between New Zealand and India.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c048be33-1b09-4eb3-8717-c24a2d43f6a5/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/c048be33-1b09-4eb3-8717-c24a2d43f6a5/16-9/640</image>
   </programme>
-  <programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="TNTSports4.uk@HD">
+  <programme start="20261129194500 +0000" stop="20261129211500 +0000" channel="TNTSports4.uk@HD">
+    <title lang="en">Live: Alpine Skiing World Cup</title>
+    <desc lang="en">Action from run two of the giant slalom, part of the 2026 men's FIS Alpine Skiing World Cup in Copper Mountain, Colorado.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/95c49792-9649-4dd4-ac9b-5276e0e5e476/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/95c49792-9649-4dd4-ac9b-5276e0e5e476/16-9/640</image>
+  </programme>
+  <programme start="20261129211500 +0000" stop="20261129221500 +0000" channel="TNTSports4.uk@HD">
+    <title lang="en">Australia v England - 4th T20</title>
+    <desc lang="en">Fresh from a seven-wicket win at the Gabba, Harry Brook's England aim to clinch the series against Australia in the fourth T20 international at the SCG.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5857d467-0183-4329-a59c-210f26832857/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/5857d467-0183-4329-a59c-210f26832857/16-9/640</image>
+  </programme>
+  <programme start="20261129221500 +0000" stop="20261129231500 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">MotoGP: GP of Valencia</title>
     <desc lang="en">The 2026 MotoGP season reaches its finale at Circuit Ricardo Tormo, as the world's best riders battle for one last victory in Valencia.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/01070144-5781-4b67-8577-7d9437312f54/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/01070144-5781-4b67-8577-7d9437312f54/16-9/640</image>
   </programme>
-  <programme start="20261129220000 +0000" stop="20261129233000 +0000" channel="TNTSports4.uk@HD">
-    <title lang="en">British Superbikes</title>
-    <desc lang="en">We take a look back at the biggest stories and best action from the 2026 British Superbike Championship, which saw Kyle Ryde win his third consecutive Riders' Championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd8bf99f-6d69-4230-901e-68be959e31da/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/bd8bf99f-6d69-4230-901e-68be959e31da/16-9/640</image>
+  <programme start="20261129231500 +0000" stop="20261129233000 +0000" channel="TNTSports4.uk@HD">
+    <title lang="en">Cycling Essential Stories</title>
+    <desc lang="en">An animated series revisiting cycling's greatest legends and the most unforgettable moments of the Tour de France.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b5b7fc8a-3110-4ef5-b8e7-6523c15d6683/16-9/640" />
+    <episode-num system="xmltv_ns">25.0.0/1</episode-num>
+    <episode-num system="onscreen">S26E01</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/b5b7fc8a-3110-4ef5-b8e7-6523c15d6683/16-9/640</image>
   </programme>
   <programme start="20261129233000 +0000" stop="20261130003000 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">World Superbikes: Season Review</title>
@@ -324962,8 +324949,8 @@
   <programme start="20261202051500 +0000" stop="20261202054500 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">ILT20 Highlights</title>
     <desc lang="en">Highlights from the 2026 DP World ILT20 as Gulf Giants face Sharjah Warriorz.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/88ff9f03-052e-4e84-8f44-97caf2ef1387/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/88ff9f03-052e-4e84-8f44-97caf2ef1387/16-9/640</image>
+    <icon src="https://images.metadata.sky.com/pd-image/a54a885b-2e54-4455-82b2-cdbaa269e8bc/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/a54a885b-2e54-4455-82b2-cdbaa269e8bc/16-9/640</image>
   </programme>
   <programme start="20261202054500 +0000" stop="20261202060000 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">Groundbreaking: Anfield</title>
@@ -325294,8 +325281,8 @@
   <programme start="20261203230000 +0000" stop="20261203233000 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">ILT20 Highlights</title>
     <desc lang="en">Highlights from the DP World ILT20 as Gulf Giants take on Abu Dhabi Knight Riders.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2d3bccab-7f0c-42c9-ba30-aae2d8ae0998/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/2d3bccab-7f0c-42c9-ba30-aae2d8ae0998/16-9/640</image>
+    <icon src="https://images.metadata.sky.com/pd-image/f951074e-916d-4e15-96a7-88bd3575ae81/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/f951074e-916d-4e15-96a7-88bd3575ae81/16-9/640</image>
   </programme>
   <programme start="20261203233000 +0000" stop="20261204003000 +0000" channel="TNTSports4.uk@HD">
     <title lang="en">Australia v England - 5th T20</title>
@@ -325649,10 +325636,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/16af3424-2386-484a-85fe-ed30d9ea5c9d/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/16af3424-2386-484a-85fe-ed30d9ea5c9d/16-9/640</image>
   </programme>
-  <programme start="20261128193500 +0000" stop="20261129060000 +0000" channel="TNTSports5.uk@HD">
-    <title lang="en">This is TNT Sports 5</title>
-    <desc lang="en">TNT Sports 5 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
   <programme start="20261129060000 +0000" stop="20261129090000 +0000" channel="TNTSports5.uk@HD">
     <title lang="en">This is TNT Sports 5</title>
     <desc lang="en">TNT Sports 5 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
@@ -325693,7 +325676,7 @@
   </programme>
   <programme start="20261130190000 +0000" stop="20261130223000 +0000" channel="TNTSports5.uk@HD">
     <title lang="en">Live Snooker: UK Championship</title>
-    <desc lang="en">Snooker action from the UK Championship.</desc>
+    <desc lang="en">Tenth seed Barry Hawkins takes on qualifier Tom Ford in an all-English first-round tie at the 50th UK Championship at the York Barbican.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/232dd5e9-ccb1-4f4a-872a-b7af63561e80/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/232dd5e9-ccb1-4f4a-872a-b7af63561e80/16-9/640</image>
   </programme>
@@ -325907,10 +325890,6 @@
     <title lang="en">This is TNT Sports 6</title>
     <desc lang="en">TNT Sports 6 brings you even more live action, including football from around the world and other sporting events. For more information visit tntsports.co.uk</desc>
   </programme>
-  <programme start="20261128181500 +0000" stop="20261129060000 +0000" channel="TNTSports7.uk@SD">
-    <title lang="en">This is TNT Sports 7</title>
-    <desc lang="en">TNT Sports 7 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
   <programme start="20261129060000 +0000" stop="20261129095000 +0000" channel="TNTSports7.uk@SD">
     <title lang="en">This is TNT Sports 7</title>
     <desc lang="en">TNT Sports 7 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
@@ -326002,10 +325981,6 @@
   <programme start="20261205180000 +0000" stop="20261206060000 +0000" channel="TNTSports7.uk@SD">
     <title lang="en">This is TNT Sports 7</title>
     <desc lang="en">TNT Sports 7 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
-  <programme start="20261128171500 +0000" stop="20261129060000 +0000" channel="TNTSports8.uk@SD">
-    <title lang="en">This is TNT Sports 8</title>
-    <desc lang="en">TNT Sports 8 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
   </programme>
   <programme start="20261129060000 +0000" stop="20261129094500 +0000" channel="TNTSports8.uk@SD">
     <title lang="en">This is TNT Sports 8</title>
@@ -326104,10 +326079,6 @@
   <programme start="20261205170000 +0000" stop="20261206060000 +0000" channel="TNTSports8.uk@SD">
     <title lang="en">This is TNT Sports 8</title>
     <desc lang="en">TNT Sports 8 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
-  <programme start="20261128152500 +0000" stop="20261129060000 +0000" channel="TNTSports9.uk@SD">
-    <title lang="en">This is TNT Sports 9</title>
-    <desc lang="en">TNT Sports 9 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
   </programme>
   <programme start="20261129060000 +0000" stop="20261129093000 +0000" channel="TNTSports9.uk@SD">
     <title lang="en">This is TNT Sports 9</title>
@@ -326462,10 +326433,6 @@
   </programme>
   <programme start="20261205180000 +0000" stop="20261206000000 +0000" channel="TNTSportsBoxOffice.uk@HD">
     <title lang="en">..programmes coming soon</title>
-  </programme>
-  <programme start="20261128180000 +0000" stop="20261129060000 +0000" channel="TNTSportsUltimate.uk@SD">
-    <title lang="en">This is TNT Sports Ultimate</title>
-    <desc lang="en">This is TNT Sports Ultimate; the home of the Champions League, Europa League, Premier League and the Gallagher PREM in stunning 4K.</desc>
   </programme>
   <programme start="20261129060000 +0000" stop="20261129103000 +0000" channel="TNTSportsUltimate.uk@SD">
     <title lang="en">This is TNT Sports Ultimate</title>

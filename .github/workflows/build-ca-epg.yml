@@ -2,6 +2,10 @@ name: Build Canada EPG
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-ca-epg.yml'
+      - 'channels-ca.xml'
   schedule:
     - cron: '15 2 * * *'
 

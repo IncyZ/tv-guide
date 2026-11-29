@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+<channel site="tvpassport.com" site_id="abc-spark-hd/10282" lang="en" xmltv_id="ABCSpark.ca@SD">ABC Spark HD</channel>
+<channel site="tvpassport.com" site_id="addik-tv/2033" lang="en" xmltv_id="addikTV.ca@SD">Addik TV</channel>
+<channel site="tvpassport.com" site_id="animal-planet-canada-hd/10044" lang="en" xmltv_id="AnimalPlanet.ca@HD">CTV Wild Canada HD</channel>
+<channel site="tvpassport.com" site_id="animal-planet-canada/472" lang="en" xmltv_id="AnimalPlanet.ca@SD">CTV Wild Canada</channel>
+<channel site="tvpassport.com" site_id="assemblee-nationale-du-quebec/431" lang="en" xmltv_id="AssembleenationaleduQuebec.ca@SD">Assemblee nationale du Quebec</channel>
+<channel site="tvpassport.com" site_id="ary-musik/13698" lang="en" xmltv_id="ATNARYMusik.ca@SD">ARY Musik</channel>
+<channel site="tvpassport.com" site_id="ary-zauq/13701" lang="en" xmltv_id="ATNARYZauq.ca@SD">ARY Zauq</channel>
+<channel site="tvpassport.com" site_id="canal-d/108" lang="en" xmltv_id="CanalD.ca@SD">Canal D</channel>
+<channel site="tvpassport.com" site_id="canal-m/5955" lang="en" xmltv_id="CanalM.ca@SD">Canal M</channel>
+<channel site="tvpassport.com" site_id="canal-vie/307" lang="en" xmltv_id="CanalVie.ca@SD">Canal Vie</channel>
+<channel site="tvpassport.com" site_id="casa/5484" lang="en" xmltv_id="Casa.ca@SD">CASA</channel>
+<channel site="tvpassport.com" site_id="cbc-cbat-fredericton-nb-hd/3942" lang="en" xmltv_id="CBATDT.ca@SD">CBC (CBAT) Fredericton, NB HD</channel>
+<channel site="tvpassport.com" site_id="cbc-news-network/74" lang="en" xmltv_id="CBCNewsNetwork.ca@SD">CBC News Network</channel>
+<channel site="tvpassport.com" site_id="cbc-cbet-windsor-on/132" lang="en" xmltv_id="CBETDT.ca@SD">CBC (CBET) Windsor, ON</channel>
+<channel site="tvpassport.com" site_id="cbc-cbht-halifax-ns/121" lang="en" xmltv_id="CBHTDT.ca@SD">CBC (CBHT) Halifax, NS</channel>
+<channel site="tvpassport.com" site_id="cbc-cblt-toronto-on/34" lang="en" xmltv_id="CBLTDT.ca@SD">CBC (CBLT) Toronto, ON</channel>
+<channel site="tvpassport.com" site_id="cbc-cbmt-montreal-qc/107" lang="en" xmltv_id="CBMTDT.ca@SD">CBC (CBMT) Montreal, QC</channel>
+<channel site="tvpassport.com" site_id="cbn-commonwealth-broadcasting-network/4016" lang="en" xmltv_id="CBN.ca@SD">CBN (Commonwealth Broadcasting Network)</channel>
+<channel site="tvpassport.com" site_id="cbc-cbot-ottawa-on/49" lang="en" xmltv_id="CBOTDT.ca@SD">CBC (CBOT) Ottawa, ON</channel>
+<channel site="tvpassport.com" site_id="cbc-cbrt-calgary-ab/147" lang="en" xmltv_id="CBRTDT.ca@SD">CBC (CBRT) Calgary, AB</channel>
+<channel site="tvpassport.com" site_id="cbc-cbut-vancouver-bc/180" lang="en" xmltv_id="CBUTDT.ca@SD">CBC (CBUT) Vancouver, BC</channel>
+<channel site="tvpassport.com" site_id="cbc-cbwt-winnipeg-mb/110" lang="en" xmltv_id="CBWTDT.ca@SD">CBC (CBWT) Winnipeg, MB</channel>
+<channel site="tvpassport.com" site_id="cbc-cbxt-edmonton-ab/146" lang="en" xmltv_id="CBXTDT.ca@SD">CBC (CBXT) Edmonton, AB</channel>
+<channel site="tvpassport.com" site_id="tva-cftm-montreal/106" lang="en" xmltv_id="CFTMDT.ca@SD">TVA (CFTM) Montréal</channel>
+<channel site="tvpassport.com" site_id="chch-hamilton-on/43" lang="en" xmltv_id="CHCHDT.ca@SD">CHCH Hamilton, ON</channel>
+<channel site="tvpassport.com" site_id="chek-vancouver-island-bc/183" lang="en" xmltv_id="CHEK.ca@SD">CHEK Vancouver Island, BC</channel>
+<channel site="tvpassport.com" site_id="tvo-tv-ontario/18" lang="en" xmltv_id="CICADT.ca@SD">TVO (TV Ontario)</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dartmouth/115" lang="en" xmltv_id="CIHFDT.ca@SD">Global (CIHF) Dartmouth</channel>
+<channel site="tvpassport.com" site_id="global-ciii-ontario-hd/4021" lang="en" xmltv_id="CIIIDT.ca@SD">Global (CIII) Ontario HD</channel>
+<channel site="tvpassport.com" site_id="cinepop/2325" lang="en" xmltv_id="Cinepop.ca@SD">Cinépop</channel>
+<channel site="tvpassport.com" site_id="yes-tv-cits-burlington-on/293" lang="en" xmltv_id="CITSDT.ca@SD">Yes TV (CITS) Burlington, ON</channel>
+<channel site="tvpassport.com" site_id="cmt-canada/120" lang="en" xmltv_id="CMT.ca@SD">CMT Canada</channel>
+<channel site="tvpassport.com" site_id="cottage-life/455" lang="en" xmltv_id="CottageLife.ca@SD">Cottage Life</channel>
+<channel site="tvpassport.com" site_id="cp24-cablepulse-24/321" lang="en" xmltv_id="CP24.ca@SD">CP24 (CablePulse 24)</channel>
+<channel site="tvpassport.com" site_id="cpac-ottawa/127" lang="en" xmltv_id="CPACEnglish.ca@SD">CPAC Ottawa</channel>
+<channel site="tvpassport.com" site_id="crave4/320" lang="en" xmltv_id="Crave4.ca@SD">Crave4</channel>
+<channel site="tvpassport.com" site_id="ctv-news-channel/416" lang="en" xmltv_id="CTVNewsChannel.ca@SD">CTV News Channel</channel>
+<channel site="tvpassport.com" site_id="deja-view/448" lang="en" xmltv_id="DejaView.ca@SD">Deja View</channel>
+<channel site="tvpassport.com" site_id="discovery-channel-can/16" lang="en" xmltv_id="DiscoveryChannel.ca@SD">USA Network (CAN)</channel>
+<channel site="tvpassport.com" site_id="discovery-science-canada/1188" lang="en" xmltv_id="DiscoveryScience.ca@SD">CTV Nature Canada</channel>
+<channel site="tvpassport.com" site_id="disney-channel-canada--east/16682" lang="en" xmltv_id="DisneyChannel.ca@East">Disney Channel Canada - East</channel>
+<channel site="tvpassport.com" site_id="disney-channel-canada--west/16831" lang="en" xmltv_id="DisneyChannel.ca@West">Disney Channel Canada - West</channel>
+<channel site="tvpassport.com" site_id="disney-junior-canada-hd/17225" lang="en" xmltv_id="DisneyJunior.ca@SD">Disney Junior Canada HD</channel>
+<channel site="tvpassport.com" site_id="disney-xd-canada-hd/17173" lang="en" xmltv_id="DisneyXD.ca@SD">Disney XD Canada HD</channel>
+<channel site="tvpassport.com" site_id="documentary-channel-canada/462" lang="en" xmltv_id="DocumentaryChannel.ca@SD">Documentary Channel (Canada)</channel>
+<channel site="tvpassport.com" site_id="dtour/11143" lang="en" xmltv_id="DTour.ca@SD">DTOUR</channel>
+<channel site="tvpassport.com" site_id="e-canada/295" lang="en" xmltv_id="E.ca@SD">E! Canada</channel>
+<channel site="tvpassport.com" site_id="ert-world-canada/3419" lang="en" xmltv_id="ERTWorld.ca@SD">ERT World (Canada)</channel>
+<channel site="tvpassport.com" site_id="fairchild-tv-2-hd/11398" lang="en" xmltv_id="FairchildTV2.ca@SD">Fairchild TV 2 HD</channel>
+<channel site="tvpassport.com" site_id="family-jr/5330" lang="en" xmltv_id="FamilyJr.ca@SD">Family Jr.</channel>
+<channel site="tvpassport.com" site_id="fight-network-canada/3433" lang="en" xmltv_id="FightNetwork.ca@SD">Fight Network Canada</channel>
+<channel site="tvpassport.com" site_id="food-network-canada-dv/8388" lang="en" xmltv_id="FoodNetwork.ca@SD">Flavour Network DV</channel>
+<channel site="tvpassport.com" site_id="fptv-festival-portuguese-tv/2465" lang="en" xmltv_id="FPTV.ca@SD">FPTV (Festival Portuguese TV)</channel>
+<channel site="tvpassport.com" site_id="fx-networks-canada/10026" lang="en" xmltv_id="FX.ca@SD">FX Networks Canada</channel>
+<channel site="tvpassport.com" site_id="fxx-canada/13400" lang="en" xmltv_id="FXX.ca@SD">FXX Canada</channel>
+<channel site="tvpassport.com" site_id="global-bc/31" lang="en" xmltv_id="GlobalNewsBC1.ca@SD">Global BC</channel>
+<channel site="tvpassport.com" site_id="halla-bol/13664" lang="en" xmltv_id="HallaBolKidsTV.ca@SD">Halla Bol!</channel>
+<channel site="tvpassport.com" site_id="hgtv-canada/167" lang="en" xmltv_id="HGTV.ca@SD">Home Network</channel>
+<channel site="tvpassport.com" site_id="historia/345" lang="en" xmltv_id="Historia.ca@SD">Historia</channel>
+<channel site="tvpassport.com" site_id="history-canada-east/164" lang="en" xmltv_id="History.ca@SD">History Canada East</channel>
+<channel site="tvpassport.com" site_id="hollywood-suite-00s/8887" lang="en" xmltv_id="HollywoodSuite00sMovies.ca@SD">Hollywood Suite 2010s+</channel>
+<channel site="tvpassport.com" site_id="hollywood-suite-70s/10310" lang="en" xmltv_id="HollywoodSuite70sMovies.ca@SD">Hollywood Suite 70s+</channel>
+<channel site="tvpassport.com" site_id="hollywood-suite-80s/13639" lang="en" xmltv_id="HollywoodSuite80sMovies.ca@SD">Hollywood Suite 80s &amp; 90s</channel>
+<channel site="tvpassport.com" site_id="hollywood-suite-90s/10880" lang="en" xmltv_id="HollywoodSuite90sMovies.ca@SD">Hollywood Suite 2000s</channel>
+<channel site="tvpassport.com" site_id="artv/459" lang="en" xmltv_id="IciARTV.ca@SD">ARTV</channel>
+<channel site="tvpassport.com" site_id="explora/10298" lang="en" xmltv_id="IciExplora.ca@SD">Explora</channel>
+<channel site="tvpassport.com" site_id="rdi-news/8" lang="en" xmltv_id="IciRDI.ca@SD">RDI (News)</channel>
+<channel site="tvpassport.com" site_id="investigation-discovery-canada-hd/8458" lang="en" xmltv_id="InvestigationDiscovery.ca@SD">Oxygen True Crime Canada HD</channel>
+<channel site="tvpassport.com" site_id="lcn/432" lang="en" xmltv_id="LCN.ca@SD">LCN</channel>
+<channel site="tvpassport.com" site_id="ontario-legislature/417" lang="en" xmltv_id="LegislativeAssemblyofOntario.ca@SD">Ontario Legislature</channel>
+<channel site="tvpassport.com" site_id="lifetime-tv--canada-hd/11044" lang="en" xmltv_id="Lifetime.ca@SD">Lifetime TV - Canada HD</channel>
+<channel site="tvpassport.com" site_id="love-nature/3907" lang="en" xmltv_id="LoveNature.ca@SD">Love Nature</channel>
+<channel site="tvpassport.com" site_id="ls-times/6863" lang="en" xmltv_id="LSTimesTV.ca@SD">LS Times</channel>
+<channel site="tvpassport.com" site_id="makeful/2466" lang="en" xmltv_id="Makeful.ca@SD">Makeful</channel>
+<channel site="tvpassport.com" site_id="mediaset-italia/8436" lang="en" xmltv_id="MediasetItalia.ca@SD">Mediaset Italia</channel>
+<channel site="tvpassport.com" site_id="movietime/464" lang="en" xmltv_id="MovieTime.ca@SD">MovieTime</channel>
+<channel site="tvpassport.com" site_id="much-music/73" lang="en" xmltv_id="Much.ca@SD">Much Music</channel>
+<channel site="tvpassport.com" site_id="national-geographic-canada-hd/4162" lang="en" xmltv_id="NationalGeographic.ca@SD">National Geographic Canada HD</channel>
+<channel site="tvpassport.com" site_id="national-geographic-wild-canada-hd/11012" lang="en" xmltv_id="NationalGeographicWild.ca@SD">National Geographic Wild Canada HD</channel>
+<channel site="tvpassport.com" site_id="nba-tv-canada-tv-hd/3615" lang="en" xmltv_id="NBATVCanada.ca@SD">NBA TV Canada TV HD</channel>
+<channel site="tvpassport.com" site_id="odyssey/412" lang="en" xmltv_id="Odyssey.ca@SD">Odyssey</channel>
+<channel site="tvpassport.com" site_id="outtv/2729" lang="en" xmltv_id="OUTtv.ca@SD">OUTtv</channel>
+<channel site="tvpassport.com" site_id="penthouse-tv-canada/5894" lang="en" xmltv_id="PenthouseTV.ca@SD">Penthouse TV Canada</channel>
+<channel site="tvpassport.com" site_id="prise-2/2848" lang="en" xmltv_id="Prise2.ca@SD">Prise 2</channel>
+<channel site="tvpassport.com" site_id="rds-2/9705" lang="en" xmltv_id="RDS2.ca@SD">RDS 2</channel>
+<channel site="tvpassport.com" site_id="rds-reseau-des-sports/47" lang="en" xmltv_id="RDS.ca@SD">RDS (Réseau des sports)</channel>
+<channel site="tvpassport.com" site_id="rds-info/3889" lang="en" xmltv_id="RDSInfo.ca@SD">RDS Info</channel>
+<channel site="tvpassport.com" site_id="red-hot-tv/3627" lang="en" xmltv_id="RedHotTV.ca@SD">Red Hot TV</channel>
+<channel site="tvpassport.com" site_id="showcase-canada/62" lang="en" xmltv_id="Showcase.ca@SD">Showcase Canada</channel>
+<channel site="tvpassport.com" site_id="silver-screen-classics/2115" lang="en" xmltv_id="SilverScreenClassics.ca@SD">Silver Screen Classics</channel>
+<channel site="tvpassport.com" site_id="slice/60" lang="en" xmltv_id="Slice.ca@SD">Slice</channel>
+<channel site="tvpassport.com" site_id="smithsonian-channel-canada/3909" lang="en" xmltv_id="SmithsonianChannel.ca@SD">Smithsonian Channel Canada</channel>
+<channel site="tvpassport.com" site_id="sportsnet-360/336" lang="en" xmltv_id="Sportsnet360.ca@SD">Sportsnet 360</channel>
+<channel site="tvpassport.com" site_id="sportsnet-ontario/254" lang="en" xmltv_id="Sportsnet.ca@Ontario">Sportsnet (Ontario)</channel>
+<channel site="tvpassport.com" site_id="sportsnet-one/8249" lang="en" xmltv_id="SportsnetOne.ca@SD">Sportsnet One</channel>
+<channel site="tvpassport.com" site_id="sportsnet-world/4442" lang="en" xmltv_id="SportsnetWorld.ca@SD">Sportsnet World</channel>
+<channel site="tvpassport.com" site_id="super-ecran/57" lang="en" xmltv_id="SuperEcran1.ca@SD">Super Ecran</channel>
+<channel site="tvpassport.com" site_id="super-ecran-2/362" lang="en" xmltv_id="SuperEcran2.ca@SD">Super Ecran 2</channel>
+<channel site="tvpassport.com" site_id="super-ecran-3/410" lang="en" xmltv_id="SuperEcran3.ca@SD">Super Ecran 3</channel>
+<channel site="tvpassport.com" site_id="super-ecran-4/411" lang="en" xmltv_id="SuperEcran4.ca@SD">Super Ecran 4</channel>
+<channel site="tvpassport.com" site_id="talentvision/365" lang="en" xmltv_id="Talentvision.ca@SD">Talentvision</channel>
+<channel site="tvpassport.com" site_id="turner-classic-movies-canada/2847" lang="en" xmltv_id="TCM.ca@SD">Turner Classic Movies Canada</channel>
+<channel site="tvpassport.com" site_id="telemagino/8019" lang="en" xmltv_id="Telemagino.ca@SD">Télémagino</channel>
+<channel site="tvpassport.com" site_id="weather-network-dv/3959" lang="en" xmltv_id="TheWeatherNetwork.ca@SD">Weather Network DV</channel>
+<channel site="tvpassport.com" site_id="treehouse/163" lang="en" xmltv_id="TreehouseTV.ca@SD">Treehouse</channel>
+<channel site="tvpassport.com" site_id="tsn1/11" lang="en" xmltv_id="TSN1.ca@SD">TSN1</channel>
+<channel site="tvpassport.com" site_id="tsn2/4294" lang="en" xmltv_id="TSN2.ca@SD">TSN2</channel>
+<channel site="tvpassport.com" site_id="tsn3/13719" lang="en" xmltv_id="TSN3.ca@SD">TSN3</channel>
+<channel site="tvpassport.com" site_id="tsn4/279" lang="en" xmltv_id="TSN4.ca@SD">TSN4</channel>
+<channel site="tvpassport.com" site_id="tsn5/278" lang="en" xmltv_id="TSN5.ca@SD">TSN5</channel>
+<channel site="tvpassport.com" site_id="tva-sports/9823" lang="en" xmltv_id="TVASports.ca@SD">TVA Sports</channel>
+<channel site="tvpassport.com" site_id="wild-tv/2976" lang="en" xmltv_id="WildTV.ca@SD">Wild TV</channel>
+<channel site="tvpassport.com" site_id="z/344" lang="en" xmltv_id="Z.ca@SD">Z</channel>
+<channel site="tvpassport.com" site_id="cbc--mctv/25" lang="en" xmltv_id="TVPassport-25.ca">CBC - MCTV</channel>
+<channel site="tvpassport.com" site_id="cbc--network-hd/14173" lang="en" xmltv_id="TVPassport-14173.ca">CBC - Network HD</channel>
+<channel site="tvpassport.com" site_id="cbc-cbat-2-moncton-nb-hd/10883" lang="en" xmltv_id="TVPassport-10883.ca">CBC (CBAT-2) Moncton, NB HD</channel>
+<channel site="tvpassport.com" site_id="cbc-cbat-3-chatham-nb/3322" lang="en" xmltv_id="TVPassport-3322.ca">CBC (CBAT-3) Chatham, NB</channel>
+<channel site="tvpassport.com" site_id="cbc-cbat-4-campbellton-nb/3323" lang="en" xmltv_id="TVPassport-3323.ca">CBC (CBAT-4) Campbellton, NB</channel>
+<channel site="tvpassport.com" site_id="cbc-cbct-charlottetown-pe-hd/6803" lang="en" xmltv_id="TVPassport-6803.ca">CBC (CBCT) Charlottetown, PE HD</channel>
+<channel site="tvpassport.com" site_id="cbc-cbjet-chicoutimi-qc/4885" lang="en" xmltv_id="TVPassport-4885.ca">CBC (CBJET) Chicoutimi, QC</channel>
+<channel site="tvpassport.com" site_id="cbc-cbkst-saskatoon-sk-dv/7588" lang="en" xmltv_id="TVPassport-7588.ca">CBC (CBKST) Saskatoon, SK DV</channel>
+<channel site="tvpassport.com" site_id="cbc-cbkt-regina-sk-hd/6806" lang="en" xmltv_id="TVPassport-6806.ca">CBC (CBKT) Regina, SK HD</channel>
+<channel site="tvpassport.com" site_id="cbc-cbln-london-on/2720" lang="en" xmltv_id="TVPassport-2720.ca">CBC (CBLN) London, ON</channel>
+<channel site="tvpassport.com" site_id="cbc-cblt-dt4-north-bay-on/14858" lang="en" xmltv_id="TVPassport-14858.ca">CBC (CBLT-DT4) North Bay, ON</channel>
+<channel site="tvpassport.com" site_id="cbc-cblt-dt6-sudbury-on/610" lang="en" xmltv_id="TVPassport-610.ca">CBC (CBLT-DT6) Sudbury, ON</channel>
+<channel site="tvpassport.com" site_id="cbc-cblt-tv-1-toronto-on/13588" lang="en" xmltv_id="TVPassport-13588.ca">CBC (CBLT-TV-1) Toronto, ON</channel>
+<channel site="tvpassport.com" site_id="cbc-cbnt-st-johns-nl-hd/6807" lang="en" xmltv_id="TVPassport-6807.ca">CBC (CBNT) St-John's, NL HD</channel>
+<channel site="tvpassport.com" site_id="cbc-cffb-iqaluit-nv-hd/9206" lang="en" xmltv_id="TVPassport-9206.ca">CBC (CFFB) Iqaluit, NV HD</channel>
+<channel site="tvpassport.com" site_id="cbc-cfla-goose-bay-nl/7369" lang="en" xmltv_id="TVPassport-7369.ca">CBC (CFLA) Goose Bay, NL</channel>
+<channel site="tvpassport.com" site_id="cbc-cfwh-whitehorse-yk-hd/8627" lang="en" xmltv_id="TVPassport-8627.ca">CBC (CFWH) Whitehorse, YK HD</channel>
+<channel site="tvpassport.com" site_id="cbc-cfwh-whitehorse-yt/202" lang="en" xmltv_id="TVPassport-202.ca">CBC (CFWH) Whitehorse, YT</channel>
+<channel site="tvpassport.com" site_id="cbc-cfyk-yellowknife-nwt-hd/8028" lang="en" xmltv_id="TVPassport-8028.ca">CBC (CFYK) Yellowknife, NWT HD</channel>
+<channel site="tvpassport.com" site_id="cbc-chsj-saint-john-nb/3320" lang="en" xmltv_id="TVPassport-3320.ca">CBC (CHSJ) Saint John, NB</channel>
+<channel site="tvpassport.com" site_id="cbc-cjfb-swift-current-sk/572" lang="en" xmltv_id="TVPassport-572.ca">CBC (CJFB) Swift Current, Sk</channel>
+<channel site="tvpassport.com" site_id="cbc-ckbi-prince-albert-sk/231" lang="en" xmltv_id="TVPassport-231.ca">CBC (CKBI) Prince Albert, SK</channel>
+<channel site="tvpassport.com" site_id="cbc-ckos-yorkton-sk/485" lang="en" xmltv_id="TVPassport-485.ca">CBC (CKOS) Yorkton, SK</channel>
+<channel site="tvpassport.com" site_id="cbc-music-montreal-935-cbm/35694" lang="en" xmltv_id="TVPassport-35694.ca">CBC Music Montreal 93.5 (CBM)</channel>
+<channel site="tvpassport.com" site_id="cbc-north-nwt/348" lang="en" xmltv_id="TVPassport-348.ca">CBC (North) NWT</channel>
+<channel site="tvpassport.com" site_id="cbc-on-demand/6787" lang="en" xmltv_id="TVPassport-6787.ca">CBC On Demand</channel>
+<channel site="tvpassport.com" site_id="cbc-radio-1-french/33422" lang="en" xmltv_id="TVPassport-33422.ca">CBC Radio 1 French</channel>
+<channel site="tvpassport.com" site_id="cbc-radio-one--dtv/33423" lang="en" xmltv_id="TVPassport-33423.ca">CBC Radio One + DTV</channel>
+<channel site="tvpassport.com" site_id="cbc-radio-one-quebec-939-cbmz/35717" lang="en" xmltv_id="TVPassport-35717.ca">CBC Radio One Quebec 93.9 (CBMZ)</channel>
+<channel site="tvpassport.com" site_id="cbc-radio-one-quebec-1047-cbve/37550" lang="en" xmltv_id="TVPassport-37550.ca">CBC Radio One Quebec 104.7 (CBVE)</channel>
+<channel site="tvpassport.com" site_id="chch-dt-1-ottawa-on/13859" lang="en" xmltv_id="TVPassport-13859.ca">CHCH-DT-1 Ottawa, ON</channel>
+<channel site="tvpassport.com" site_id="chch-dt-2-london-on/13860" lang="en" xmltv_id="TVPassport-13860.ca">CHCH-DT-2 London, ON</channel>
+<channel site="tvpassport.com" site_id="chch-dt-3-muskoka-on/13861" lang="en" xmltv_id="TVPassport-13861.ca">CHCH-DT-3 Muskoka, ON</channel>
+<channel site="tvpassport.com" site_id="chch-tv-4-sudbury-on/13862" lang="en" xmltv_id="TVPassport-13862.ca">CHCH-TV-4 Sudbury, ON</channel>
+<channel site="tvpassport.com" site_id="chch-tv-5-sault-ste-marie-on/13863" lang="en" xmltv_id="TVPassport-13863.ca">CHCH-TV-5 Sault Ste. Marie, ON</channel>
+<channel site="tvpassport.com" site_id="chch-tv-6-north-bay-on/13864" lang="en" xmltv_id="TVPassport-13864.ca">CHCH-TV-6 North Bay, ON</channel>
+<channel site="tvpassport.com" site_id="chch-tv-7-timmins-on/13865" lang="en" xmltv_id="TVPassport-13865.ca">CHCH-TV-7 Timmins, ON</channel>
+<channel site="tvpassport.com" site_id="cottage-life-on-demand/6792" lang="en" xmltv_id="TVPassport-6792.ca">Cottage Life On Demand</channel>
+<channel site="tvpassport.com" site_id="cpac-fcrmrancais/429" lang="en" xmltv_id="TVPassport-429.ca">CPAC (Francais)</channel>
+<channel site="tvpassport.com" site_id="crave1--west-hd/4806" lang="en" xmltv_id="TVPassport-4806.ca">Crave1 - West HD</channel>
+<channel site="tvpassport.com" site_id="crave2--west-hd/8475" lang="en" xmltv_id="TVPassport-8475.ca">Crave2 - West HD</channel>
+<channel site="tvpassport.com" site_id="crave3--west-hd/10287" lang="en" xmltv_id="TVPassport-10287.ca">Crave3 - West HD</channel>
+<channel site="tvpassport.com" site_id="ctv--network-hd/14174" lang="en" xmltv_id="TVPassport-14174.ca">CTV - Network HD</channel>
+<channel site="tvpassport.com" site_id="ctv--time-shift-network/36445" lang="en" xmltv_id="TVPassport-36445.ca">CTV - Time Shift Network</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-calgary-ab-dv/3956" lang="en" xmltv_id="TVPassport-3956.ca">CTV (CFCN) Calgary, AB DV</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-dt5-lethbridge-ab-hd/9662" lang="en" xmltv_id="TVPassport-9662.ca">CTV (CFCN-DT5) Lethbridge, AB HD</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv1-drumheller-ab/13792" lang="en" xmltv_id="TVPassport-13792.ca">CTV (CFCN-TV1) Drumheller, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv2-banff-ab/13794" lang="en" xmltv_id="TVPassport-13794.ca">CTV (CFCN-TV2) Banff, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv3-brooks-ab/13793" lang="en" xmltv_id="TVPassport-13793.ca">CTV (CFCN-TV3) Brooks, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv4-burmis-ab/13795" lang="en" xmltv_id="TVPassport-13795.ca">CTV (CFCN-TV4) Burmis, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv6-drumheller-ab/13796" lang="en" xmltv_id="TVPassport-13796.ca">CTV (CFCN-TV6) Drumheller, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv8-medicine-hat-ab/13797" lang="en" xmltv_id="TVPassport-13797.ca">CTV (CFCN-TV8) Medicine Hat, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv9-cranbrook-bc/13798" lang="en" xmltv_id="TVPassport-13798.ca">CTV (CFCN-TV9) Cranbrook, BC</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv10-fernie-bc/13799" lang="en" xmltv_id="TVPassport-13799.ca">CTV (CFCN-TV10) Fernie, BC</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv11-sparwood-bc/13800" lang="en" xmltv_id="TVPassport-13800.ca">CTV (CFCN-TV11) Sparwood, BC</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv12-moyie-bc/13801" lang="en" xmltv_id="TVPassport-13801.ca">CTV (CFCN-TV12) Moyie, BC</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv13-pigeon-mountain-ab/13802" lang="en" xmltv_id="TVPassport-13802.ca">CTV (CFCN-TV13) Pigeon Mountain, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv14-canmore-ab/13803" lang="en" xmltv_id="TVPassport-13803.ca">CTV (CFCN-TV14) Canmore, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv15-mount-goldie-bc/13804" lang="en" xmltv_id="TVPassport-13804.ca">CTV (CFCN-TV15) Mount Goldie, BC</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv16-oyen-ab/13805" lang="en" xmltv_id="TVPassport-13805.ca">CTV (CFCN-TV16) Oyen, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv17-waterton-park-ab/13806" lang="en" xmltv_id="TVPassport-13806.ca">CTV (CFCN-TV17) Waterton Park, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfcn-tv18-coleman-ab/13807" lang="en" xmltv_id="TVPassport-13807.ca">CTV (CFCN-TV18) Coleman, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfqc-saskatoon-sk-dv/7589" lang="en" xmltv_id="TVPassport-7589.ca">CTV (CFQC) Saskatoon, SK DV</channel>
+<channel site="tvpassport.com" site_id="ctv-cfqc-tv-1-stranraer/13553" lang="en" xmltv_id="TVPassport-13553.ca">CTV (CFQC-TV-1) Stranraer</channel>
+<channel site="tvpassport.com" site_id="ctv-cfqc-tv-2-north-battleford-sk/13858" lang="en" xmltv_id="TVPassport-13858.ca">CTV (CFQC-TV-2) North Battleford, SK</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-edmonton-ab-dv/3955" lang="en" xmltv_id="TVPassport-3955.ca">CTV (CFRN) Edmonton, AB DV</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-1-grande-prairie-ab/13842" lang="en" xmltv_id="TVPassport-13842.ca">CTV (CFRN-TV-1) Grande Prairie, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-2-peace-river-ab/13843" lang="en" xmltv_id="TVPassport-13843.ca">CTV (CFRN-TV-2) Peace River, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-3-whitecourt-ab/13844" lang="en" xmltv_id="TVPassport-13844.ca">CTV (CFRN-TV-3) Whitecourt, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-4-ashmont-ab/13845" lang="en" xmltv_id="TVPassport-13845.ca">CTV (CFRN-TV-4) Ashmont, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-5-lac-la-biche-ab/13846" lang="en" xmltv_id="TVPassport-13846.ca">CTV (CFRN-TV-5) Lac La Biche, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-6-red-deer-ab/13847" lang="en" xmltv_id="TVPassport-13847.ca">CTV (CFRN-TV-6) Red Deer, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-7-lougheed-ab/13848" lang="en" xmltv_id="TVPassport-13848.ca">CTV (CFRN-TV-7) Lougheed, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-8-grouard-mission-ab/13849" lang="en" xmltv_id="TVPassport-13849.ca">CTV (CFRN-TV-8) Grouard Mission, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-9-slave-lake-ab/13850" lang="en" xmltv_id="TVPassport-13850.ca">CTV (CFRN-TV-9) Slave Lake, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-10-rocky-mountain-ab/13851" lang="en" xmltv_id="TVPassport-13851.ca">CTV (CFRN-TV-10) Rocky Mountain, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-11-jasper-ab/13852" lang="en" xmltv_id="TVPassport-13852.ca">CTV (CFRN-TV-11) Jasper, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfrn-tv-12-athabasca-ab/13853" lang="en" xmltv_id="TVPassport-13853.ca">CTV (CFRN-TV-12) Athabasca, AB</channel>
+<channel site="tvpassport.com" site_id="ctv-cfto-dt-54-peterborough/13552" lang="en" xmltv_id="TVPassport-13552.ca">CTV (CFTO-DT-54) Peterborough</channel>
+<channel site="tvpassport.com" site_id="ctv-cfto-toronto-on-dv/3931" lang="en" xmltv_id="TVPassport-3931.ca">CTV (CFTO) Toronto, ON DV</channel>
+<channel site="tvpassport.com" site_id="ctv-cfto-tv-21-orillia/13551" lang="en" xmltv_id="TVPassport-13551.ca">CTV (CFTO-TV-21) Orillia</channel>
+<channel site="tvpassport.com" site_id="ctv-chbx-sault-ste-marie-on-hd/33564" lang="en" xmltv_id="TVPassport-33564.ca">CTV (CHBX) Sault Ste. Marie, ON HD</channel>
+<channel site="tvpassport.com" site_id="ctv-chbx-tv-1-wawa/13569" lang="en" xmltv_id="TVPassport-13569.ca">CTV (CHBX-TV-1) Wawa</channel>
+<channel site="tvpassport.com" site_id="ctv-cicc-tv-2-norquay/13548" lang="en" xmltv_id="TVPassport-13548.ca">CTV (CICC-TV-2) Norquay</channel>
+<channel site="tvpassport.com" site_id="ctv-cicc-yorkton-sk/2250" lang="en" xmltv_id="TVPassport-2250.ca">CTV (CICC) Yorkton, SK</channel>
+<channel site="tvpassport.com" site_id="ctv-cici-sudbury-on-dv/8375" lang="en" xmltv_id="TVPassport-8375.ca">CTV (CICI) Sudbury, ON DV</channel>
+<channel site="tvpassport.com" site_id="ctv-cici-tv-1-elliot-lake/13563" lang="en" xmltv_id="TVPassport-13563.ca">CTV (CICI-TV-1) Elliot Lake</channel>
+<channel site="tvpassport.com" site_id="ctv-ciew-tv-carlyle-lake/13549" lang="en" xmltv_id="TVPassport-13549.ca">CTV (CIEW-TV) Carlyle Lake</channel>
+<channel site="tvpassport.com" site_id="ctv-cipa-prince-albert-sk/276" lang="en" xmltv_id="TVPassport-276.ca">CTV (CIPA) Prince Albert, SK</channel>
+<channel site="tvpassport.com" site_id="ctv-cipa-tv-1-alticane-sk/13854" lang="en" xmltv_id="TVPassport-13854.ca">CTV (CIPA-TV-1) Alticane, SK</channel>
+<channel site="tvpassport.com" site_id="ctv-cipa-tv-2-big-river-sk/13855" lang="en" xmltv_id="TVPassport-13855.ca">CTV (CIPA-TV-2) Big River, SK</channel>
+<channel site="tvpassport.com" site_id="ctv-citl-lloydminster-ab-hd/10700" lang="en" xmltv_id="TVPassport-10700.ca">CTV (CITL) Lloydminster, AB HD</channel>
+<channel site="tvpassport.com" site_id="ctv-cito-timmins-on-hd/33563" lang="en" xmltv_id="TVPassport-33563.ca">CTV (CITO) Timmins, ON HD</channel>
+<channel site="tvpassport.com" site_id="ctv-cito-tv-1-kapuskasing/13565" lang="en" xmltv_id="TVPassport-13565.ca">CTV (CITO-TV-1) Kapuskasing</channel>
+<channel site="tvpassport.com" site_id="ctv-cito-tv-2-kearns/13566" lang="en" xmltv_id="TVPassport-13566.ca">CTV (CITO-TV-2) Kearns</channel>
+<channel site="tvpassport.com" site_id="ctv-cito-tv-3-hearst/13567" lang="en" xmltv_id="TVPassport-13567.ca">CTV (CITO-TV-3) Hearst</channel>
+<channel site="tvpassport.com" site_id="ctv-cito-tv-4-chapleau/13568" lang="en" xmltv_id="TVPassport-13568.ca">CTV (CITO-TV-4) Chapleau</channel>
+<channel site="tvpassport.com" site_id="ctv-ciwh-tv-wynyard/13550" lang="en" xmltv_id="TVPassport-13550.ca">CTV (CIWH-TV) Wynyard</channel>
+<channel site="tvpassport.com" site_id="ctv-cjcb-sydney-cape-breton-ns-hd/6813" lang="en" xmltv_id="TVPassport-6813.ca">CTV (CJCB) Sydney/ Cape Breton, NS HD</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-halifax-hd/6812" lang="en" xmltv_id="TVPassport-6812.ca">CTV (CJCH) Halifax HD</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-tv-1-canning-ns/14087" lang="en" xmltv_id="TVPassport-14087.ca">CTV (CJCH-TV-1) Canning, NS</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-tv-2-truro-ns/14088" lang="en" xmltv_id="TVPassport-14088.ca">CTV (CJCH-TV-2) Truro, NS</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-tv-3-valley-ns/14089" lang="en" xmltv_id="TVPassport-14089.ca">CTV (CJCH-TV-3) Valley, NS</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-tv-4-bridgetown-ns/14090" lang="en" xmltv_id="TVPassport-14090.ca">CTV (CJCH-TV-4) Bridgetown, NS</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-tv-5-sheet-harbour-ns/14091" lang="en" xmltv_id="TVPassport-14091.ca">CTV (CJCH-TV-5) Sheet Harbour, NS</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-tv-6-caledonia-ns/14092" lang="en" xmltv_id="TVPassport-14092.ca">CTV (CJCH-TV-6) Caledonia, NS</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-tv-7-yarmouth-ns/14093" lang="en" xmltv_id="TVPassport-14093.ca">CTV (CJCH-TV-7) Yarmouth, NS</channel>
+<channel site="tvpassport.com" site_id="ctv-cjch-tv-8-marinette-ns/14094" lang="en" xmltv_id="TVPassport-14094.ca">CTV (CJCH-TV-8) Marinette, NS</channel>
+<channel site="tvpassport.com" site_id="ctv-cjoh-ottawa-on-local-news/4093" lang="en" xmltv_id="TVPassport-4093.ca">CTV (CJOH) Ottawa, ON Local News</channel>
+<channel site="tvpassport.com" site_id="ctv-cjoh-tv-6-deseronto/13560" lang="en" xmltv_id="TVPassport-13560.ca">CTV (CJOH-TV-6) Deseronto</channel>
+<channel site="tvpassport.com" site_id="ctv-cjoh-tv-8-cornwall/13561" lang="en" xmltv_id="TVPassport-13561.ca">CTV (CJOH-TV-8) Cornwall</channel>
+<channel site="tvpassport.com" site_id="ctv-cjoh-tv-47-pembroke/13562" lang="en" xmltv_id="TVPassport-13562.ca">CTV (CJOH-TV-47) Pembroke</channel>
+<channel site="tvpassport.com" site_id="ctv-ckam-tv-1-newcastle-nb/14096" lang="en" xmltv_id="TVPassport-14096.ca">CTV (CKAM-TV-1) Newcastle, NB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckam-tv-2-chatham-nb/14097" lang="en" xmltv_id="TVPassport-14097.ca">CTV (CKAM-TV-2) Chatham, NB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckam-tv-3-blackville-nb/14098" lang="en" xmltv_id="TVPassport-14098.ca">CTV (CKAM-TV-3) Blackville, NB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckam-tv-4-doaktown-nb/14099" lang="en" xmltv_id="TVPassport-14099.ca">CTV (CKAM-TV-4) Doaktown, NB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckam-tv-upsalquitch-nb/14095" lang="en" xmltv_id="TVPassport-14095.ca">CTV (CKAM-TV) Upsalquitch, NB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckbq-tv-1-nipawin-sk/13857" lang="en" xmltv_id="TVPassport-13857.ca">CTV (CKBQ-TV-1) Nipawin, SK</channel>
+<channel site="tvpassport.com" site_id="ctv-ckbq-tv-melfort-sk/13856" lang="en" xmltv_id="TVPassport-13856.ca">CTV (CKBQ-TV) Melfort, SK</channel>
+<channel site="tvpassport.com" site_id="ctv-ckck-regina-sk-hd/9660" lang="en" xmltv_id="TVPassport-9660.ca">CTV (CKCK) Regina, SK HD</channel>
+<channel site="tvpassport.com" site_id="ctv-ckck-tv-1-colgate/13554" lang="en" xmltv_id="TVPassport-13554.ca">CTV (CKCK-TV-1) Colgate</channel>
+<channel site="tvpassport.com" site_id="ctv-ckck-tv-2-willow-bunch/13555" lang="en" xmltv_id="TVPassport-13555.ca">CTV (CKCK-TV-2) Willow Bunch</channel>
+<channel site="tvpassport.com" site_id="ctv-ckck-tv-7-fort-quappelle/13556" lang="en" xmltv_id="TVPassport-13556.ca">CTV (CKCK-TV-7) Fort Qu'Appelle</channel>
+<channel site="tvpassport.com" site_id="ctv-ckco-kitchener-on-hd/9690" lang="en" xmltv_id="TVPassport-9690.ca">CTV (CKCO) Kitchener, ON HD</channel>
+<channel site="tvpassport.com" site_id="ctv-ckco-tv-3-oil-springs/13575" lang="en" xmltv_id="TVPassport-13575.ca">CTV (CKCO-TV-3) Oil Springs</channel>
+<channel site="tvpassport.com" site_id="ctv-ckcw-moncton-hd/6814" lang="en" xmltv_id="TVPassport-6814.ca">CTV (CKCW) Moncton HD</channel>
+<channel site="tvpassport.com" site_id="ctv-cklt-saint-john-nb-hd/6815" lang="en" xmltv_id="TVPassport-6815.ca">CTV (CKLT) Saint John, NB HD</channel>
+<channel site="tvpassport.com" site_id="ctv-ckmc-tv-1-golden-prairie/13558" lang="en" xmltv_id="TVPassport-13558.ca">CTV (CKMC-TV-1) Golden Prairie</channel>
+<channel site="tvpassport.com" site_id="ctv-ckmc-tv-swift-current/13557" lang="en" xmltv_id="TVPassport-13557.ca">CTV (CKMC-TV) Swift Current</channel>
+<channel site="tvpassport.com" site_id="ctv-ckmj-tv-moose-jaw/13559" lang="en" xmltv_id="TVPassport-13559.ca">CTV (CKMJ-TV) Moose Jaw</channel>
+<channel site="tvpassport.com" site_id="ctv-ckny-north-bay-on-hd/31847" lang="en" xmltv_id="TVPassport-31847.ca">CTV (CKNY) North Bay, ON HD</channel>
+<channel site="tvpassport.com" site_id="ctv-ckny-tv-11-huntsville/13564" lang="en" xmltv_id="TVPassport-13564.ca">CTV (CKNY-TV-11) Huntsville</channel>
+<channel site="tvpassport.com" site_id="ctv-ckpr-thunder-bay-on-hd/9664" lang="en" xmltv_id="TVPassport-9664.ca">CTV (CKPR) Thunder Bay, ON HD</channel>
+<channel site="tvpassport.com" site_id="ctv-cky-winnipeg-mb-dv/3940" lang="en" xmltv_id="TVPassport-3940.ca">CTV (CKY) Winnipeg, MB DV</channel>
+<channel site="tvpassport.com" site_id="ctv-ckya-tv-fisher-branch/13545" lang="en" xmltv_id="TVPassport-13545.ca">CTV (CKYA-TV) Fisher Branch</channel>
+<channel site="tvpassport.com" site_id="ctv-ckyb-tv-1-mccreary-mb/14045" lang="en" xmltv_id="TVPassport-14045.ca">CTV (CKYB-TV-1) Mccreary, MB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckyb-tv-brandon/13546" lang="en" xmltv_id="TVPassport-13546.ca">CTV (CKYB-TV) Brandon</channel>
+<channel site="tvpassport.com" site_id="ctv-ckyd-tv-dauphin/13547" lang="en" xmltv_id="TVPassport-13547.ca">CTV (CKYD-TV) Dauphin</channel>
+<channel site="tvpassport.com" site_id="ctv-ckyf-tv-flin-flon-mb/14046" lang="en" xmltv_id="TVPassport-14046.ca">CTV (CKYF-TV) Flin Flon, MB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckyp-tv-the-pas-mb/14047" lang="en" xmltv_id="TVPassport-14047.ca">CTV (CKYP-TV) The Pas, MB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckys-tv-snow-lake-mb/14048" lang="en" xmltv_id="TVPassport-14048.ca">CTV (CKYS-TV) Snow Lake, MB</channel>
+<channel site="tvpassport.com" site_id="ctv-ckyt-tv-thompson-mb/14049" lang="en" xmltv_id="TVPassport-14049.ca">CTV (CKYT-TV) Thompson, MB</channel>
+<channel site="tvpassport.com" site_id="ctv-comedy--east-dv/3966" lang="en" xmltv_id="TVPassport-3966.ca">CTV Comedy - East DV</channel>
+<channel site="tvpassport.com" site_id="ctv-comedy--west-dv/3967" lang="en" xmltv_id="TVPassport-3967.ca">CTV Comedy - West DV</channel>
+<channel site="tvpassport.com" site_id="ctv-drama-dv/14161" lang="en" xmltv_id="TVPassport-14161.ca">CTV Drama DV</channel>
+<channel site="tvpassport.com" site_id="ctv-hd-west/4027" lang="en" xmltv_id="TVPassport-4027.ca">CTV HD West</channel>
+<channel site="tvpassport.com" site_id="ctv-life-hd/11293" lang="en" xmltv_id="TVPassport-11293.ca">CTV Life HD</channel>
+<channel site="tvpassport.com" site_id="ctv-mctv-northern-ontario-dv/3939" lang="en" xmltv_id="TVPassport-3939.ca">CTV (MCTV) Northern Ontario DV</channel>
+<channel site="tvpassport.com" site_id="ctv-montreal-cfcf-qc-dv/8380" lang="en" xmltv_id="TVPassport-8380.ca">CTV Montreal (CFCF), QC DV</channel>
+<channel site="tvpassport.com" site_id="ctv-ottawa-cjoh-on-hd/7174" lang="en" xmltv_id="TVPassport-7174.ca">CTV Ottawa (CJOH), ON HD</channel>
+<channel site="tvpassport.com" site_id="ctv-ottawa-cjoh-on-local-news-hd/9695" lang="en" xmltv_id="TVPassport-9695.ca">CTV Ottawa (CJOH), ON Local News HD</channel>
+<channel site="tvpassport.com" site_id="ctv-sci-fi-dv/3968" lang="en" xmltv_id="TVPassport-3968.ca">CTV Sci-Fi DV</channel>
+<channel site="tvpassport.com" site_id="ctv-vancouver-bc-dv/3932" lang="en" xmltv_id="TVPassport-3932.ca">CTV Vancouver, BC DV</channel>
+<channel site="tvpassport.com" site_id="discovery-velocity-hd/3887" lang="en" xmltv_id="TVPassport-3887.ca">CTV Speed HD</channel>
+<channel site="tvpassport.com" site_id="dtour--east/161" lang="en" xmltv_id="TVPassport-161.ca">DTOUR - East</channel>
+<channel site="tvpassport.com" site_id="dtour--west/1022" lang="en" xmltv_id="TVPassport-1022.ca">DTOUR - West</channel>
+<channel site="tvpassport.com" site_id="dtour-on-demand/10885" lang="en" xmltv_id="TVPassport-10885.ca">DTOUR On Demand</channel>
+<channel site="tvpassport.com" site_id="family-channel-canada--east-hd/8777" lang="en" xmltv_id="TVPassport-8777.ca">Family Channel Canada - East HD</channel>
+<channel site="tvpassport.com" site_id="family-channel-canada--west-hd/8778" lang="en" xmltv_id="TVPassport-8778.ca">Family Channel Canada - West HD</channel>
+<channel site="tvpassport.com" site_id="family-channel-on-demand/5629" lang="en" xmltv_id="TVPassport-5629.ca">Family Channel on Demand</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa--duplicate/10260" lang="en" xmltv_id="TVPassport-10260.ca">Family Channel USA - Duplicate</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-k20js-glasgow-mt/17926" lang="en" xmltv_id="TVPassport-17926.ca">Family Channel USA (K20JS) Glasgow, MT</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-k26ci-dt3-cortex-co/18211" lang="en" xmltv_id="TVPassport-18211.ca">Family Channel USA (K26CI-DT3) Cortex, CO</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-k32ey-dt4-salt-lake-city-ut/18749" lang="en" xmltv_id="TVPassport-18749.ca">Family Channel USA (K32EY-DT4) Salt Lake City, Ut</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-k48mr-fort-smith-ar/18769" lang="en" xmltv_id="TVPassport-18769.ca">Family Channel USA (K48MR) Fort Smith, AR</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-kaob-ld3-beaumont-tx/17369" lang="en" xmltv_id="TVPassport-17369.ca">Family Channel USA (KAOB-LD3) Beaumont, TX</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-kcib-ld-el-dorado-ar/12366" lang="en" xmltv_id="TVPassport-12366.ca">Family Channel USA (KCIB-LD) El Dorado, AR</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-kgec-dt3-redding-ca/12370" lang="en" xmltv_id="TVPassport-12370.ca">Family Channel USA (KGEC-DT3) Redding, CA</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-kivy-dt2-crockett-tx/18690" lang="en" xmltv_id="TVPassport-18690.ca">Family Channel USA (KIVY-DT2) Crockett, TX</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-kjep-lp-nashville-tn/12367" lang="en" xmltv_id="TVPassport-12367.ca">Family Channel USA (KJEP-LP) Nashville, TN</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-klfi-texarkana-tn/12368" lang="en" xmltv_id="TVPassport-12368.ca">Family Channel USA (KLFI) Texarkana, TN</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-klhu-lake-havasu-city-az/19399" lang="en" xmltv_id="TVPassport-19399.ca">Family Channel USA (KLHU) Lake Havasu City, AZ</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-ksdi-dt2-fresno-ca/11862" lang="en" xmltv_id="TVPassport-11862.ca">Family Channel USA (KSDI-DT2) Fresno, CA</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-ksmi-dt5-wichita-ks/18445" lang="en" xmltv_id="TVPassport-18445.ca">Family Channel USA (KSMI-DT5) Wichita, KS</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-kuto-dt2-salt-lake-city-ut/18360" lang="en" xmltv_id="TVPassport-18360.ca">Family Channel USA (KUTO-DT2) Salt Lake City, UT</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-kvvv-ld5-houston-tx/16697" lang="en" xmltv_id="TVPassport-16697.ca">Family Channel USA (KVVV-LD5) Houston, TX</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-w05cj-key-west-fl/12379" lang="en" xmltv_id="TVPassport-12379.ca">Family Channel USA (W05CJ) Key West, FL</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wagv-dt4-knoxville-tn/17649" lang="en" xmltv_id="TVPassport-17649.ca">Family Channel USA (WAGV-DT4) Knoxville, TN</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wann-cd6-atlanta-ga/12382" lang="en" xmltv_id="TVPassport-12382.ca">Family Channel USA (WANN-CD6) Atlanta, GA</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-waug-dt2-raleigh-nc/18199" lang="en" xmltv_id="TVPassport-18199.ca">Family Channel USA (WAUG-DT2) Raleigh, NC</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wfny-dt2-albany-ny/18000" lang="en" xmltv_id="TVPassport-18000.ca">Family Channel USA (WFNY-DT2) Albany, NY</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wkxt-knoxville-tn/11900" lang="en" xmltv_id="TVPassport-11900.ca">Family Channel USA (WKXT) Knoxville, TN</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wlep-dt2-erie-pa/11901" lang="en" xmltv_id="TVPassport-11901.ca">Family Channel USA (WLEP-DT2) Erie, PA</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-woot-dt6-chattanooga-tn/10797" lang="en" xmltv_id="TVPassport-10797.ca">Family Channel USA (WOOT-DT6) Chattanooga, TN</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wpmf-cd-miami-fl/12380" lang="en" xmltv_id="TVPassport-12380.ca">Family Channel USA (WPMF-CD) Miami, FL</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wqmk-lp-opelika-al/12365" lang="en" xmltv_id="TVPassport-12365.ca">Family Channel USA (WQMK-LP) Opelika, AL</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wrtd-dt3-birmingham-al/11895" lang="en" xmltv_id="TVPassport-11895.ca">Family Channel USA (WRTD-DT3) Birmingham, AL</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wscf-lp-melbourne-fl/12381" lang="en" xmltv_id="TVPassport-12381.ca">Family Channel USA (WSCF-LP) Melbourne, FL</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wsfg-dt5-berry-al/17558" lang="en" xmltv_id="TVPassport-17558.ca">Family Channel USA (WSFG-DT5) Berry, AL</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wssf-ld5-birmingham-al/17518" lang="en" xmltv_id="TVPassport-17518.ca">Family Channel USA (WSSF-LD5) Birmingham, AL</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wuwb-dt4-west-branch-mi/14169" lang="en" xmltv_id="TVPassport-14169.ca">Family Channel USA (WUWB-DT4) West Branch, MI</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wuwt-dt2-paducah-ky/17399" lang="en" xmltv_id="TVPassport-17399.ca">Family Channel USA (WUWT-DT2) Paducah, KY</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa-wyyw-dt2-evansville-in/17314" lang="en" xmltv_id="TVPassport-17314.ca">Family Channel USA (WYYW-DT2) Evansville, IN</channel>
+<channel site="tvpassport.com" site_id="family-channel-usa/12369" lang="en" xmltv_id="TVPassport-12369.ca">Family Channel USA</channel>
+<channel site="tvpassport.com" site_id="family-jr-on-demand-hd/9194" lang="en" xmltv_id="TVPassport-9194.ca">Family Jr. On Demand HD</channel>
+<channel site="tvpassport.com" site_id="ginx-esports-tv-canada-hd/10894" lang="en" xmltv_id="TVPassport-10894.ca">Super Channel Quest HD</channel>
+<channel site="tvpassport.com" site_id="global--network/1233" lang="en" xmltv_id="TVPassport-1233.ca">Global - Network</channel>
+<channel site="tvpassport.com" site_id="global-bc-cfen-tv-2-enderby-bc/13964" lang="en" xmltv_id="TVPassport-13964.ca">Global BC (CFEN-TV-2) Enderby, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cffi-tv-2-malakwa-bc/13965" lang="en" xmltv_id="TVPassport-13965.ca">Global BC (CFFI-TV-2) Malakwa, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cffl-tv-1-fraser-lake-bc/13966" lang="en" xmltv_id="TVPassport-13966.ca">Global BC (CFFL-TV-1) Fraser Lake, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cfho-tv-1-smithers-bc/13913" lang="en" xmltv_id="TVPassport-13913.ca">Global BC (CFHO-TV-1) Smithers, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cfho-tv-2-telkwa-bc/13914" lang="en" xmltv_id="TVPassport-13914.ca">Global BC (CFHO-TV-2) Telkwa, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cfho-tv-houston-bc/13982" lang="en" xmltv_id="TVPassport-13982.ca">Global BC (CFHO-TV) Houston, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cfib-tv-little-fort-bc/13915" lang="en" xmltv_id="TVPassport-13915.ca">Global BC (CFIB-TV) Little Fort, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cfty-tv-topley-bc/13917" lang="en" xmltv_id="TVPassport-13917.ca">Global BC (CFTY-TV) Topley, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch2013-mcbride-bc/13918" lang="en" xmltv_id="TVPassport-13918.ca">Global BC (CH2013) McBride, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch2030-endako-bc/13919" lang="en" xmltv_id="TVPassport-13919.ca">Global BC (CH2030) Endako, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch2385-chetwynd-bc/13926" lang="en" xmltv_id="TVPassport-13926.ca">Global BC (CH2385) Chetwynd, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch2518-logan-lake-bc/13927" lang="en" xmltv_id="TVPassport-13927.ca">Global BC (CH2518) Logan Lake, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch2737-parson-bc/13929" lang="en" xmltv_id="TVPassport-13929.ca">Global BC (CH2737) Parson, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch2798-granisle-bc/13983" lang="en" xmltv_id="TVPassport-13983.ca">Global BC (CH2798) Granisle, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch3033-north-pine-bc/13984" lang="en" xmltv_id="TVPassport-13984.ca">Global BC (CH3033) North Pine, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch3035-fort-st-james-bc/13985" lang="en" xmltv_id="TVPassport-13985.ca">Global BC (CH3035) Fort St James, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch4445-donald-station-bc/13968" lang="en" xmltv_id="TVPassport-13968.ca">Global BC (CH4445) Donald Station, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch4552-pemberton-bc/13969" lang="en" xmltv_id="TVPassport-13969.ca">Global BC (CH4552) Pemberton, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch4558-moberly-lake-bc/13970" lang="en" xmltv_id="TVPassport-13970.ca">Global BC (CH4558) Moberly Lake, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch4576-darcy-bc/13930" lang="en" xmltv_id="TVPassport-13930.ca">Global BC (CH4576) D'Arcy, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch4579-hagensborg-bc/13931" lang="en" xmltv_id="TVPassport-13931.ca">Global BC (CH4579) Hagensborg, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch5645-crescent-valley-bc/13920" lang="en" xmltv_id="TVPassport-13920.ca">Global BC (CH5645) Crescent Valley, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch5652-passmore-bc/13921" lang="en" xmltv_id="TVPassport-13921.ca">Global BC (CH5652) Passmore, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch5668-new-denver-bc/13924" lang="en" xmltv_id="TVPassport-13924.ca">Global BC (CH5668) New Denver, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ch5669-new-denver-bc/13925" lang="en" xmltv_id="TVPassport-13925.ca">Global BC (CH5669) New Denver, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chac-tv-2-ashcroft-bc/13932" lang="en" xmltv_id="TVPassport-13932.ca">Global BC (CHAC-TV-2) Ashcroft, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-dt-1-chilliwack-bc/14079" lang="en" xmltv_id="TVPassport-14079.ca">Global BC (CHAN-DT-1) Chilliwack, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-dt-4-courtenay-bc/14080" lang="en" xmltv_id="TVPassport-14080.ca">Global BC (CHAN-DT-4) Courtenay, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-dt-6-wilson-creek-bc/14081" lang="en" xmltv_id="TVPassport-14081.ca">Global BC (CHAN-DT-6) Wilson Creek, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-tv-1-chilliwack-bc/13933" lang="en" xmltv_id="TVPassport-13933.ca">Global BC (CHAN-TV-1) Chilliwack, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-tv-2-bowen-island-bc/13934" lang="en" xmltv_id="TVPassport-13934.ca">Global BC (CHAN-TV-2) Bowen Island, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-tv-3-squamish-bc/13935" lang="en" xmltv_id="TVPassport-13935.ca">Global BC (CHAN-TV-3) Squamish, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-tv-4-courtenay-bc/13936" lang="en" xmltv_id="TVPassport-13936.ca">Global BC (CHAN-TV-4) Courtenay, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-tv-5-brackendale-bc/13937" lang="en" xmltv_id="TVPassport-13937.ca">Global BC (CHAN-TV-5) Brackendale, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chan-tv-7-whistler-bc/13939" lang="en" xmltv_id="TVPassport-13939.ca">Global BC (CHAN-TV-7) Whistler, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chbl-tv-ootsa-lake-bc/13940" lang="en" xmltv_id="TVPassport-13940.ca">Global BC (CHBL-TV) Ootsa Lake, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chcx-tv-campbell-road-bc/13941" lang="en" xmltv_id="TVPassport-13941.ca">Global BC (CHCX-TV) Campbell Road, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chkc-tv-5-keremeosolalla-bc/13942" lang="en" xmltv_id="TVPassport-13942.ca">Global BC (CHKC-TV-5) Keremeos/Olalla, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chkl-dt-1-penticton-bc/13944" lang="en" xmltv_id="TVPassport-13944.ca">Global BC (CHKL-DT-1) Penticton, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chkl-dt-2-vernon-bc/13945" lang="en" xmltv_id="TVPassport-13945.ca">Global BC (CHKL-DT-2) Vernon, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chkl-dt-kelowna-bc/13943" lang="en" xmltv_id="TVPassport-13943.ca">Global BC (CHKL-DT) Kelowna, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chkl-tv-3-revelstoke-bc/13946" lang="en" xmltv_id="TVPassport-13946.ca">Global BC (CHKL-TV-3) Revelstoke, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chkm-tv-1-pritchard-bc/13948" lang="en" xmltv_id="TVPassport-13948.ca">Global BC (CHKM-TV-1) Pritchard, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chlp-tv-mcclure-bc/13949" lang="en" xmltv_id="TVPassport-13949.ca">Global BC (CHLP-TV) McClure, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-chnj-tv-1-apex-mountain-bc/13950" lang="en" xmltv_id="TVPassport-13950.ca">Global BC (CHNJ-TV-1) Apex Mountain, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ciac-tv-alexis-creek-bc/13951" lang="en" xmltv_id="TVPassport-13951.ca">Global BC (CIAC-TV) Alexis Creek, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cial-tv-1-anahim-lake-bc/13952" lang="en" xmltv_id="TVPassport-13952.ca">Global BC (CIAL-TV-1) Anahim Lake, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cifg-tv-prince-george-bc/13953" lang="en" xmltv_id="TVPassport-13953.ca">Global BC (CIFG-TV) Prince George, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cily-tv-2-lytton-bc/13954" lang="en" xmltv_id="TVPassport-13954.ca">Global BC (CILY-TV-2) Lytton, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cipl-tv-peachland-bc/13955" lang="en" xmltv_id="TVPassport-13955.ca">Global BC (CIPL-TV) Peachland, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cipv-tv-pavilion-lake-bc/13956" lang="en" xmltv_id="TVPassport-13956.ca">Global BC (CIPV-TV) Pavilion Lake, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cisr-tv-1-grand-forks-bc/13958" lang="en" xmltv_id="TVPassport-13958.ca">Global BC (CISR-TV-1) Grand Forks, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cisr-tv-santa-rosa-bc/13957" lang="en" xmltv_id="TVPassport-13957.ca">Global BC (CISR-TV) Santa Rosa, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-citm-tv-1-williams-lake-bc/13960" lang="en" xmltv_id="TVPassport-13960.ca">Global BC (CITM-TV-1) Williams Lake, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-citm-tv-2-quesnel-bc/13961" lang="en" xmltv_id="TVPassport-13961.ca">Global BC (CITM-TV-2) Quesnel, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-citm-tv-100-mile-house-bc/13959" lang="en" xmltv_id="TVPassport-13959.ca">Global BC (CITM-TV) 100 Mile House, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cjcc-tv-cherryville-bc/13971" lang="en" xmltv_id="TVPassport-13971.ca">Global BC (CJCC-TV) Cherryville, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cjna-tv-2-spences-bridge-bc/13972" lang="en" xmltv_id="TVPassport-13972.ca">Global BC (CJNA-TV-2) Spences Bridge, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ckhs-tv-burns-lake-bc/13973" lang="en" xmltv_id="TVPassport-13973.ca">Global BC (CKHS-TV) Burns Lake, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ckkm-tv-oliverosoyoos-bc/13974" lang="en" xmltv_id="TVPassport-13974.ca">Global BC (CKKM-TV) Oliver/Osoyoos, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-ckrr-tv-2-rimrock-bc/13975" lang="en" xmltv_id="TVPassport-13975.ca">Global BC (CKRR-TV-2) Rimrock, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cktn-tv-1-castlegar-bc/13977" lang="en" xmltv_id="TVPassport-13977.ca">Global BC (CKTN-TV-1) Castlegar, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cktn-tv-2-taghum-bc/13978" lang="en" xmltv_id="TVPassport-13978.ca">Global BC (CKTN-TV-2) Taghum, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cktn-tv-3-nelson-bc/13979" lang="en" xmltv_id="TVPassport-13979.ca">Global BC (CKTN-TV-3) Nelson, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cktn-tv-4-creston-bc/13980" lang="en" xmltv_id="TVPassport-13980.ca">Global BC (CKTN-TV-4) Creston, BC</channel>
+<channel site="tvpassport.com" site_id="global-bc-cktn-tv-trail-bc/13976" lang="en" xmltv_id="TVPassport-13976.ca">Global BC (CKTN-TV) Trail, BC</channel>
+<channel site="tvpassport.com" site_id="global-cfgc-dt2-north-bay/13587" lang="en" xmltv_id="TVPassport-13587.ca">Global (CFGC-DT2) North Bay</channel>
+<channel site="tvpassport.com" site_id="global-cfgc-dt-sudbury/13586" lang="en" xmltv_id="TVPassport-13586.ca">Global (CFGC-DT) Sudbury</channel>
+<channel site="tvpassport.com" site_id="global-cfre-regina-sk-hd/6429" lang="en" xmltv_id="TVPassport-6429.ca">Global (CFRE) Regina, SK HD</channel>
+<channel site="tvpassport.com" site_id="global-cfre-tv-2-fort-quappelle-sk/13809" lang="en" xmltv_id="TVPassport-13809.ca">Global (CFRE-TV-2) Fort Qu'Appelle, SK</channel>
+<channel site="tvpassport.com" site_id="global-cfsk-saskatoon-sk-dv/7590" lang="en" xmltv_id="TVPassport-7590.ca">Global (CFSK) Saskatoon, SK DV</channel>
+<channel site="tvpassport.com" site_id="global-chbc-dt-1-penticton-bc/13833" lang="en" xmltv_id="TVPassport-13833.ca">Global (CHBC-DT-1) Penticton, BC</channel>
+<channel site="tvpassport.com" site_id="global-chbc-dt-2-vernon-bc/13834" lang="en" xmltv_id="TVPassport-13834.ca">Global (CHBC-DT-2) Vernon, BC</channel>
+<channel site="tvpassport.com" site_id="global-chbc-okanagan-valley-bc-hd/6601" lang="en" xmltv_id="TVPassport-6601.ca">Global (CHBC) Okanagan Valley, BC HD</channel>
+<channel site="tvpassport.com" site_id="global-chbc-tv-3-oliver-bc/13835" lang="en" xmltv_id="TVPassport-13835.ca">Global (CHBC-TV-3) Oliver, BC</channel>
+<channel site="tvpassport.com" site_id="global-chbc-tv-4-salmon-arm-bc/13836" lang="en" xmltv_id="TVPassport-13836.ca">Global (CHBC-TV-4) Salmon Arm, BC</channel>
+<channel site="tvpassport.com" site_id="global-chbc-tv-5-enderby-bc/13837" lang="en" xmltv_id="TVPassport-13837.ca">Global (CHBC-TV-5) Enderby, BC</channel>
+<channel site="tvpassport.com" site_id="global-chbc-tv-7-penticton-bc/13838" lang="en" xmltv_id="TVPassport-13838.ca">Global (CHBC-TV-7) Penticton, BC</channel>
+<channel site="tvpassport.com" site_id="global-chbc-tv-8-canoe-bc/13839" lang="en" xmltv_id="TVPassport-13839.ca">Global (CHBC-TV-8) Canoe, BC</channel>
+<channel site="tvpassport.com" site_id="global-chbc-tv-9-apex-mountain-bc/13840" lang="en" xmltv_id="TVPassport-13840.ca">Global (CHBC-TV-9) Apex Mountain, BC</channel>
+<channel site="tvpassport.com" site_id="global-chex-peterborough-on-hd/9697" lang="en" xmltv_id="TVPassport-9697.ca">Global (CHEX) Peterborough, ON HD</channel>
+<channel site="tvpassport.com" site_id="global-chex-tv-2-durham-on-hd/9696" lang="en" xmltv_id="TVPassport-9696.ca">Global (CHEX-TV-2) Durham, ON HD</channel>
+<channel site="tvpassport.com" site_id="global-chkm-kamloops-bc-hd/11598" lang="en" xmltv_id="TVPassport-11598.ca">Global (CHKM) Kamloops, BC HD</channel>
+<channel site="tvpassport.com" site_id="global-chnb-dt-1-fredericton-nb/14034" lang="en" xmltv_id="TVPassport-14034.ca">Global (CHNB-DT-1) Fredericton, NB</channel>
+<channel site="tvpassport.com" site_id="global-chnb-saint-john-nb-hd/31762" lang="en" xmltv_id="TVPassport-31762.ca">Global (CHNB) Saint John, NB HD</channel>
+<channel site="tvpassport.com" site_id="global-chnb-tv-13-miramichi-nb/14016" lang="en" xmltv_id="TVPassport-14016.ca">Global (CHNB-TV-13) Miramichi, NB</channel>
+<channel site="tvpassport.com" site_id="global-christian-network/9244" lang="en" xmltv_id="TVPassport-9244.ca">Global Christian Network</channel>
+<channel site="tvpassport.com" site_id="global-cict-calgary-ab-dv/7596" lang="en" xmltv_id="TVPassport-7596.ca">Global (CICT) Calgary, AB DV</channel>
+<channel site="tvpassport.com" site_id="global-cict-tv-1-drumheller-ab/13831" lang="en" xmltv_id="TVPassport-13831.ca">Global (CICT-TV-1) Drumheller, AB</channel>
+<channel site="tvpassport.com" site_id="global-cict-tv-2-baff-ab/13832" lang="en" xmltv_id="TVPassport-13832.ca">Global (CICT-TV-2) Baff, AB</channel>
+<channel site="tvpassport.com" site_id="global-cifg-prince-george-bc-hd/11599" lang="en" xmltv_id="TVPassport-11599.ca">Global (CIFG) Prince George, BC HD</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-3-moncton-nb/14038" lang="en" xmltv_id="TVPassport-14038.ca">Global (CIHF-DT-3) Moncton, NB</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-4-truro-ns/14021" lang="en" xmltv_id="TVPassport-14021.ca">Global (CIHF-DT-4) Truro, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-5-wolfville-ns/14023" lang="en" xmltv_id="TVPassport-14023.ca">Global (CIHF-DT-5) Wolfville, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-6-bridgewater-ns/14025" lang="en" xmltv_id="TVPassport-14025.ca">Global (CIHF-DT-6) Bridgewater, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-7-sydney-ns/14027" lang="en" xmltv_id="TVPassport-14027.ca">Global (CIHF-DT-7) Sydney, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-8-new-glasgow-ns/14029" lang="en" xmltv_id="TVPassport-14029.ca">Global (CIHF-DT-8) New Glasgow, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-9-shelburne-ns/14031" lang="en" xmltv_id="TVPassport-14031.ca">Global (CIHF-DT-9) Shelburne, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-10-yarmouth-ns/14009" lang="en" xmltv_id="TVPassport-14009.ca">Global (CIHF-DT-10) Yarmouth, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-11-woodstock-nb/14012" lang="en" xmltv_id="TVPassport-14012.ca">Global (CIHF-DT-11) Woodstock, NB</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-12-st-stephen-nb/14014" lang="en" xmltv_id="TVPassport-14014.ca">Global (CIHF-DT-12) St Stephen, NB</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-14-charlottetown-pe-hd/31763" lang="en" xmltv_id="TVPassport-31763.ca">Global (CIHF-DT-14) Charlottetown, PE HD</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-15-antigonish-ns/14017" lang="en" xmltv_id="TVPassport-14017.ca">Global (CIHF-DT-15) Antigonish, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-dt-16-mulgrave-ns/14019" lang="en" xmltv_id="TVPassport-14019.ca">Global (CIHF-DT-16) Mulgrave, NS</channel>
+<channel site="tvpassport.com" site_id="global-cihf-maritimes-nb-only-hd/10695" lang="en" xmltv_id="TVPassport-10695.ca">Global (CIHF) Maritimes (N.B. only) HD</channel>
+<channel site="tvpassport.com" site_id="global-cihf-tv-15-antigonish-ns/13829" lang="en" xmltv_id="TVPassport-13829.ca">Global (CIHF-TV-15) Antigonish, NS</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-4-owen-sound/13577" lang="en" xmltv_id="TVPassport-13577.ca">Global (CIII-DT-4) Owen Sound</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-6-ottawa/13578" lang="en" xmltv_id="TVPassport-13578.ca">Global (CIII-DT-6) Ottawa</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-7-midland/13579" lang="en" xmltv_id="TVPassport-13579.ca">Global (CIII-DT-7) Midland</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-12-sault-ste-marie/13580" lang="en" xmltv_id="TVPassport-13580.ca">Global (CIII-DT-12) Sault Ste. Marie</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-13-timmins/13581" lang="en" xmltv_id="TVPassport-13581.ca">Global (CIII-DT-13) Timmins</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-22-stevenson/13582" lang="en" xmltv_id="TVPassport-13582.ca">Global (CIII-DT-22) Stevenson</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-27-peterborough-hd/31545" lang="en" xmltv_id="TVPassport-31545.ca">Global (CIII-DT-27) Peterborough HD</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-29-sarnia/13584" lang="en" xmltv_id="TVPassport-13584.ca">Global (CIII-DT-29) Sarnia</channel>
+<channel site="tvpassport.com" site_id="global-ciii-dt-41-toronto-hd/13808" lang="en" xmltv_id="TVPassport-13808.ca">Global (CIII-DT-41) Toronto HD</channel>
+<channel site="tvpassport.com" site_id="global-ciii-tv-2-bancroft/13576" lang="en" xmltv_id="TVPassport-13576.ca">Global (CIII-TV-2) Bancroft</channel>
+<channel site="tvpassport.com" site_id="global-ciii-tv-6-ottawa-hd/13611" lang="en" xmltv_id="TVPassport-13611.ca">Global (CIII-TV-6) Ottawa HD</channel>
+<channel site="tvpassport.com" site_id="global-cisa-lethbridge-ab-hd/6435" lang="en" xmltv_id="TVPassport-6435.ca">Global (CISA) Lethbridge, AB HD</channel>
+<channel site="tvpassport.com" site_id="global-cisa-tv-1-burmis-ab/13815" lang="en" xmltv_id="TVPassport-13815.ca">Global (CISA-TV-1) Burmis, AB</channel>
+<channel site="tvpassport.com" site_id="global-cisa-tv-2-brooks-ab/13816" lang="en" xmltv_id="TVPassport-13816.ca">Global (CISA-TV-2) Brooks, AB</channel>
+<channel site="tvpassport.com" site_id="global-cisa-tv-3-coleman-ab/13817" lang="en" xmltv_id="TVPassport-13817.ca">Global (CISA-TV-3) Coleman, AB</channel>
+<channel site="tvpassport.com" site_id="global-cisa-tv-4-waterton-park-ab/13818" lang="en" xmltv_id="TVPassport-13818.ca">Global (CISA-TV-4) Waterton Park, AB</channel>
+<channel site="tvpassport.com" site_id="global-cisa-tv-5-pincher-creek-ab/13819" lang="en" xmltv_id="TVPassport-13819.ca">Global (CISA-TV-5) Pincher Creek, AB</channel>
+<channel site="tvpassport.com" site_id="global-citv-dt-1-red-deer-ab/13814" lang="en" xmltv_id="TVPassport-13814.ca">Global (CITV-DT-1) Red Deer, AB</channel>
+<channel site="tvpassport.com" site_id="global-citv-edmonton-ab-hd/6436" lang="en" xmltv_id="TVPassport-6436.ca">Global (CITV) Edmonton, AB HD</channel>
+<channel site="tvpassport.com" site_id="global-ckmi-dt-1-quebec/13812" lang="en" xmltv_id="TVPassport-13812.ca">Global (CKMI-DT-1) Quebec</channel>
+<channel site="tvpassport.com" site_id="global-ckmi-dt-2-sherbrooke-qc/13813" lang="en" xmltv_id="TVPassport-13813.ca">Global (CKMI-DT-2) Sherbrooke, QC</channel>
+<channel site="tvpassport.com" site_id="global-ckmi-quebec-hd/6437" lang="en" xmltv_id="TVPassport-6437.ca">Global (CKMI) Quebec HD</channel>
+<channel site="tvpassport.com" site_id="global-cknd-dt-2-minnedosa-mb/14068" lang="en" xmltv_id="TVPassport-14068.ca">Global (CKND-DT-2) Minnedosa, MB</channel>
+<channel site="tvpassport.com" site_id="global-cknd-winnipeg-mb-dv/3957" lang="en" xmltv_id="TVPassport-3957.ca">Global (CKND) Winnipeg, MB DV</channel>
+<channel site="tvpassport.com" site_id="global-ckws-dt-1-brighton-on/13403" lang="en" xmltv_id="TVPassport-13403.ca">Global (CKWS-DT-1) Brighton, ON</channel>
+<channel site="tvpassport.com" site_id="global-ckws-kingston-on-hd/9694" lang="en" xmltv_id="TVPassport-9694.ca">Global (CKWS) Kingston, ON HD</channel>
+<channel site="tvpassport.com" site_id="global-ckws-tv-2-prescott-on/13404" lang="en" xmltv_id="TVPassport-13404.ca">Global (CKWS-TV-2) Prescott, ON</channel>
+<channel site="tvpassport.com" site_id="global-ckws-tv-3-smiths-falls-on/13405" lang="en" xmltv_id="TVPassport-13405.ca">Global (CKWS-TV-3) Smiths Falls, ON</channel>
+<channel site="tvpassport.com" site_id="global-k24ku-d-chinook-mt/13820" lang="en" xmltv_id="TVPassport-13820.ca">Global (K24KU-D) Chinook, MT</channel>
+<channel site="tvpassport.com" site_id="global-k36dk-d-joplin-mt/13821" lang="en" xmltv_id="TVPassport-13821.ca">Global (K36DK-D) Joplin, MT</channel>
+<channel site="tvpassport.com" site_id="global-mall-kyaz-dt6-houston-tx/15503" lang="en" xmltv_id="TVPassport-15503.ca">Global Mall (KYAZ-DT6) Houston, TX</channel>
+<channel site="tvpassport.com" site_id="global-mall-tv-wacp-dt8-atlantic-city-pa/34668" lang="en" xmltv_id="TVPassport-34668.ca">Global Mall TV (WACP-DT8) Atlantic City, PA</channel>
+<channel site="tvpassport.com" site_id="global-news-bc1-hd/10981" lang="en" xmltv_id="TVPassport-10981.ca">Global News: BC1 HD</channel>
+<channel site="tvpassport.com" site_id="global-on-demand/8021" lang="en" xmltv_id="TVPassport-8021.ca">Global On Demand</channel>
+<channel site="tvpassport.com" site_id="global-sports-network/31960" lang="en" xmltv_id="TVPassport-31960.ca">Global Sports Network</channel>
+<channel site="tvpassport.com" site_id="hollywood-suite-go/16838" lang="en" xmltv_id="TVPassport-16838.ca">Hollywood Suite Go</channel>
+<channel site="tvpassport.com" site_id="hollywood-suite-on-demand/11320" lang="en" xmltv_id="TVPassport-11320.ca">Hollywood Suite On Demand</channel>
+<channel site="tvpassport.com" site_id="much-music-on-demand/7746" lang="en" xmltv_id="TVPassport-7746.ca">Much Music On Demand</channel>
+<channel site="tvpassport.com" site_id="newsmax-2-kfpb-ld6-globe-az/16740" lang="en" xmltv_id="TVPassport-16740.ca">Family Channel (KFPB-LD6) Phoenix, AZ</channel>
+<channel site="tvpassport.com" site_id="showcase-canada--dup/1029" lang="en" xmltv_id="TVPassport-1029.ca">Showcase Canada - dup</channel>
+<channel site="tvpassport.com" site_id="showcase-on-demand/10816" lang="en" xmltv_id="TVPassport-10816.ca">Showcase On Demand</channel>
+<channel site="tvpassport.com" site_id="slice-on-demand-hd/10844" lang="en" xmltv_id="TVPassport-10844.ca">Slice On Demand HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-4k/19278" lang="en" xmltv_id="TVPassport-19278.ca">Sportsnet 4K</channel>
+<channel site="tvpassport.com" site_id="sportsnet-canucks-hd/8630" lang="en" xmltv_id="TVPassport-8630.ca">Sportsnet Canucks HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-east--satellitedigital-hd/16161" lang="en" xmltv_id="TVPassport-16161.ca">Sportsnet (East) - Satellite/Digital HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-east-hd/6043" lang="en" xmltv_id="TVPassport-6043.ca">Sportsnet (East) HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-flames-hd/8491" lang="en" xmltv_id="TVPassport-8491.ca">Sportsnet Flames HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-oilers-hd/8493" lang="en" xmltv_id="TVPassport-8493.ca">Sportsnet Oilers HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-one-4k/19279" lang="en" xmltv_id="TVPassport-19279.ca">Sportsnet One 4K</channel>
+<channel site="tvpassport.com" site_id="sportsnet-ontario--ottawa-area/299" lang="en" xmltv_id="TVPassport-299.ca">Sportsnet (Ontario) - Ottawa area</channel>
+<channel site="tvpassport.com" site_id="sportsnet-ontario--satellitedigital-hd/16162" lang="en" xmltv_id="TVPassport-16162.ca">Sportsnet (Ontario) - Satellite/Digital HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-ontario--toronto-area/300" lang="en" xmltv_id="TVPassport-300.ca">Sportsnet (Ontario) - Toronto area</channel>
+<channel site="tvpassport.com" site_id="sportsnet-pacific--satellitedigital-hd/16163" lang="en" xmltv_id="TVPassport-16163.ca">Sportsnet (Pacific) - Satellite/Digital HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-pacific-hd/6042" lang="en" xmltv_id="TVPassport-6042.ca">Sportsnet (Pacific) HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-pittsburgh-hd/4519" lang="en" xmltv_id="TVPassport-4519.ca">SportsNet Pittsburgh HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-rocky-mountain--utah-hd/30764" lang="en" xmltv_id="TVPassport-30764.ca">Sportsnet Rocky Mountain - Utah HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-rocky-mountains--west/11277" lang="en" xmltv_id="TVPassport-11277.ca">Sportsnet Rocky Mountains - West</channel>
+<channel site="tvpassport.com" site_id="sportsnet-rocky-mountains-hd/4468" lang="en" xmltv_id="TVPassport-4468.ca">Sportsnet Rocky Mountains HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-west--satellitedigital-hd/16164" lang="en" xmltv_id="TVPassport-16164.ca">Sportsnet (West) - Satellite/Digital HD</channel>
+<channel site="tvpassport.com" site_id="sportsnet-west-hd/6041" lang="en" xmltv_id="TVPassport-6041.ca">Sportsnet (West) HD</channel>
+<channel site="tvpassport.com" site_id="super-channel-fuse-dv/8381" lang="en" xmltv_id="TVPassport-8381.ca">Super Channel Fuse DV</channel>
+<channel site="tvpassport.com" site_id="super-channel-heart--home-hd/4839" lang="en" xmltv_id="TVPassport-4839.ca">Super Channel Heart &amp; Home	 HD</channel>
+<channel site="tvpassport.com" site_id="super-channel-on-demand-hd/10884" lang="en" xmltv_id="TVPassport-10884.ca">Super Channel on Demand HD</channel>
+<channel site="tvpassport.com" site_id="super-channel-vault-hd/10893" lang="en" xmltv_id="TVPassport-10893.ca">Super Channel Vault HD</channel>
+<channel site="tvpassport.com" site_id="teletoon-jr-on-demand/7701" lang="en" xmltv_id="TVPassport-7701.ca">Teletoon Jr. On Demand</channel>
+<channel site="tvpassport.com" site_id="teletoon-on-demand/6637" lang="en" xmltv_id="TVPassport-6637.ca">Teletoon On Demand</channel>
+<channel site="tvpassport.com" site_id="treehouse-on-demand/3633" lang="en" xmltv_id="TVPassport-3633.ca">Treehouse On Demand</channel>
+<channel site="tvpassport.com" site_id="tsn2--no-habs-hd/32779" lang="en" xmltv_id="TVPassport-32779.ca">TSN2 - No Habs HD</channel>
+<channel site="tvpassport.com" site_id="tsn5-4k/35986" lang="en" xmltv_id="TVPassport-35986.ca">TSN5 4K</channel>
+<channel site="tvpassport.com" site_id="tvo-cica-dt-toronto-on/13887" lang="en" xmltv_id="TVPassport-13887.ca">TVO (CICA-DT) Toronto, ON</channel>
+<channel site="tvpassport.com" site_id="tvo-cico-dt-9-thunder-bay-on/13886" lang="en" xmltv_id="TVPassport-13886.ca">TVO (CICO-DT-9) Thunder Bay, ON</channel>
+<channel site="tvpassport.com" site_id="tvo-cico-dt-18-london-on/13884" lang="en" xmltv_id="TVPassport-13884.ca">TVO (CICO-DT-18) London, ON</channel>
+<channel site="tvpassport.com" site_id="tvo-cico-dt-24-ottawa-on/13885" lang="en" xmltv_id="TVPassport-13885.ca">TVO (CICO-DT-24) Ottawa, ON</channel>
+<channel site="tvpassport.com" site_id="tvo-cico-dt-28-kitchener-on/13883" lang="en" xmltv_id="TVPassport-13883.ca">TVO (CICO-DT-28) Kitchener, ON</channel>
+<channel site="tvpassport.com" site_id="tvo-cico-dt-32-windsor-on/13888" lang="en" xmltv_id="TVPassport-13888.ca">TVO (CICO-DT-32) Windsor, ON</channel>
+<channel site="tvpassport.com" site_id="tvo-cico-dt-53-belleville-on/13880" lang="en" xmltv_id="TVPassport-13880.ca">TVO (CICO-DT-53) Belleville, ON</channel>
+<channel site="tvpassport.com" site_id="tvo-cico-dt-59-chatham-on/13881" lang="en" xmltv_id="TVPassport-13881.ca">TVO (CICO-DT-59) Chatham, ON</channel>
+<channel site="tvpassport.com" site_id="tvo-cico-dt-92-cloyne-on/13882" lang="en" xmltv_id="TVPassport-13882.ca">TVO (CICO-DT-92) Cloyne, ON</channel>
+<channel site="tvpassport.com" site_id="ytv-on-demand/2463" lang="en" xmltv_id="TVPassport-2463.ca">YTV On Demand</channel>
+<channel site="tvpassport.com" site_id="ytv-youth-television--east-dv/7592" lang="en" xmltv_id="TVPassport-7592.ca">YTV (Youth Television) - East DV</channel>
+<channel site="tvpassport.com" site_id="ytv-youth-television--pacific-dv/8401" lang="en" xmltv_id="TVPassport-8401.ca">YTV (Youth Television) - Pacific DV</channel>
+<channel site="tvhebdo.com" site_id="adsm/ADSM" lang="fr" xmltv_id="AdultSwim.ca@SD">Adult Swim SD</channel>
+<channel site="tvhebdo.com" site_id="amit/AMIT" lang="fr" xmltv_id="AMItele.ca@SD">AMI-Télé</channel>
+<channel site="tvhebdo.com" site_id="bet/BET" lang="fr" xmltv_id="BET.ca@SD">BLACK ENTERTAINMENT</channel>
+<channel site="tvhebdo.com" site_id="bnnb/BNNB" lang="fr" xmltv_id="BNNBloomberg.ca@SD">BNN Bloomberg</channel>
+<channel site="tvhebdo.com" site_id="cgtv/GAMETV" lang="fr" xmltv_id="GameTV.ca@SD">GAME TV</channel>
+<channel site="tvhebdo.com" site_id="chh/CITYM" lang="fr" xmltv_id="CJNTDT.ca@SD">CJNT (Metro 14)</channel>
+<channel site="tvhebdo.com" site_id="city/CITY" lang="fr" xmltv_id="CITYDT.ca@SD">CITY</channel>
+<channel site="tvhebdo.com" site_id="clif/CLIF" lang="fr" xmltv_id="CTVLifeChannel.ca@SD">CTV LIFE SD</channel>
+<channel site="tvhebdo.com" site_id="cmdy/CMDY" lang="fr" xmltv_id="CTVComedyChannel.ca@SD">CTV Comedy SD</channel>
+<channel site="tvhebdo.com" site_id="cook/COOK" lang="fr" xmltv_id="CookingChannel.ca@SD">Cooking Channel SD</channel>
+<channel site="tvhebdo.com" site_id="cpac/CPAC" lang="fr" xmltv_id="CPACFrench.ca@SD">CPAC</channel>
+<channel site="tvhebdo.com" site_id="crv/CRV" lang="fr" xmltv_id="Crave1.ca@SD">Crave 1</channel>
+<channel site="tvhebdo.com" site_id="ctv/CFCF" lang="fr" xmltv_id="CFCFDT.ca@SD">CFCF</channel>
+<channel site="tvhebdo.com" site_id="ctv/CIVT" lang="fr" xmltv_id="CIVTDT.ca@SD">CIVT</channel>
+<channel site="tvhebdo.com" site_id="disf/DISF" lang="fr" xmltv_id="LaChaineDisney.ca@SD">La chaîne Disney</channel>
+<channel site="tvhebdo.com" site_id="drma/DRMA" lang="fr" xmltv_id="CTVDramaChannel.ca@SD">CTV Drama SD</channel>
+<channel site="tvhebdo.com" site_id="dvel/DVEL" lang="fr" xmltv_id="DiscoveryVelocity.ca@SD">Discovery Velocity</channel>
+<channel site="tvhebdo.com" site_id="elle/ELLE" lang="fr" xmltv_id="ElleFictions.ca@SD">Elle Fictions SD</channel>
+<channel site="tvhebdo.com" site_id="evasion/EVAS" lang="fr" xmltv_id="Evasion.ca@SD">Évasion</channel>
+<channel site="tvhebdo.com" site_id="fair/FAIRCH" lang="fr" xmltv_id="FairchildTV1.ca@East">FAIR</channel>
+<channel site="tvhebdo.com" site_id="fam/FAMILY" lang="fr" xmltv_id="FamilyChannel.ca@East">FAMILY</channel>
+<channel site="tvhebdo.com" site_id="fris/FRIS" lang="fr" xmltv_id="FrissonsTV.ca@SD">Frissons TV SD</channel>
+<channel site="tvhebdo.com" site_id="global/CHAN" lang="fr" xmltv_id="CHANDT1.ca@SD">CHAN</channel>
+<channel site="tvhebdo.com" site_id="global/CKMI" lang="fr" xmltv_id="CKMIDT1.ca@SD">CKMI (Montréal)</channel>
+<channel site="tvhebdo.com" site_id="hard/PLAYM" lang="fr" xmltv_id="PlaymenTV.ca@SD">Hard</channel>
+<channel site="tvhebdo.com" site_id="inve/INVE" lang="fr" xmltv_id="Investigation.ca@SD">Investigation</channel>
+<channel site="tvhebdo.com" site_id="lat/TLAT" lang="fr" xmltv_id="TLN.ca@SD">TLAT</channel>
+<channel site="tvhebdo.com" site_id="ment/H2" lang="fr" xmltv_id="History2.ca@SD">H2</channel>
+<channel site="tvhebdo.com" site_id="met/METEO" lang="fr" xmltv_id="MeteoMedia.ca@SD">METEO</channel>
+<channel site="tvhebdo.com" site_id="mlle/MOI" lang="fr" xmltv_id="MoietCie.ca@SD">MOI ET CIE</channel>
+<channel site="tvhebdo.com" site_id="mmax/MAX" lang="fr" xmltv_id="Max.ca@SD">MAX SD</channel>
+<channel site="tvhebdo.com" site_id="mtvc/MTVC" lang="fr" xmltv_id="MTV.ca@SD">MTV Canada</channel>
+<channel site="tvhebdo.com" site_id="mys/CI" lang="fr" xmltv_id="CrimePlusInvestigation.ca@SD">Crime + Investigation</channel>
+<channel site="tvhebdo.com" site_id="nick/NICK" lang="fr" xmltv_id="Nickelodeon.ca@SD">Nickelodeon</channel>
+<channel site="tvhebdo.com" site_id="nino/NINOS" lang="fr" xmltv_id="TeleNinos.ca@SD">TLN Ninos</channel>
+<channel site="tvhebdo.com" site_id="ntv/CJON" lang="fr" xmltv_id="CJONDT.ca@SD">CJON</channel>
+<channel site="tvhebdo.com" site_id="oln/OLN" lang="fr" xmltv_id="OLN.ca@SD">OUTDOOR LIFE</channel>
+<channel site="tvhebdo.com" site_id="omni/CFMT" lang="fr" xmltv_id="CFMTDT.ca@SD">Omni 1</channel>
+<channel site="tvhebdo.com" site_id="ownh/OWN" lang="fr" xmltv_id="OWN.ca@SD">OWN Canada</channel>
+<channel site="tvhebdo.com" site_id="raze/MTV2" lang="fr" xmltv_id="MTV2.ca@SD">Razer</channel>
+<channel site="tvhebdo.com" site_id="rev/REV" lang="fr" xmltv_id="REVTVCanada.ca@SD">REV</channel>
+<channel site="tvhebdo.com" site_id="rwd/RWD" lang="fr" xmltv_id="Rewind.ca@SD">Rewind</channel>
+<channel site="tvhebdo.com" site_id="sais/SAIS" lang="fr" xmltv_id="SaisonsCanada.ca@SD">Saisons SD</channel>
+<channel site="tvhebdo.com" site_id="salt/SALTL" lang="fr" xmltv_id="SaltPlusLightTelevision.ca@SD">Salt + Light TV</channel>
+<channel site="tvhebdo.com" site_id="sc1/SC1" lang="fr" xmltv_id="SuperChannelFuse.ca@SD">Super Channel 1</channel>
+<channel site="tvhebdo.com" site_id="sc2/SC2" lang="fr" xmltv_id="SuperChannelHeartHome.ca@SD">Super Channel 2</channel>
+<channel site="tvhebdo.com" site_id="sc3/SC3" lang="fr" xmltv_id="SuperChannelVault.ca@SD">Super Channel 3</channel>
+<channel site="tvhebdo.com" site_id="sc4/SC4" lang="fr" xmltv_id="GINXEsportsTVCanada.ca@SD">Super Channel 4</channel>
+<channel site="tvhebdo.com" site_id="scfi/SCFI" lang="fr" xmltv_id="CTVSciFiChannel.ca@SD">CTV SCIFI SD</channel>
+<channel site="tvhebdo.com" site_id="series/SERP" lang="fr" xmltv_id="SeriesPlus.ca@SD">Séries Plus</channel>
+<channel site="tvhebdo.com" site_id="snet/RSNE" lang="fr" xmltv_id="Sportsnet.ca@East">Sports Net EST</channel>
+<channel site="tvhebdo.com" site_id="snet/RSNP" lang="fr" xmltv_id="Sportsnet.ca@Pacific">Sports Net Pacifique</channel>
+<channel site="tvhebdo.com" site_id="snet/RSNW" lang="fr" xmltv_id="Sportsnet.ca@West">Sports Net West</channel>
+<channel site="tvhebdo.com" site_id="spmn/SPMN" lang="fr" xmltv_id="SportsmanChannelCanada.ca@SD">Sportsman Canada</channel>
+<channel site="tvhebdo.com" site_id="src/CBFT" lang="fr" xmltv_id="CBFTDT.ca@SD">CBFT</channel>
+<channel site="tvhebdo.com" site_id="src/CBUFT" lang="fr" xmltv_id="CBUFTDT.ca@SD">CBUFT</channel>
+<channel site="tvhebdo.com" site_id="stvi/STVI" lang="fr" xmltv_id="StingrayVibe.ca@SD">STVI</channel>
+<channel site="tvhebdo.com" site_id="stz/STZ" lang="fr" xmltv_id="Starz1.ca@East">STARZ1</channel>
+<channel site="tvhebdo.com" site_id="tact/AMITV" lang="fr" xmltv_id="AMItv.ca@SD">The Accessible Channel</channel>
+<channel site="tvhebdo.com" site_id="tfo/TFO" lang="fr" xmltv_id="CHLFTV.ca@SD">TFO</channel>
+<channel site="tvhebdo.com" site_id="tmn/HBO" lang="fr" xmltv_id="HBO1.ca@SD">HBO</channel>
+<channel site="tvhebdo.com" site_id="tqc/CIVM" lang="fr" xmltv_id="CIVMDT.ca@SD">CIVM</channel>
+<channel site="tvhebdo.com" site_id="trav/TRAV" lang="fr" xmltv_id="TPlusE.ca@SD">Travel &amp; Escape</channel>
+<channel site="tvhebdo.com" site_id="tsc/SHOP" lang="fr" xmltv_id="TSC.ca@SD">The Shopping Channel</channel>
+<channel site="tvhebdo.com" site_id="ttf/TOONF" lang="fr" xmltv_id="TeletoonFrench.ca@SD">TOONF</channel>
+<channel site="tvhebdo.com" site_id="tv5/TV5" lang="fr" xmltv_id="TV5QuebecCanada.ca@SD">TV5</channel>
+<channel site="tvhebdo.com" site_id="tvs2/TVS2" lang="fr" xmltv_id="TVASports2.ca@SD">TVA Sports 2</channel>
+<channel site="tvhebdo.com" site_id="unis/UNIS" lang="fr" xmltv_id="Unis.ca@SD">UNIS</channel>
+<channel site="tvhebdo.com" site_id="v/NVSMT" lang="fr" xmltv_id="Noovo.ca@SD">NVSMT</channel>
+<channel site="tvhebdo.com" site_id="vox/MATV" lang="fr" xmltv_id="MAtv.ca@SD">MAMTL</channel>
+<channel site="tvhebdo.com" site_id="vtv/VISION" lang="fr" xmltv_id="VisionTV.ca@SD">VISION</channel>
+<channel site="tvhebdo.com" site_id="wtn/WTN" lang="fr" xmltv_id="WNetwork.ca@East">WTN</channel>
+<channel site="tvhebdo.com" site_id="wwe/WWE" lang="fr" xmltv_id="WWENetwork.ca@SD">WWE</channel>
+<channel site="tvhebdo.com" site_id="yoo/YOOPA" lang="fr" xmltv_id="Yoopa.ca@SD">YOOPA</channel>
+<channel site="tvhebdo.com" site_id="ytv/YTV" lang="fr" xmltv_id="YTV.ca@East">YTV</channel>
+<channel site="tvhebdo.com" site_id="zest/ZESTE" lang="fr" xmltv_id="Zeste.ca@SD">Zeste</channel>
+<channel site="tvpassport.com" site_id="ae-canada-hd/3886" lang="en" xmltv_id="ExtraTVP-3886.ca">A&amp;E Canada HD</channel>
+<channel site="tvpassport.com" site_id="hpitv/1152" lang="en" xmltv_id="ExtraTVP-1152.ca">HPItv</channel>
+<channel site="tvpassport.com" site_id="american-heroes-channel-hd/10881" lang="en" xmltv_id="ExtraTVP-10881.ca">American Heroes Channel HD</channel>
+<channel site="tvpassport.com" site_id="amc--canada/3822" lang="en" xmltv_id="ExtraTVP-3822.ca">AMC - Canada</channel>
+<channel site="tvpassport.com" site_id="aptn-hd/5997" lang="en" xmltv_id="ExtraTVP-5997.ca">APTN HD</channel>
+<channel site="tvpassport.com" site_id="bbc-first-hd/3906" lang="en" xmltv_id="ExtraTVP-3906.ca">BBC First HD</channel>
+<channel site="tvpassport.com" site_id="outdoor-life-network-canada/160" lang="en" xmltv_id="ExtraTVP-160.ca">Bravo Canada</channel>
+<channel site="tvpassport.com" site_id="cartoon-network-usa-sap/32184" lang="en" xmltv_id="ExtraTVP-32184.ca">Cartoon Network USA (SAP)</channel>
+<channel site="tvpassport.com" site_id="zee-tv-canada/13656" lang="en" xmltv_id="ExtraTVP-13656.ca">Zee TV Canada</channel>
+<channel site="tvpassport.com" site_id="city-calgary-ab/257" lang="en" xmltv_id="ExtraTVP-257.ca">CITY Calgary, AB</channel>
+<channel site="tvpassport.com" site_id="city-montreal-qc/1171" lang="en" xmltv_id="ExtraTVP-1171.ca">CITY Montreal, QC</channel>
+<channel site="tvpassport.com" site_id="city-toronto-on/42" lang="en" xmltv_id="ExtraTVP-42.ca">CITY Toronto, ON</channel>
+<channel site="tvpassport.com" site_id="city-winnipeg-mb/230" lang="en" xmltv_id="ExtraTVP-230.ca">CITY Winnipeg, MB</channel>
+<channel site="tvpassport.com" site_id="city-saskatchewan/241" lang="en" xmltv_id="ExtraTVP-241.ca">CITY Saskatchewan</channel>
+<channel site="tvpassport.com" site_id="city-vancouver-bc/187" lang="en" xmltv_id="ExtraTVP-187.ca">CITY Vancouver, BC</channel>
+<channel site="tvpassport.com" site_id="cnbc-canada/3561" lang="en" xmltv_id="ExtraTVP-3561.ca">CNBC Canada</channel>
+<channel site="tvpassport.com" site_id="cnn-hd/4724" lang="en" xmltv_id="ExtraTVP-4724.ca">CNN HD</channel>
+<channel site="tvpassport.com" site_id="ctv2-ottawa-on/51" lang="en" xmltv_id="ExtraTVP-51.ca">CTV2 Ottawa, ON</channel>
+<channel site="tvpassport.com" site_id="one-soccer/37452" lang="en" xmltv_id="ExtraTVP-37452.ca">One Soccer</channel>
+<channel site="tvpassport.com" site_id="seattle-11-kstw-tacoma-wa/178" lang="en" xmltv_id="ExtraTVP-178.ca">Seattle 11 (KSTW) Tacoma, WA</channel>
+<channel site="tvpassport.com" site_id="daystar-canada/3431" lang="en" xmltv_id="ExtraTVP-3431.ca">Daystar Canada</channel>
+<channel site="tvpassport.com" site_id="wildbraintv/10176" lang="en" xmltv_id="ExtraTVP-10176.ca">WildBrainTV</channel>
+<channel site="tvpassport.com" site_id="golf-channel-canada/9900" lang="en" xmltv_id="ExtraTVP-9900.ca">Golf Channel Canada</channel>
+<channel site="tvpassport.com" site_id="ici-cbft-montreal-qc/196" lang="en" xmltv_id="ExtraTVP-196.ca">ICI (CBFT) Montreal, QC</channel>
+<channel site="tvpassport.com" site_id="ici-cbuft-vancouver-bc/188" lang="en" xmltv_id="ExtraTVP-188.ca">ICI (CBUFT) Vancouver, BC</channel>
+<channel site="tvpassport.com" site_id="ntv/33630" lang="en" xmltv_id="ExtraTVP-33630.ca">NTV</channel>
+<channel site="tvpassport.com" site_id="omni2/613" lang="en" xmltv_id="ExtraTVP-613.ca">OMNI.2</channel>
+<channel site="tvpassport.com" site_id="one-tv/444" lang="en" xmltv_id="ExtraTVP-444.ca">ONE TV</channel>
+<channel site="tvpassport.com" site_id="peachtree-tv-canada/4179" lang="en" xmltv_id="ExtraTVP-4179.ca">Peachtree TV (Canada)</channel>
+<channel site="tvpassport.com" site_id="tele-quebec-civm-montreal/1140" lang="en" xmltv_id="ExtraTVP-1140.ca">Tele-Quebec (CIVM) Montreal</channel>
+<channel site="tvpassport.com" site_id="tlc-canada/1204" lang="en" xmltv_id="ExtraTVP-1204.ca">TLC Canada</channel>
+<channel site="tvpassport.com" site_id="wgn-canada/4202" lang="en" xmltv_id="ExtraTVP-4202.ca">WGN Canada</channel>
+<channel site="tvpassport.com" site_id="hi-wsbk-tv2-boston-ma/31873" lang="en" xmltv_id="ExtraTVP-31873.ca">H&amp;I (WSBK-TV2) Boston, MA</channel>
+<channel site="tvpassport.com" site_id="savoir-media/342" lang="en" xmltv_id="ExtraTVP-342.ca">Savoir Média</channel>
+<channel site="tvpassport.com" site_id="cgtn-cctv4/10671" lang="en" xmltv_id="ExtraTVP-10671.ca">CGTN (CCTV4)</channel>
+<channel site="tvpassport.com" site_id="ewtn-canada/619" lang="en" xmltv_id="ExtraTVP-619.ca">EWTN Canada</channel>
+<channel site="tvpassport.com" site_id="ici-television-quebec/32134" lang="en" xmltv_id="ExtraTVP-32134.ca">ICI Télévision (Québec)</channel>
+<channel site="tvpassport.com" site_id="rogers-london/394" lang="en" xmltv_id="ExtraTVP-394.ca">Rogers London</channel>
+<channel site="tvpassport.com" site_id="studiocanal-hd/35751" lang="en" xmltv_id="ExtraTVP-35751.ca">StudioCanal HD</channel>
+<channel site="tvpassport.com" site_id="tva-hd/4354" lang="en" xmltv_id="ExtraTVP-4354.ca">TVA HD</channel>
+<channel site="tvpassport.com" site_id="tva-cfcm-quebec/1031" lang="en" xmltv_id="ExtraTVP-1031.ca">TVA (CFCM) Québec</channel>
+<channel site="tvpassport.com" site_id="baby-tv/4443" lang="en" xmltv_id="ExtraTVP-4443.ca">Baby TV</channel>
+<channel site="tvpassport.com" site_id="mezzo-live-hd/15259" lang="en" xmltv_id="ExtraTVP-15259.ca">Mezzo Live HD</channel>
+<channel site="tvpassport.com" site_id="stingray-classica/32619" lang="en" xmltv_id="ExtraTVP-32619.ca">Stingray Classica</channel>
+<channel site="tvpassport.com" site_id="stingray-hits/33595" lang="en" xmltv_id="ExtraTVP-33595.ca">Stingray Hits</channel>
+<channel site="tvpassport.com" site_id="univision-canada/13625" lang="en" xmltv_id="ExtraTVP-13625.ca">Univision Canada</channel>
+<channel site="tvpassport.com" site_id="ctv2-barrie-on-ckvr/14229" lang="en" xmltv_id="ExtraTVP-14229.ca">CTV2 Barrie, ON (CKVR)</channel>
+<channel site="tvpassport.com" site_id="ctv2-london-on/139" lang="en" xmltv_id="ExtraTVP-139.ca">CTV2 London, ON</channel>
+<channel site="tvpassport.com" site_id="ctv2-windsor-on/3401" lang="en" xmltv_id="ExtraTVP-3401.ca">CTV2 Windsor, ON</channel>
+<channel site="tvpassport.com" site_id="olympic-channel/2086" lang="en" xmltv_id="ExtraTVP-2086.ca">Olympic Channel</channel>
+<channel site="tvpassport.com" site_id="willow-cricket-hd/6444" lang="en" xmltv_id="ExtraTVP-6444.ca">Willow Cricket HD</channel>
+</channels>

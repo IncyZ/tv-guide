@@ -95,6 +95,7 @@ def main() -> None:
     # Ireland's separate feeds are deliberately retained outside the combined guide.
     combined = merge([
         ROOT / "sky-uk.xml.gz",
+        WORK / "open-epg-uk.xml.gz",
         ROOT / "ua.xml.gz", ROOT / "nz.xml.gz",
         ROOT / "ca.xml.gz", ROOT / "us.xml.gz",
     ])

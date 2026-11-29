@@ -1,0 +1,127 @@
+name: Combined EPG - UK, New Zealand, Canada & USA
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/combined-epg.yml'
+      - 'build-international-guides.py'
+      - 'channels-north-america.xml'
+      - 'channels-north-america-extra.xml'
+      - 'channels-us.xml'
+      - 'channels-ca.xml'
+      - 'sky-uk-selected.channels.xml'
+  schedule:
+    - cron: '0 2,14 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tv-guide-publish
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout TV guide repository
+        uses: actions/checkout@v4
+
+      - name: Checkout pinned EPG generator
+        uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          ref: 6a74973f1e0657184bf168e589a043ac66bac551
+          path: epg-source
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: epg-source/package-lock.json
+
+      - name: Install generator dependencies
+        working-directory: epg-source
+        run: npm ci
+
+      - name: Prepare work directory
+        run: mkdir -p epg-source/work
+
+      - name: Build Canada and USA main channel lists
+        working-directory: epg-source
+        run: npm run grab -- --channels=../channels-north-america.xml --output=work/north-america.xml --days=7 --maxConnections=5 --timeout=15000
+
+      - name: Build Canada and USA supplementary channel lists
+        working-directory: epg-source
+        run: npm run grab -- --channels=../channels-north-america-extra.xml --output=work/north-america-extra.xml --days=7 --maxConnections=5 --timeout=15000
+
+      - name: Build curated UK Sky guide (249 selected channels)
+        working-directory: epg-source
+        run: npm run grab -- --channels=../sky-uk-selected.channels.xml --output=work/sky-uk-selected.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
+
+      - name: Compress and validate curated UK Sky guide
+        run: |
+          test -s epg-source/work/sky-uk-selected.xml
+          gzip -n -9 -c epg-source/work/sky-uk-selected.xml > sky-uk.xml.gz
+          python3 - <<'PY'
+          import gzip
+          import xml.etree.ElementTree as ET
+          with gzip.open("sky-uk.xml.gz", "rb") as source:
+              root = ET.parse(source).getroot()
+          channels = len(root.findall("channel"))
+          programmes = len(root.findall("programme"))
+          print(f"Curated UK Sky: {channels} channels, {programmes} programmes")
+          if channels < 50 or programmes < 1000:
+              raise SystemExit("Curated Sky guide coverage below safety threshold")
+          PY
+
+      - name: Build New Zealand source guide
+        working-directory: epg-source
+        run: npm run grab -- --sites=sky.co.nz --output=work/{site}.xml --days=7 --maxConnections=2
+
+      - name: Split and merge country feeds
+        run: python3 build-international-guides.py
+
+      - name: Validate published feeds
+        run: |
+          python3 - <<'PY'
+          import gzip
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          for name in ("sky-uk", "nz", "ca", "us", "combined"):
+              path = Path(f"{name}.xml.gz")
+              assert path.is_file() and path.stat().st_size > 0, f"{path} missing"
+              with gzip.open(path, "rb") as stream:
+                  root = ET.parse(stream).getroot()
+              channels = len(root.findall("channel"))
+              programmes = len(root.findall("programme"))
+              print(f"{name.upper()}: {channels} channels, {programmes} programmes")
+              assert channels and programmes, f"{name} feed is empty"
+          PY
+
+      - name: Publish country and combined feeds
+        run: |
+          git config user.name "EPG Automation"
+          git config user.email "epg-automation@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            echo "Publish attempt $attempt"
+            git fetch origin main
+            git reset --mixed origin/main
+            git add sky-uk.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
+            if git diff --cached --quiet; then
+              echo "Guides unchanged"
+              exit 0
+            fi
+            git commit -m "Update curated UK Sky and combined EPG guides"
+            if git push origin HEAD:main; then
+              echo "Published successfully"
+              exit 0
+            fi
+            echo "Push raced with another publisher; refreshing and retrying"
+          done
+          echo "Could not publish after three attempts"
+          exit 1

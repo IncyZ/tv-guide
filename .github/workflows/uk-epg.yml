@@ -1,0 +1,92 @@
+name: UK EPG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 2,14 * * *'
+  push:
+    paths:
+      - '.github/workflows/uk-epg.yml'
+      - 'build-uk-guide.py'
+      - 'sky-uk-selected.channels.xml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tv-guide-uk-publish
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout TV guide repository
+        uses: actions/checkout@v4
+
+      - name: Checkout pinned EPG generator
+        uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          ref: 6a74973f1e0657184bf168e589a043ac66bac551
+          path: epg-source
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: epg-source/package-lock.json
+
+      - name: Install generator dependencies
+        working-directory: epg-source
+        run: npm ci
+
+      - name: Build curated UK Sky guide
+        working-directory: epg-source
+        run: npm run grab -- --channels=../sky-uk-selected.channels.xml --output=work/sky-uk-selected.xml --days=7 --maxConnections=1 --timeout=30000 --delay=1000
+
+      - name: Download and validate Open-EPG UK
+        run: |
+          curl --fail --location --silent --show-error --retry 3 --retry-delay 10 \
+            'https://www.open-epg.com/files/unitedkingdom.xml.gz' \
+            --output epg-source/work/open-epg-uk.xml.gz
+          gzip -t epg-source/work/open-epg-uk.xml.gz
+          python3 - <<'PY'
+          import gzip
+          import xml.etree.ElementTree as ET
+          with gzip.open("epg-source/work/open-epg-uk.xml.gz", "rb") as source:
+              root = ET.parse(source).getroot()
+          channels = len(root.findall("channel"))
+          programmes = len(root.findall("programme"))
+          print(f"Open-EPG UK source: {channels} channels, {programmes} programmes")
+          if channels < 50 or programmes < 1000:
+              raise SystemExit("Open-EPG UK source failed coverage validation")
+          PY
+
+      - name: Merge and validate standalone UK guide
+        run: python3 build-uk-guide.py
+
+      - name: Publish uk.xml and uk.xml.gz
+        run: |
+          git config user.name "EPG Automation"
+          git config user.email "epg-automation@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add uk.xml uk.xml.gz
+            if git diff --cached --quiet; then
+              echo "UK guide unchanged"
+              exit 0
+            fi
+            git commit -m "Update standalone UK EPG guide"
+            if git push origin HEAD:main; then
+              echo "Published UK guide successfully"
+              exit 0
+            fi
+            echo "Publish raced with another update; retrying"
+          done
+          echo "Could not publish UK guide after three attempts"
+          exit 1

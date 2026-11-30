@@ -23,20 +23,27 @@ def country_of(channel_id: str | None) -> str | None:
     match = COUNTRY_RE.search(channel_id)
     return match.group(1).lower() if match else None
 
-def merge(paths: list[Path], only_country: str | None = None) -> ET.Element:
+def merge(paths: list[Path], only_country: str | None = None, id_aliases: dict[str, str] | None = None) -> ET.Element:
     channels: dict[str, ET.Element] = {}
     programmes: dict[tuple, ET.Element] = {}
+    id_aliases = id_aliases or {}
     for path in paths:
         if not path.exists() or path.stat().st_size == 0:
             raise RuntimeError(f"Required source missing or empty: {path}")
         root = read_root(path)
         for channel in root.findall("channel"):
             cid = channel.get("id")
+            if cid in id_aliases:
+                channel.set("id", id_aliases[cid])
+                cid = id_aliases[cid]
             if not cid or (only_country and country_of(cid) != only_country):
                 continue
             channels.setdefault(cid, channel)
         for p in root.findall("programme"):
             cid = p.get("channel")
+            if cid in id_aliases:
+                p.set("channel", id_aliases[cid])
+                cid = id_aliases[cid]
             if not cid or (only_country and country_of(cid) != only_country):
                 continue
             key = (cid, p.get("start"))
@@ -98,9 +105,13 @@ def main() -> None:
         WORK / "open-epg-uk.xml.gz",
         ROOT / "ua.xml.gz", ROOT / "nz.xml.gz",
         ROOT / "ca.xml.gz", ROOT / "us.xml.gz",
-    ])
+        WORK / "bbc-nordic.xml",
+    ], id_aliases={"BBCNordic.uk@SD": "BBCNordic.uk"})
     ch, pr = counts(combined)
-    print(f"COMBINED: {ch} channels, {pr} programmes")
+    nordic_programmes = sum(1 for item in combined.findall("programme") if item.get("channel") == "BBCNordic.uk")
+    print(f"COMBINED: {ch} channels, {pr} programmes; BBC Nordic: {nordic_programmes}")
+    if not any(item.get("id") == "BBCNordic.uk" for item in combined.findall("channel")) or nordic_programmes < 5:
+        raise RuntimeError("BBC Nordic missing from combined guide")
     if ch < 100 or pr < 1000:
         raise RuntimeError("Combined guide failed minimum coverage validation")
     pair = write_pair(combined, "combined")

@@ -11,7 +11,7 @@ on:
       - 'channels-us.xml'
       - 'channels-ca.xml'
       - 'sky-uk-selected.channels.xml'
-      - 'bbc-nordic.channels.xml'
+      - 'bbc-nordic.channels.xml'\n      - 'build-international-guides.py'
   schedule:
     - cron: '0 2,14 * * *'
 
@@ -98,6 +98,32 @@ jobs:
           print(f"Open-EPG UK: {channels} channels, {programmes} programmes")
           if channels < 50 or programmes < 1000:
               raise SystemExit("Open-EPG UK source failed coverage validation")
+          PY
+
+      - name: Download and validate Samsung TV Plus True Crime UK
+        run: |
+          curl --fail --location --silent --show-error --retry 3 --retry-delay 10 \
+            'https://i.mjh.nz/SamsungTVPlus/gb.xml.gz' \
+            --output epg-source/work/samsung-tv-plus-gb.xml.gz
+          gzip -t epg-source/work/samsung-tv-plus-gb.xml.gz
+          python3 - <<'PY'
+          import gzip
+          import xml.etree.ElementTree as ET
+          source = "epg-source/work/samsung-tv-plus-gb.xml.gz"
+          target = "epg-source/work/samsung-true-crime-uk.xml"
+          wanted = "GBBD1100007AC"
+          with gzip.open(source, "rb") as stream:
+              root = ET.parse(stream).getroot()
+          channels = [c for c in root.findall("channel") if c.get("id") == wanted]
+          programmes = [p for p in root.findall("programme") if p.get("channel") == wanted]
+          print(f"Samsung True Crime UK ({wanted}): {len(channels)} channel declarations, {len(programmes)} programmes")
+          if len(channels) != 1 or not programmes:
+              raise SystemExit("Samsung True Crime UK XMLTV ID or programme listings not found; refusing to publish")
+          out = ET.Element("tv", root.attrib)
+          out.extend(channels)
+          out.extend(programmes)
+          ET.indent(out, space="  ")
+          ET.ElementTree(out).write(target, encoding="utf-8", xml_declaration=True)
           PY
 
       - name: Build BBC Nordic guide from tv.nu

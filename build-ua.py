@@ -15,8 +15,12 @@ import xml.etree.ElementTree as ET
 
 UA_PLAYLIST = "https://iptv-org.github.io/iptv/countries/ua.m3u"
 CHANNELS_DB = "https://iptv-org.github.io/api/channels.json"
+# Multiple independent Ukraine / CIS XMLTV feeds. The CIS feed is weekly
+# (titles only); FreeEPG is a separate Ukraine-country feed.
 EPG_SOURCES = [
     "https://iptvx.one/EPG",
+    "https://free-epg.de/api/epg/ua.xml.gz",
+    "https://epg.today/free/rucis.xml.gz",
     "https://epg.pw/xmltv/epg_RU.xml.gz",
 ]
 OUTPUT = "ua.xml.gz"
@@ -131,6 +135,23 @@ def main():
                 selected.setdefault(output_id, (source_number, channel_id))
                 break
 
+    matched_names = set()
+    for name, aliases in ua_channels:
+        for source_number, (index, channel_xml, programmes) in enumerate(sources):
+            channel_id = next(
+                (index[norm(alias)] for alias in aliases if alias and norm(alias) in index),
+                None,
+            )
+            if channel_id and programmes.get(channel_id):
+                matched_names.add(name)
+                break
+
+    missing_names = sorted({name for name, _ in ua_channels} - matched_names)
+    print(f"Channels with programme data: {len(matched_names)} / {len(ua_channels)}", flush=True)
+    print(f"Channels still missing EPG ({len(missing_names)}):", flush=True)
+    for missing in missing_names:
+        print(f"  NO EPG: {missing}", flush=True)
+
     if not selected:
         raise SystemExit("No Ukrainian channels matched programme data; refusing to publish an empty guide.")
 
@@ -158,6 +179,10 @@ def main():
     print(f"Programme entries included: {programme_count}", flush=True)
     if programme_count < 100:
         raise SystemExit("Too few programme entries; refusing to publish an incomplete guide.")
+    # Fail only if coverage collapses completely; report partial gaps so the
+    # workflow can still publish the best available multi-source guide.
+    if len(matched_names) < 20:
+        raise SystemExit("Fewer than 20 channels have listings across all sources; refusing to publish.")
 
 
 if __name__ == "__main__":

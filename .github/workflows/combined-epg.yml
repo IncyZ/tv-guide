@@ -11,6 +11,7 @@ on:
       - 'channels-us.xml'
       - 'channels-ca.xml'
       - 'sky-uk-selected.channels.xml'
+      - 'bbc-nordic.channels.xml'
   schedule:
     - cron: '0 2,14 * * *'
 
@@ -97,6 +98,22 @@ jobs:
           print(f"Open-EPG UK: {channels} channels, {programmes} programmes")
           if channels < 50 or programmes < 1000:
               raise SystemExit("Open-EPG UK source failed coverage validation")
+          PY
+
+      - name: Build BBC Nordic guide from tv.nu
+        working-directory: epg-source
+        run: npm run grab -- --channels=../bbc-nordic.channels.xml --output=work/bbc-nordic.xml --days=2 --maxConnections=1 --timeout=20000
+
+      - name: Validate BBC Nordic guide
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("epg-source/work/bbc-nordic.xml").getroot()
+          channels = [c for c in root.findall("channel") if c.get("id") == "BBCNordic.uk@SD"]
+          programmes = [p for p in root.findall("programme") if p.get("channel") == "BBCNordic.uk@SD"]
+          print(f"BBC Nordic: {len(channels)} channel declarations, {len(programmes)} programmes")
+          if len(channels) != 1 or len(programmes) < 5:
+              raise SystemExit("BBC Nordic guide missing or programme coverage too low")
           PY
 
       - name: Build New Zealand source guide

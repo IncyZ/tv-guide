@@ -102,7 +102,7 @@ jobs:
 
       - name: Build BBC Nordic guide from tv.nu
         working-directory: epg-source
-        run: npm run grab -- --channels=../bbc-nordic.channels.xml --output=work/bbc-nordic.xml --days=2 --maxConnections=1 --timeout=20000
+        run: npm run grab -- --channels=../bbc-nordic.channels.xml --output=work/bbc-nordic.xml --days=7 --maxConnections=1 --timeout=20000
 
       - name: Validate BBC Nordic guide
         run: |

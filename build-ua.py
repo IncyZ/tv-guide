@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Ukraine XMLTV guide from the configured Ukrainian channel inventory.
 
-If ukraine-channels.m3u exists in this repository, it is the authoritative
+If upload.m3u exists in this repository, it is the authoritative
 channel inventory (only channel names and tvg-id are read; stream URLs are
 ignored). Otherwise the script falls back to iptv-org's public ua.m3u.
 """
@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 UA_PLAYLIST = "https://iptv-org.github.io/iptv/countries/ua.m3u"
-LOCAL_PLAYLIST = Path("ukraine-channels.m3u")
+LOCAL_PLAYLIST = Path("upload.m3u")
 CHANNELS_DB = "https://iptv-org.github.io/api/channels.json"
 # FreeEPG is the dedicated Ukraine-country feed. epg.today is a weekly
 # Russia/CIS titles-only supplement. IPTVX and EPG.PW are additional sources.

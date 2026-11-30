@@ -11,7 +11,7 @@ on:
       - 'channels-us.xml'
       - 'channels-ca.xml'
       - 'sky-uk-selected.channels.xml'
-      - 'bbc-nordic.channels.xml'\n      - 'build-international-guides.py'
+      - 'bbc-nordic.channels.xml'
   schedule:
     - cron: '0 2,14 * * *'
 

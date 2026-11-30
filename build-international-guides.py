@@ -105,7 +105,7 @@ def main() -> None:
         WORK / "open-epg-uk.xml.gz",
         ROOT / "ua.xml.gz", ROOT / "nz.xml.gz",
         ROOT / "ca.xml.gz", ROOT / "us.xml.gz",
-        WORK / "bbc-nordic.xml",
+        WORK / "bbc-nordic.xml",\n        WORK / "samsung-true-crime-uk.xml",
     ], id_aliases={"BBCNordic.uk@SD": "BBCNordic.uk"})
     ch, pr = counts(combined)
     nordic_programmes = sum(1 for item in combined.findall("programme") if item.get("channel") == "BBCNordic.uk")

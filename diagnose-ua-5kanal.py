@@ -50,7 +50,7 @@ def main():
             tmp.seek(0)
             magic = tmp.read(2)
             tmp.seek(0)
-            stream = gzip.GzipFile(fileobj=tmp) if magic == b"\\x1f\\x8b" else tmp
+            stream = gzip.GzipFile(fileobj=tmp) if magic == b"\x1f\x8b" else tmp
 
             channels = {}
             counts = {}

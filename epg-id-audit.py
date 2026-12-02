@@ -54,56 +54,106 @@ def main():
             group = (row.get("group_title") or "").strip()
             if name and include_group(group):
                 channels.append({"name": name, "tvg_name": (row.get("tvg_name") or "").strip(), "id": tvg, "group": group})
-    sources = []
+
+    # Read only the two UK guides, then merge duplicate IDs so the same channel
+    # appearing in both feeds is not shown twice.
+    merged = {}
     for label, path in SOURCES:
         rows, _ = parse_source(label, path)
-        sources.extend(rows)
-    by_id = defaultdict(list)
-    for s in sources:
-        if s["programmes"] > 0:
-            by_id[s["id"]].append(s)
+        for item in rows:
+            if not item["programmes"]:
+                continue
+            key = item["id"]
+            if key not in merged:
+                merged[key] = {**item, "sources": [label]}
+            else:
+                merged[key]["sources"].append(label)
+                merged[key]["programmes"] = max(merged[key]["programmes"], item["programmes"])
+                merged[key]["aliases"] = list(dict.fromkeys(merged[key]["aliases"] + item["aliases"]))
+    source_rows = list(merged.values())
+    by_id = merged
+
     REPORTS.mkdir(exist_ok=True)
-    md = ["# EPG Channel ID Audit", "", "Read-only UK audit. Includes every group beginning UK| plus Entertainment, Documentaries, Films, Sky Sports, TNT Sports, Shopping and News. Candidate IDs come only from UK Sky and UK guide feeds.", "", f"- Playlist entries audited: **{len(channels)}**", f"- EPG channel IDs with programme data: **{len(by_id)}**", "- No playlist or stream URLs are changed by this audit.", ""]
+    md = [
+        "# UK EPG Channel ID Audit", "",
+        "Read-only UK audit. Includes every group beginning UK| plus Entertainment, Documentaries, Films, Sky Sports, TNT Sports, Shopping and News.",
+        "Candidate IDs are drawn only from the UK Sky and UK guide feeds. Similar-name suggestions are conservative and must be checked before use.", "",
+        f"- Playlist entries audited: **{len(channels)}**",
+        f"- Unique UK EPG IDs with programme data: **{len(by_id)}**",
+        "- No playlist or stream URLs are changed by this audit.", ""
+    ]
     csv_rows = []
-    exact = missing = 0
+    exact = missing = candidate_channels = no_candidate = 0
+
+    def digits(value):
+        return re.findall(r"\\d+", norm(value))
+
     for ch in channels:
-        matches = by_id.get(ch["id"], []) if ch["id"] else []
+        matches = [by_id[ch["id"]]] if ch["id"] and ch["id"] in by_id else []
         if matches:
             exact += 1
-            for s in matches:
-                csv_rows.append([ch["name"], ch["group"], ch["id"], "EXACT - HAS PROGRAMMES", s["source"], s["name"], s["id"], s["programmes"], "100"])
+            for item in matches:
+                csv_rows.append([ch["name"], ch["group"], ch["id"], "EXACT - HAS PROGRAMMES",
+                                 " + ".join(item["sources"]), item["name"], item["id"],
+                                 item["programmes"], "100%"])
             continue
+
         missing += 1
         target = norm(ch["name"] or ch["tvg_name"])
+        target_digits = digits(target)
         candidates = []
-        for s in sources:
-            if not s["programmes"]:
+        for item in source_rows:
+            # Prevent obvious cross-channel mistakes such as Channel 5+1 -> Channel 4+1.
+            candidate_digits = digits(item["name"])
+            if target_digits and candidate_digits and target_digits != candidate_digits:
                 continue
-            score = max([difflib.SequenceMatcher(None, target, norm(n)).ratio() for n in s["aliases"]] or [0])
-            if score >= 0.55:
-                candidates.append((score, s))
-        candidates.sort(key=lambda x: (x[0], x[1]["programmes"]), reverse=True)
+            score = max((difflib.SequenceMatcher(None, target, norm(alias)).ratio()
+                         for alias in item["aliases"]), default=0)
+            if score >= 0.72:
+                candidates.append((score, item))
+        candidates.sort(key=lambda pair: (pair[0], pair[1]["programmes"]), reverse=True)
         if candidates:
-            for score, s in candidates[:5]:
-                csv_rows.append([ch["name"], ch["group"], ch["id"], "MISSING - CANDIDATE", s["source"], s["name"], s["id"], s["programmes"], f"{score:.0%}"])
+            candidate_channels += 1
+            for score, item in candidates[:3]:
+                csv_rows.append([ch["name"], ch["group"], ch["id"], "MISSING - REVIEW CANDIDATE",
+                                 " + ".join(item["sources"]), item["name"], item["id"],
+                                 item["programmes"], f"{score:.0%}"])
         else:
-            csv_rows.append([ch["name"], ch["group"], ch["id"], "MISSING - NO CANDIDATE", "", "", "", 0, ""])
-    md += [f"## Summary", "", f"- Exact ID with programme data: **{exact}**", f"- No exact ID match: **{missing}**", "", "## Channels needing attention", "", "| Playlist channel | Current tvg-id | Status | Best candidate(s) |", "|---|---|---|---|"]
+            no_candidate += 1
+            csv_rows.append([ch["name"], ch["group"], ch["id"], "MISSING - NO STRONG CANDIDATE",
+                             "", "", "", 0, ""])
+
+    md += [
+        "## Summary", "",
+        f"- Exact ID with programme data: **{exact}**",
+        f"- No exact ID match: **{missing}**",
+        f"- Missing IDs with at least one strong name candidate: **{candidate_channels}**",
+        f"- Missing IDs with no strong candidate: **{no_candidate}**", "",
+        "## Channels needing attention", "",
+        "| Playlist channel | Current tvg-id | Status | Candidate IDs (review before use) |",
+        "|---|---|---|---|"
+    ]
     grouped = defaultdict(list)
-    for r in csv_rows:
-        grouped[r[0]].append(r)
-    for name, rows in grouped.items():
+    for row in csv_rows:
+        grouped[(row[0], row[1], row[2])].append(row)
+    for (name, group, current_id), rows in grouped.items():
         first = rows[0]
         if first[3].startswith("EXACT"):
             continue
-        cand = "; ".join(f'{r[5]} → `{r[6]}` ({r[4]}, {r[7]} programmes, {r[8]})' for r in rows if r[6]) or "No suitable candidate found"
-        md.append(f'| {name.replace("|","/")} | `{first[2]}` | {first[3]} | {cand} |')
-    (REPORTS / "epg-id-audit.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+        candidate_text = "; ".join(
+            f'{row[5]} → `{row[6]}` ({row[4]}, {row[7]} programmes, {row[8]})'
+            for row in rows if row[6]
+        ) or "No strong candidate found"
+        md.append(f'| {name.replace("|","/")} | `{current_id}` | {first[3]} | {candidate_text} |')
+
+    (REPORTS / "epg-id-audit.md").write_text("\\n".join(md) + "\\n", encoding="utf-8")
     with (REPORTS / "epg-id-audit.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(["playlist_channel","group_title","current_tvg_id","status","source","candidate_channel","candidate_tvg_id","programme_count","match_score"])
-        w.writerows(csv_rows)
-    print(f"Audited {len(channels)} playlist channels: {exact} exact, {missing} needing attention.")
+        writer = csv.writer(f)
+        writer.writerow(["playlist_channel","group_title","current_tvg_id","status","source",
+                         "candidate_channel","candidate_tvg_id","programme_count","match_score"])
+        writer.writerows(csv_rows)
+    print(f"Audited {len(channels)} UK playlist entries: {exact} exact, {missing} missing; "
+          f"{candidate_channels} with strong candidates, {no_candidate} without.")
 
 if __name__ == "__main__":
     main()

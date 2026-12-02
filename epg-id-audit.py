@@ -9,10 +9,15 @@ ROOT = Path(__file__).resolve().parent
 INPUT = ROOT / "playlist-audit.csv"
 REPORTS = ROOT / "reports"
 SOURCES = [
-    ("Combined", ROOT / "combined.xml.gz"),
+    # UK-only guide feeds: avoid cross-country candidate suggestions.
     ("UK Sky", ROOT / "sky-uk.xml.gz"),
     ("UK", ROOT / "uk.xml.gz"),
 ]
+EXTRA_GROUPS = {"entertainment", "documentaries", "films", "sky sports", "tnt sports", "shopping", "news"}
+
+def include_group(group):
+    g = (group or "").strip().casefold()
+    return g.startswith("uk|") or g in EXTRA_GROUPS
 
 def norm(s):
     s = html.unescape(s or "").lower()
@@ -46,8 +51,9 @@ def main():
         for row in csv.DictReader(f):
             name = (row.get("channel_name") or row.get("tvg_name") or "").strip()
             tvg = (row.get("tvg_id") or "").strip()
-            if name:
-                channels.append({"name": name, "tvg_name": (row.get("tvg_name") or "").strip(), "id": tvg, "group": (row.get("group_title") or "").strip()})
+            group = (row.get("group_title") or "").strip()
+            if name and include_group(group):
+                channels.append({"name": name, "tvg_name": (row.get("tvg_name") or "").strip(), "id": tvg, "group": group})
     sources = []
     for label, path in SOURCES:
         rows, _ = parse_source(label, path)
@@ -57,7 +63,7 @@ def main():
         if s["programmes"] > 0:
             by_id[s["id"]].append(s)
     REPORTS.mkdir(exist_ok=True)
-    md = ["# EPG Channel ID Audit", "", "Read-only comparison of the sanitised playlist inventory against the repository EPG feeds.", "", f"- Playlist entries audited: **{len(channels)}**", f"- EPG channel IDs with programme data: **{len(by_id)}**", "- No playlist or stream URLs are changed by this audit.", ""]
+    md = ["# EPG Channel ID Audit", "", "Read-only UK audit. Includes every group beginning UK| plus Entertainment, Documentaries, Films, Sky Sports, TNT Sports, Shopping and News. Candidate IDs come only from UK Sky and UK guide feeds.", "", f"- Playlist entries audited: **{len(channels)}**", f"- EPG channel IDs with programme data: **{len(by_id)}**", "- No playlist or stream URLs are changed by this audit.", ""]
     csv_rows = []
     exact = missing = 0
     for ch in channels:

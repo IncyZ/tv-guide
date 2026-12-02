@@ -5,7 +5,6 @@ on:
   push:
     paths:
       - "playlist-audit.csv"
-      - "combined.xml.gz"
       - "sky-uk.xml.gz"
       - "uk.xml.gz"
       - "epg-id-audit.py"
@@ -14,25 +13,43 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: epg-channel-id-audit
+  cancel-in-progress: false
+
 jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Require sanitised channel inventory
         run: |
           test -f playlist-audit.csv || { echo "::error::Add playlist-audit.csv (channel_name,tvg_name,tvg_id,group_title only). Never add the original M3U or stream URLs."; exit 1; }
-      - name: Run read-only audit
+      - name: Run read-only UK audit
         run: python epg-id-audit.py
-      - name: Publish reports
+      - name: Publish reports safely
         run: |
+          set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reports/epg-id-audit.md reports/epg-id-audit.csv
-          if ! git diff --cached --quiet; then
-            git commit -m "Update EPG channel ID audit"
-            git push
+          if git diff --cached --quiet; then
+            echo "Reports unchanged."
+            exit 0
           fi
+          git commit -m "Update EPG channel ID audit"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying after fetching latest main."
+          done
+          echo "::error::Could not publish audit reports after three attempts."
+          exit 1

@@ -1,0 +1,38 @@
+name: EPG Channel ID Audit
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "playlist-audit.csv"
+      - "combined.xml.gz"
+      - "sky-uk.xml.gz"
+      - "uk.xml.gz"
+      - "epg-id-audit.py"
+      - ".github/workflows/epg-id-audit.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Require sanitised channel inventory
+        run: |
+          test -f playlist-audit.csv || { echo "::error::Add playlist-audit.csv (channel_name,tvg_name,tvg_id,group_title only). Never add the original M3U or stream URLs."; exit 1; }
+      - name: Run read-only audit
+        run: python epg-id-audit.py
+      - name: Publish reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/epg-id-audit.md reports/epg-id-audit.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Update EPG channel ID audit"
+            git push
+          fi

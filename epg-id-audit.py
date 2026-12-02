@@ -86,7 +86,7 @@ def main():
     exact = missing = candidate_channels = no_candidate = 0
 
     def digits(value):
-        return re.findall(r"\\d+", norm(value))
+        return re.findall(r"\d+", norm(value))
 
     for ch in channels:
         matches = [by_id[ch["id"]]] if ch["id"] and ch["id"] in by_id else []

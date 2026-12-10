@@ -3,12 +3,7 @@ name: UK EPG
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 2,14 * * *'
-  push:
-    paths:
-      - '.github/workflows/uk-epg.yml'
-      - 'build-uk-guide.py'
-      - 'sky-uk-selected.channels.xml'
+    - cron: '0 23 * * *'
 
 permissions:
   contents: write
@@ -57,7 +52,7 @@ jobs:
             'https://www.open-epg.com/files/unitedkingdom.xml.gz' \
             --output epg-source/work/open-epg-uk.xml.gz
           gzip -t epg-source/work/open-epg-uk.xml.gz
-          python3 - <<'PY'
+          python - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
           with gzip.open("epg-source/work/open-epg-uk.xml.gz", "rb") as source:
@@ -70,7 +65,7 @@ jobs:
           PY
 
       - name: Merge and validate standalone UK guide
-        run: python3 build-uk-guide.py
+        run: python build-uk-guide.py
 
       - name: Publish uk.xml and uk.xml.gz
         run: |

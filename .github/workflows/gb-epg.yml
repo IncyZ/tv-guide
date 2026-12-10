@@ -2,10 +2,6 @@ name: GB EPG
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/gb-epg.yml'
-      - 'sky-uk-selected.channels.xml'
 
 permissions:
   contents: write
@@ -49,7 +45,7 @@ jobs:
         run: |
           test -s epg-source/work/sky-uk-selected.xml
           gzip -n -9 -c epg-source/work/sky-uk-selected.xml > sky-uk.xml.gz
-          python3 - <<'PY'
+          python - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
           with gzip.open("sky-uk.xml.gz", "rb") as source:

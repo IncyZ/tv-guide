@@ -3,7 +3,7 @@ name: Ukraine EPG
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 22 * * *'
+    - cron: '30 2 * * *'
 
 permissions:
   contents: write

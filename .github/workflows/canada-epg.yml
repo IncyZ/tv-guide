@@ -2,12 +2,8 @@ name: Canada EPG
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/canada-epg.yml'
-      - 'channels-ca.xml'
   schedule:
-    - cron: '15 2 * * *'
+    - cron: '15 22 * * *'
 
 permissions:
   contents: write
@@ -51,7 +47,7 @@ jobs:
         run: |
           test -s epg-source/ca.xml
           gzip -n -9 -c epg-source/ca.xml > ca.xml.gz
-          python3 - <<'PY'
+          python - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
           with gzip.open("ca.xml.gz", "rb") as source:

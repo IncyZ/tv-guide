@@ -26465,10 +26465,10 @@
     <image>https://images.metadata.sky.com/pd-image/3ed4819b-93e4-4063-9eef-002e6d2eff77/16-9/640</image>
   </programme>
   <programme start="20261210163000 +0000" stop="20261210164500 +0000" channel="BBCNews.uk@UKHD">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2bc217e8-f70f-47fc-b1a9-c85473c84e64/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/2bc217e8-f70f-47fc-b1a9-c85473c84e64/16-9/640</image>
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/054474c9-e0ab-4606-b202-c3eeddccb866/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/054474c9-e0ab-4606-b202-c3eeddccb866/16-9/640</image>
   </programme>
   <programme start="20261210164500 +0000" stop="20261210170000 +0000" channel="BBCNews.uk@UKHD">
     <title lang="en">Verified Live</title>
@@ -26507,10 +26507,10 @@
     <image>https://images.metadata.sky.com/pd-image/c73e93ce-ea00-4bf9-a81b-204d84740465/16-9/640</image>
   </programme>
   <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="BBCNews.uk@UKHD">
-    <title lang="en">The World Today with Maryam Moshiri</title>
-    <desc lang="en">Watch the best of the BBC's journalism from around the world. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/19c7aca0-7c75-4992-bb5f-587fe449b6cf/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/19c7aca0-7c75-4992-bb5f-587fe449b6cf/16-9/640</image>
+    <title lang="en">BBC News</title>
+    <desc lang="en">The latest news from the BBC. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d81da4da-40e6-4b49-8a94-46b898bd7e98/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/d81da4da-40e6-4b49-8a94-46b898bd7e98/16-9/640</image>
   </programme>
   <programme start="20261210200000 +0000" stop="20261210203000 +0000" channel="BBCNews.uk@UKHD">
     <title lang="en">The Context USA</title>
@@ -26559,12 +26559,10 @@
     <image>https://images.metadata.sky.com/pd-image/116df972-c680-442b-99d0-9b7d76340f9c/16-9/640</image>
   </programme>
   <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="BBCNews.uk@UKHD">
-    <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8dae45cb-d70d-4dfa-a1ab-d3ac83556570/16-9/640" />
-    <episode-num system="xmltv_ns">0.20.0/1</episode-num>
-    <episode-num system="onscreen">S01E21</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/8dae45cb-d70d-4dfa-a1ab-d3ac83556570/16-9/640</image>
+    <title lang="en">The Interview: Navi Pillay</title>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/063e4af5-e9b7-40db-ab8e-0bdd76cb9497/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/063e4af5-e9b7-40db-ab8e-0bdd76cb9497/16-9/640</image>
   </programme>
   <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="BBCNews.uk@UKHD">
     <title lang="en">BBC News</title>
@@ -28260,8 +28258,8 @@
     <title lang="en">Politics Live: Prime Minister's Questions</title>
     <desc lang="en">The big political issues of the day. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8c34bfcc-f5b0-493c-ba03-22a412bddd14/16-9/640" />
-    <episode-num system="xmltv_ns">0.21.0/1</episode-num>
-    <episode-num system="onscreen">S01E22</episode-num>
+    <episode-num system="xmltv_ns">0.20.0/1</episode-num>
+    <episode-num system="onscreen">S01E21</episode-num>
     <image>https://images.metadata.sky.com/pd-image/8c34bfcc-f5b0-493c-ba03-22a412bddd14/16-9/640</image>
   </programme>
   <programme start="20261216130000 +0000" stop="20261216140000 +0000" channel="BBCNews.uk@UKHD">
@@ -28530,8 +28528,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Gabby Logan and Dune star Anya Taylor-Joy join Roman Kemp and JB Gill on the green sofa. Also, the cast of Cabaret help pull off a show-stopping One Big Thank You. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ed43ce6a-ec95-4c1c-a9a7-1ed951ce41cd/16-9/640" />
-    <episode-num system="xmltv_ns">0.21.0/1</episode-num>
-    <episode-num system="onscreen">S01E22</episode-num>
+    <episode-num system="xmltv_ns">0.20.0/1</episode-num>
+    <episode-num system="onscreen">S01E21</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ed43ce6a-ec95-4c1c-a9a7-1ed951ce41cd/16-9/640</image>
   </programme>
   <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -28582,7 +28580,7 @@
   </programme>
   <programme start="20261210234000 +0000" stop="20261211001000 +0000" channel="BBCOne.uk@SouthWestHD">
     <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news. [S] [HD]</desc>
+    <desc lang="en">Adam, Chris, Alex and Faisal look at Andy Burnham's pre-Christmas to-do list. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6f67ec46-0d72-4385-9bce-b9c8f8b5b7c8/16-9/640" />
     <episode-num system="xmltv_ns">6.19.0/1</episode-num>
     <episode-num system="onscreen">S07E20</episode-num>
@@ -28722,8 +28720,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and JB Gill bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fe41d3ae-4916-4f8a-aed2-a1b094b524bb/16-9/640" />
-    <episode-num system="xmltv_ns">0.22.0/1</episode-num>
-    <episode-num system="onscreen">S01E23</episode-num>
+    <episode-num system="xmltv_ns">0.21.0/1</episode-num>
+    <episode-num system="onscreen">S01E22</episode-num>
     <image>https://images.metadata.sky.com/pd-image/fe41d3ae-4916-4f8a-aed2-a1b094b524bb/16-9/640</image>
   </programme>
   <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -29252,8 +29250,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/da63ee39-f33c-4907-9f73-deb50f26e788/16-9/640" />
-    <episode-num system="xmltv_ns">0.23.0/1</episode-num>
-    <episode-num system="onscreen">S01E24</episode-num>
+    <episode-num system="xmltv_ns">0.22.0/1</episode-num>
+    <episode-num system="onscreen">S01E23</episode-num>
     <image>https://images.metadata.sky.com/pd-image/da63ee39-f33c-4907-9f73-deb50f26e788/16-9/640</image>
   </programme>
   <programme start="20261214193000 +0000" stop="20261214200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -29432,8 +29430,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/75efeff0-6fdf-4782-af0c-af91193cabfc/16-9/640" />
-    <episode-num system="xmltv_ns">0.24.0/1</episode-num>
-    <episode-num system="onscreen">S01E25</episode-num>
+    <episode-num system="xmltv_ns">0.23.0/1</episode-num>
+    <episode-num system="onscreen">S01E24</episode-num>
     <image>https://images.metadata.sky.com/pd-image/75efeff0-6fdf-4782-af0c-af91193cabfc/16-9/640</image>
   </programme>
   <programme start="20261215193000 +0000" stop="20261215200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -29564,11 +29562,11 @@
   </programme>
   <programme start="20261216154500 +0000" stop="20261216163000 +0000" channel="BBCOne.uk@SouthWestHD">
     <title lang="en">The Marvellous Miniature Workshop</title>
-    <desc lang="en">8/10. Sara Cox and miniaturist Lee recreate the tall ship Tenacious for Michael, complete with towering masts, numerous sails and intricate rigging, celebrating a life-changing voyage. [S,AD] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f66560ff-1e6a-4a73-bc0e-368989b779a4/16-9/640" />
-    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
-    <episode-num system="onscreen">S02E08</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/f66560ff-1e6a-4a73-bc0e-368989b779a4/16-9/640</image>
+    <desc lang="en">6/10. Sara Cox and miniaturist Abi recreate a much-loved village pub for former landlady Marlene, complete with intricate stained glass, gold ornaments and special family memories. [S,AD] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a15db7a6-eaac-4d5e-854c-dd1d1d0599eb/16-9/640" />
+    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
+    <episode-num system="onscreen">S02E06</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/a15db7a6-eaac-4d5e-854c-dd1d1d0599eb/16-9/640</image>
   </programme>
   <programme start="20261216163000 +0000" stop="20261216171500 +0000" channel="BBCOne.uk@SouthWestHD">
     <title lang="en">The Festive Finish Line</title>
@@ -29604,8 +29602,8 @@
     <title lang="en">The One Show</title>
     <desc lang="en">Alex Jones and Clara Amfo bring you the stories that matter from across the country. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcbdd90f-e220-4434-8512-36f3c5f150d3/16-9/640" />
-    <episode-num system="xmltv_ns">0.25.0/1</episode-num>
-    <episode-num system="onscreen">S01E26</episode-num>
+    <episode-num system="xmltv_ns">0.24.0/1</episode-num>
+    <episode-num system="onscreen">S01E25</episode-num>
     <image>https://images.metadata.sky.com/pd-image/dcbdd90f-e220-4434-8512-36f3c5f150d3/16-9/640</image>
   </programme>
   <programme start="20261216193000 +0000" stop="20261216200000 +0000" channel="BBCOne.uk@SouthWestHD">
@@ -29734,8 +29732,8 @@
     <title lang="en">Live Transport Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Heidi Alexander, the transport secretary, and her team of ministers on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aec52a9c-193b-49a4-8003-842df64b025c/16-9/640" />
-    <episode-num system="xmltv_ns">0.672.0/1</episode-num>
-    <episode-num system="onscreen">S01E673</episode-num>
+    <episode-num system="xmltv_ns">0.671.0/1</episode-num>
+    <episode-num system="onscreen">S01E672</episode-num>
     <image>https://images.metadata.sky.com/pd-image/aec52a9c-193b-49a4-8003-842df64b025c/16-9/640</image>
   </programme>
   <programme start="20261210104500 +0000" stop="20261210115500 +0000" channel="BBCParliament.uk@HD">
@@ -29758,11 +29756,11 @@
     <title lang="en">Live National Cyber Action Plan Statement</title>
     <desc lang="en">Coverage of the statement in the House of Commons on the national cyber action plan, with the security minister, Dan Jarvis, on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0af7b1be-a148-4cf5-95dc-0e6646bf028a/16-9/640" />
-    <episode-num system="xmltv_ns">0.670.0/1</episode-num>
-    <episode-num system="onscreen">S01E671</episode-num>
+    <episode-num system="xmltv_ns">0.669.0/1</episode-num>
+    <episode-num system="onscreen">S01E670</episode-num>
     <image>https://images.metadata.sky.com/pd-image/0af7b1be-a148-4cf5-95dc-0e6646bf028a/16-9/640</image>
   </programme>
-  <programme start="20261210133000 +0000" stop="20261210173000 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261210133000 +0000" stop="20261210172500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Live House of Commons</title>
     <desc lang="en">Coverage of the day's proceedings in the House of Commons on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c53c0cf4-15cd-45b7-994e-615ba749520d/16-9/640" />
@@ -29770,7 +29768,15 @@
     <episode-num system="onscreen">S01E668</episode-num>
     <image>https://images.metadata.sky.com/pd-image/c53c0cf4-15cd-45b7-994e-615ba749520d/16-9/640</image>
   </programme>
-  <programme start="20261210173000 +0000" stop="20261210180000 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261210172500 +0000" stop="20261210182000 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Live House of Lords</title>
+    <desc lang="en">Coverage of the votes in the House of Lords on the motion to continue with the restoration and renewal programme for the Commons and the Lords, on Thursday 10 December. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7e5a121a-9e6b-4127-a061-97d4f383aefe/16-9/640" />
+    <episode-num system="xmltv_ns">0.833.0/1</episode-num>
+    <episode-num system="onscreen">S01E834</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/7e5a121a-9e6b-4127-a061-97d4f383aefe/16-9/640</image>
+  </programme>
+  <programme start="20261210182000 +0000" stop="20261210190000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Scottish First Minister's Questions</title>
     <desc lang="en">Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fce0be66-ae97-4022-9c40-b0645182cbf0/16-9/640" />
@@ -29778,7 +29784,7 @@
     <episode-num system="onscreen">S01E50</episode-num>
     <image>https://images.metadata.sky.com/pd-image/fce0be66-ae97-4022-9c40-b0645182cbf0/16-9/640</image>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261210184500 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261210190000 +0000" stop="20261210194000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Lords Questions</title>
     <desc lang="en">Questions in the House of Lords to government ministers covering civil service expertise, the earned settlement route and on the Post Office, on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ee9dfe7f-1849-4173-ba0d-f58a33aa24b5/16-9/640" />
@@ -29786,47 +29792,55 @@
     <episode-num system="onscreen">S01E141</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ee9dfe7f-1849-4173-ba0d-f58a33aa24b5/16-9/640</image>
   </programme>
-  <programme start="20261210184500 +0000" stop="20261210204500 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261210194000 +0000" stop="20261210213500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords - Restoration...</title>
     <desc lang="en">...and Renewal Debate, Part 1. Coverage of the debate in the House of Lords on the restoration and renewal project for the Palace of Westminster, on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3cf27779-9852-44b9-b25a-b6b091e5ef5b/16-9/640" />
-    <episode-num system="xmltv_ns">0.833.0/1</episode-num>
-    <episode-num system="onscreen">S01E834</episode-num>
+    <episode-num system="xmltv_ns">0.834.0/1</episode-num>
+    <episode-num system="onscreen">S01E835</episode-num>
     <image>https://images.metadata.sky.com/pd-image/3cf27779-9852-44b9-b25a-b6b091e5ef5b/16-9/640</image>
   </programme>
-  <programme start="20261210204500 +0000" stop="20261210224500 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261210213500 +0000" stop="20261210233500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords - Restoration...</title>
     <desc lang="en">...and Renewal Debate, Part 2. Coverage of the debate in the House of Lords on the restoration and renewal project for the Palace of Westminster, on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4fd8faae-e483-4e75-b132-27476d840066/16-9/640" />
-    <episode-num system="xmltv_ns">0.834.0/1</episode-num>
-    <episode-num system="onscreen">S01E835</episode-num>
+    <episode-num system="xmltv_ns">0.835.0/1</episode-num>
+    <episode-num system="onscreen">S01E836</episode-num>
     <image>https://images.metadata.sky.com/pd-image/4fd8faae-e483-4e75-b132-27476d840066/16-9/640</image>
   </programme>
-  <programme start="20261210224500 +0000" stop="20261211004500 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261210233500 +0000" stop="20261211012500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords - Restoration...</title>
     <desc lang="en">...and Renewal Debate, Part 3. Coverage of the debate in the House of Lords on the restoration and renewal project for the Palace of Westminster, on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a67281c5-817d-4e9d-a113-74fa1ab24687/16-9/640" />
-    <episode-num system="xmltv_ns">0.835.0/1</episode-num>
-    <episode-num system="onscreen">S01E836</episode-num>
+    <episode-num system="xmltv_ns">0.836.0/1</episode-num>
+    <episode-num system="onscreen">S01E837</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a67281c5-817d-4e9d-a113-74fa1ab24687/16-9/640</image>
   </programme>
-  <programme start="20261211004500 +0000" stop="20261211020000 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261211012500 +0000" stop="20261211015500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords - Tenancy Deposit Schemes</title>
     <desc lang="en">Coverage of the debate in the House of Lords to approve the Housing (Tenancy Deposit Schemes) Order 2026, on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/31594d55-d56a-410f-a4ba-d37a63023fd9/16-9/640" />
-    <episode-num system="xmltv_ns">0.836.0/1</episode-num>
-    <episode-num system="onscreen">S01E837</episode-num>
+    <episode-num system="xmltv_ns">0.837.0/1</episode-num>
+    <episode-num system="onscreen">S01E838</episode-num>
     <image>https://images.metadata.sky.com/pd-image/31594d55-d56a-410f-a4ba-d37a63023fd9/16-9/640</image>
   </programme>
-  <programme start="20261211020000 +0000" stop="20261211030000 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261211015500 +0000" stop="20261211020000 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">House of Lords - Introductions</title>
+    <desc lang="en">Coverage of the introduction in the House of Lords to the chamber of the Bishop of Ely, Sarah Clark, on Thursday 10 December. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/58470c64-7a08-46f6-b5f2-cc844c5baf3a/16-9/640" />
+    <episode-num system="xmltv_ns">0.837.0/1</episode-num>
+    <episode-num system="onscreen">S01E838</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/58470c64-7a08-46f6-b5f2-cc844c5baf3a/16-9/640</image>
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211031000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Transport Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Heidi Alexander, the transport secretary, and her team of ministers on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aec52a9c-193b-49a4-8003-842df64b025c/16-9/640" />
-    <episode-num system="xmltv_ns">0.672.0/1</episode-num>
-    <episode-num system="onscreen">S01E673</episode-num>
+    <episode-num system="xmltv_ns">0.671.0/1</episode-num>
+    <episode-num system="onscreen">S01E672</episode-num>
     <image>https://images.metadata.sky.com/pd-image/aec52a9c-193b-49a4-8003-842df64b025c/16-9/640</image>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261211040000 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261211031000 +0000" stop="20261211042500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Commons Business Questions</title>
     <desc lang="en">Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 10 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/16-9/640" />
@@ -29834,15 +29848,23 @@
     <episode-num system="onscreen">S01E654</episode-num>
     <image>https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/16-9/640</image>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211070000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">House of Commons</title>
-    <desc lang="en">Highlights of proceedings in the House of Commons from Thursday 10 December. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/91eb1e2f-fe07-441a-939e-eb931a4bdd2f/16-9/640" />
-    <episode-num system="xmltv_ns">0.668.0/1</episode-num>
-    <episode-num system="onscreen">S01E669</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/91eb1e2f-fe07-441a-939e-eb931a4bdd2f/16-9/640</image>
+  <programme start="20261211042500 +0000" stop="20261211044000 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Select Committee Statement on...</title>
+    <desc lang="en">...the Future of Gaelic Broadcasting. Coverage of the select committee statement on the future of Gaelic broadcasting. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e8f9be53-9e4c-4a93-aa3f-346fd967f016/16-9/640" />
+    <episode-num system="xmltv_ns">0.672.0/1</episode-num>
+    <episode-num system="onscreen">S01E673</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/e8f9be53-9e4c-4a93-aa3f-346fd967f016/16-9/640</image>
   </programme>
-  <programme start="20261211070000 +0000" stop="20261211080000 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261211044000 +0000" stop="20261211065500 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Scottish Parliament - Women's Health Debate</title>
+    <desc lang="en">Coverage of the debate on a series of petitions relating to women's health, including gynaecology, fertility, early pregnancy and maternity care, from Thursday 10 December. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d5295865-2c57-4243-a884-be3caac6d177/16-9/640" />
+    <episode-num system="xmltv_ns">0.207.0/1</episode-num>
+    <episode-num system="onscreen">S01E208</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/d5295865-2c57-4243-a884-be3caac6d177/16-9/640</image>
+  </programme>
+  <programme start="20261211065500 +0000" stop="20261211080000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Westminster Hall</title>
     <desc lang="en">House of Commons proceedings in Westminster Hall, from Monday 7 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/11dc741f-d323-4723-9750-e11fb8a05876/16-9/640" />
@@ -29862,8 +29884,8 @@
     <title lang="en">Live House of Lords</title>
     <desc lang="en">Coverage of proceedings in the House of Lords on Friday 11 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0fd0fde3-6f2e-42ad-85f3-6727a2494299/16-9/640" />
-    <episode-num system="xmltv_ns">0.840.0/1</episode-num>
-    <episode-num system="onscreen">S01E841</episode-num>
+    <episode-num system="xmltv_ns">0.838.0/1</episode-num>
+    <episode-num system="onscreen">S01E839</episode-num>
     <image>https://images.metadata.sky.com/pd-image/0fd0fde3-6f2e-42ad-85f3-6727a2494299/16-9/640</image>
   </programme>
   <programme start="20261211150000 +0000" stop="20261211154500 +0000" channel="BBCParliament.uk@HD">
@@ -29878,6 +29900,8 @@
     <title lang="en">Work and Pensions Committee on the Milburn Review</title>
     <desc lang="en">Coverage of the Work and Pensions select committee session on the Milburn review into young people and work, from Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a9f6ce77-3804-435b-908f-2257092fef24/16-9/640" />
+    <episode-num system="xmltv_ns">0.251.0/1</episode-num>
+    <episode-num system="onscreen">S01E252</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a9f6ce77-3804-435b-908f-2257092fef24/16-9/640</image>
   </programme>
   <programme start="20261211180000 +0000" stop="20261211195000 +0000" channel="BBCParliament.uk@HD">
@@ -29924,12 +29948,16 @@
     <title lang="en">Scottish Parliament - Human Rights Debate</title>
     <desc lang="en">Coverage of the debate in the Scottish Parliament, tabled by the Scottish government, on human rights in Scotland, from Wednesday 9 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ff2481b6-7755-4337-bbbb-304bc0aa9da3/16-9/640" />
+    <episode-num system="xmltv_ns">0.206.0/1</episode-num>
+    <episode-num system="onscreen">S01E207</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ff2481b6-7755-4337-bbbb-304bc0aa9da3/16-9/640</image>
   </programme>
   <programme start="20261212003000 +0000" stop="20261212010000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Scottish Parliament - Economy Questions</title>
     <desc lang="en">Coverage of questions in the Scottish Parliament to the cabinet secretary for the economy, tourism and transport, Stephen Flynn, from Wednesday 9 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0473089c-2d51-42ff-b45b-ea17378640bf/16-9/640" />
+    <episode-num system="xmltv_ns">0.205.0/1</episode-num>
+    <episode-num system="onscreen">S01E206</episode-num>
     <image>https://images.metadata.sky.com/pd-image/0473089c-2d51-42ff-b45b-ea17378640bf/16-9/640</image>
   </programme>
   <programme start="20261212010000 +0000" stop="20261212020000 +0000" channel="BBCParliament.uk@HD">
@@ -29944,20 +29972,24 @@
     <title lang="en">Senedd Cymru - Welsh Parliament...</title>
     <desc lang="en">...- Government Effectiveness Questions. Questions to government effectiveness and constitution minister Dafydd Trystan Davies. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e675c15e-7a0d-41a7-b130-0cad3a6f2663/16-9/640" />
-    <episode-num system="xmltv_ns">0.134.0/1</episode-num>
-    <episode-num system="onscreen">S01E135</episode-num>
+    <episode-num system="xmltv_ns">0.135.0/1</episode-num>
+    <episode-num system="onscreen">S01E136</episode-num>
     <image>https://images.metadata.sky.com/pd-image/e675c15e-7a0d-41a7-b130-0cad3a6f2663/16-9/640</image>
   </programme>
   <programme start="20261212025000 +0000" stop="20261212034000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Senedd Cymru - National...</title>
     <desc lang="en">...Clinical Services Plan Statement. The statement by Mabon ap Gwynfor on the National Clinical Services Plan for NHS Wales. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0a73eea7-322c-43f7-ae25-acd8fc3437d1/16-9/640" />
+    <episode-num system="xmltv_ns">0.136.0/1</episode-num>
+    <episode-num system="onscreen">S01E137</episode-num>
     <image>https://images.metadata.sky.com/pd-image/0a73eea7-322c-43f7-ae25-acd8fc3437d1/16-9/640</image>
   </programme>
   <programme start="20261212034000 +0000" stop="20261212043000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Senedd Cymru - Defence Ethical...</title>
     <desc lang="en">...Investment Framework Statement. The statement by Adam Price on the Defence Ethical Investment Framework for Wales. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a02f003c-6bea-492b-b691-95e8b412ec01/16-9/640" />
+    <episode-num system="xmltv_ns">0.134.0/1</episode-num>
+    <episode-num system="onscreen">S01E135</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a02f003c-6bea-492b-b691-95e8b412ec01/16-9/640</image>
   </programme>
   <programme start="20261212043000 +0000" stop="20261212051500 +0000" channel="BBCParliament.uk@HD">
@@ -30036,24 +30068,24 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Coverage of a debate in the House of Lords. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ace06da3-de8e-4a63-99d3-15aae853f2cb/16-9/640" />
-    <episode-num system="xmltv_ns">0.842.0/1</episode-num>
-    <episode-num system="onscreen">S01E843</episode-num>
+    <episode-num system="xmltv_ns">0.840.0/1</episode-num>
+    <episode-num system="onscreen">S01E841</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ace06da3-de8e-4a63-99d3-15aae853f2cb/16-9/640</image>
   </programme>
   <programme start="20261212155000 +0000" stop="20261212163500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Scottish Parliament</title>
     <desc lang="en">Coverage of a statement in the Scottish Parliament. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/374ae0a3-8b03-4dc9-ad39-0cf256e36a68/16-9/640" />
-    <episode-num system="xmltv_ns">0.205.0/1</episode-num>
-    <episode-num system="onscreen">S01E206</episode-num>
+    <episode-num system="xmltv_ns">0.208.0/1</episode-num>
+    <episode-num system="onscreen">S01E209</episode-num>
     <image>https://images.metadata.sky.com/pd-image/374ae0a3-8b03-4dc9-ad39-0cf256e36a68/16-9/640</image>
   </programme>
   <programme start="20261212163500 +0000" stop="20261212171500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Senedd Cymru - Welsh Parliament</title>
     <desc lang="en">Coverage of a debate in the Welsh Parliament. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c2fb749d-6de1-4925-ae69-99bd63581697/16-9/640" />
-    <episode-num system="xmltv_ns">0.135.0/1</episode-num>
-    <episode-num system="onscreen">S01E136</episode-num>
+    <episode-num system="xmltv_ns">0.137.0/1</episode-num>
+    <episode-num system="onscreen">S01E138</episode-num>
     <image>https://images.metadata.sky.com/pd-image/c2fb749d-6de1-4925-ae69-99bd63581697/16-9/640</image>
   </programme>
   <programme start="20261212171500 +0000" stop="20261212180000 +0000" channel="BBCParliament.uk@HD">
@@ -30132,8 +30164,8 @@
     <title lang="en">Transport Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Heidi Alexander, the transport secretary, and her team of ministers on Thursday 10 December. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aec52a9c-193b-49a4-8003-842df64b025c/16-9/640" />
-    <episode-num system="xmltv_ns">0.672.0/1</episode-num>
-    <episode-num system="onscreen">S01E673</episode-num>
+    <episode-num system="xmltv_ns">0.671.0/1</episode-num>
+    <episode-num system="onscreen">S01E672</episode-num>
     <image>https://images.metadata.sky.com/pd-image/aec52a9c-193b-49a4-8003-842df64b025c/16-9/640</image>
   </programme>
   <programme start="20261213060000 +0000" stop="20261213110000 +0000" channel="BBCParliament.uk@HD">
@@ -30156,24 +30188,24 @@
     <title lang="en">Senedd Cymru - Welsh Parliament</title>
     <desc lang="en">Coverage of a debate in the Welsh Parliament. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c2fb749d-6de1-4925-ae69-99bd63581697/16-9/640" />
-    <episode-num system="xmltv_ns">0.135.0/1</episode-num>
-    <episode-num system="onscreen">S01E136</episode-num>
+    <episode-num system="xmltv_ns">0.137.0/1</episode-num>
+    <episode-num system="onscreen">S01E138</episode-num>
     <image>https://images.metadata.sky.com/pd-image/c2fb749d-6de1-4925-ae69-99bd63581697/16-9/640</image>
   </programme>
   <programme start="20261213122500 +0000" stop="20261213131000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Scottish Parliament</title>
     <desc lang="en">Coverage of a statement in the Scottish Parliament. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/374ae0a3-8b03-4dc9-ad39-0cf256e36a68/16-9/640" />
-    <episode-num system="xmltv_ns">0.205.0/1</episode-num>
-    <episode-num system="onscreen">S01E206</episode-num>
+    <episode-num system="xmltv_ns">0.208.0/1</episode-num>
+    <episode-num system="onscreen">S01E209</episode-num>
     <image>https://images.metadata.sky.com/pd-image/374ae0a3-8b03-4dc9-ad39-0cf256e36a68/16-9/640</image>
   </programme>
   <programme start="20261213131000 +0000" stop="20261213135500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">House of Lords</title>
     <desc lang="en">Coverage of a debate in the House of Lords. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ace06da3-de8e-4a63-99d3-15aae853f2cb/16-9/640" />
-    <episode-num system="xmltv_ns">0.842.0/1</episode-num>
-    <episode-num system="onscreen">S01E843</episode-num>
+    <episode-num system="xmltv_ns">0.840.0/1</episode-num>
+    <episode-num system="onscreen">S01E841</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ace06da3-de8e-4a63-99d3-15aae853f2cb/16-9/640</image>
   </programme>
   <programme start="20261213135500 +0000" stop="20261213144000 +0000" channel="BBCParliament.uk@HD">
@@ -30236,8 +30268,8 @@
     <title lang="en">Transport Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Heidi Alexander, the transport secretary, and her team of ministers on Thursday 10 December. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aec52a9c-193b-49a4-8003-842df64b025c/16-9/640" />
-    <episode-num system="xmltv_ns">0.672.0/1</episode-num>
-    <episode-num system="onscreen">S01E673</episode-num>
+    <episode-num system="xmltv_ns">0.671.0/1</episode-num>
+    <episode-num system="onscreen">S01E672</episode-num>
     <image>https://images.metadata.sky.com/pd-image/aec52a9c-193b-49a4-8003-842df64b025c/16-9/640</image>
   </programme>
   <programme start="20261214005500 +0000" stop="20261214012500 +0000" channel="BBCParliament.uk@HD">
@@ -30380,8 +30412,8 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords on Monday 14 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/edafd2a6-f745-4eb7-b6d2-0f995b66a7dc/16-9/640" />
-    <episode-num system="xmltv_ns">0.843.0/1</episode-num>
-    <episode-num system="onscreen">S01E844</episode-num>
+    <episode-num system="xmltv_ns">0.841.0/1</episode-num>
+    <episode-num system="onscreen">S01E842</episode-num>
     <image>https://images.metadata.sky.com/pd-image/edafd2a6-f745-4eb7-b6d2-0f995b66a7dc/16-9/640</image>
   </programme>
   <programme start="20261215070000 +0000" stop="20261215080000 +0000" channel="BBCParliament.uk@HD">
@@ -30428,8 +30460,8 @@
     <title lang="en">Live House of Lords</title>
     <desc lang="en">Coverage of proceedings in the House of Lords on Tuesday 15 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e0bdf126-baf7-4fea-8c02-f22e491137ec/16-9/640" />
-    <episode-num system="xmltv_ns">0.849.0/1</episode-num>
-    <episode-num system="onscreen">S01E850</episode-num>
+    <episode-num system="xmltv_ns">0.847.0/1</episode-num>
+    <episode-num system="onscreen">S01E848</episode-num>
     <image>https://images.metadata.sky.com/pd-image/e0bdf126-baf7-4fea-8c02-f22e491137ec/16-9/640</image>
   </programme>
   <programme start="20261215220000 +0000" stop="20261215230000 +0000" channel="BBCParliament.uk@HD">
@@ -30460,8 +30492,8 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords on Tuesday 15 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/af53298f-f582-428a-a29f-8b1b67b9afee/16-9/640" />
-    <episode-num system="xmltv_ns">0.850.0/1</episode-num>
-    <episode-num system="onscreen">S01E851</episode-num>
+    <episode-num system="xmltv_ns">0.848.0/1</episode-num>
+    <episode-num system="onscreen">S01E849</episode-num>
     <image>https://images.metadata.sky.com/pd-image/af53298f-f582-428a-a29f-8b1b67b9afee/16-9/640</image>
   </programme>
   <programme start="20261216070000 +0000" stop="20261216080000 +0000" channel="BBCParliament.uk@HD">
@@ -30516,8 +30548,8 @@
     <title lang="en">Live House of Lords</title>
     <desc lang="en">Coverage of proceedings in the House of Lords on Wednesday 16 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/98f52b13-fcdc-4f01-bec4-e2fe78ebc9fa/16-9/640" />
-    <episode-num system="xmltv_ns">0.856.0/1</episode-num>
-    <episode-num system="onscreen">S01E857</episode-num>
+    <episode-num system="xmltv_ns">0.854.0/1</episode-num>
+    <episode-num system="onscreen">S01E855</episode-num>
     <image>https://images.metadata.sky.com/pd-image/98f52b13-fcdc-4f01-bec4-e2fe78ebc9fa/16-9/640</image>
   </programme>
   <programme start="20261216220000 +0000" stop="20261216223500 +0000" channel="BBCParliament.uk@HD">
@@ -30540,8 +30572,8 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords on Wednesday 16 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f7e244b6-ea94-462f-87ea-877ba84aa814/16-9/640" />
-    <episode-num system="xmltv_ns">0.857.0/1</episode-num>
-    <episode-num system="onscreen">S01E858</episode-num>
+    <episode-num system="xmltv_ns">0.855.0/1</episode-num>
+    <episode-num system="onscreen">S01E856</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f7e244b6-ea94-462f-87ea-877ba84aa814/16-9/640</image>
   </programme>
   <programme start="20261210000000 +0000" stop="20261210060000 +0000" channel="BBCScotland.uk@HD">
@@ -30614,7 +30646,7 @@
   </programme>
   <programme start="20261210230000 +0000" stop="20261210233000 +0000" channel="BBCScotland.uk@HD">
     <title lang="en">Scotcast</title>
-    <desc lang="en">Conversation about Scotland's biggest news stories, hosted by Martin Geissler. [S] [HD]</desc>
+    <desc lang="en">Political analysis with Natalie Higgins, Phil Sim and former Scottish Labour advisor Ollie Milne. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/df3df1db-422b-4a10-a52c-3fdc43ea7372/16-9/640" />
     <episode-num system="xmltv_ns">0.7.0/1</episode-num>
     <episode-num system="onscreen">S01E08</episode-num>
@@ -32027,8 +32059,8 @@
     <title lang="en">Politics Live</title>
     <desc lang="en">Will having a named midwife improve maternity care for pregnant women? [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5146b769-94a3-43cf-9bd3-a2bd15cad508/16-9/640" />
-    <episode-num system="xmltv_ns">0.18.0/1</episode-num>
-    <episode-num system="onscreen">S01E19</episode-num>
+    <episode-num system="xmltv_ns">0.17.0/1</episode-num>
+    <episode-num system="onscreen">S01E18</episode-num>
     <image>https://images.metadata.sky.com/pd-image/5146b769-94a3-43cf-9bd3-a2bd15cad508/16-9/640</image>
   </programme>
   <programme start="20261210130000 +0000" stop="20261210134500 +0000" channel="BBCTwo.uk@HD">
@@ -32717,8 +32749,8 @@
     <title lang="en">Politics Live</title>
     <desc lang="en">The big political issues of the day. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d968d4b6-4b0e-46c7-872e-131bb5dfc33a/16-9/640" />
-    <episode-num system="xmltv_ns">0.19.0/1</episode-num>
-    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.18.0/1</episode-num>
+    <episode-num system="onscreen">S01E19</episode-num>
     <image>https://images.metadata.sky.com/pd-image/d968d4b6-4b0e-46c7-872e-131bb5dfc33a/16-9/640</image>
   </programme>
   <programme start="20261214130000 +0000" stop="20261214134500 +0000" channel="BBCTwo.uk@HD">
@@ -32797,6 +32829,8 @@
     <title lang="en">Global Eye</title>
     <desc lang="en">Feras Kilani reports from Syria as the country's new leaders seek to rebuild a nation fractured by conflict, two years after the fall of former president Bashar al-Assad. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/022201f6-37a7-482d-96cf-ddc962fff690/16-9/640" />
+    <episode-num system="xmltv_ns">0.49.0/1</episode-num>
+    <episode-num system="onscreen">S01E50</episode-num>
     <image>https://images.metadata.sky.com/pd-image/022201f6-37a7-482d-96cf-ddc962fff690/16-9/640</image>
   </programme>
   <programme start="20261214193000 +0000" stop="20261214200000 +0000" channel="BBCTwo.uk@HD">
@@ -32931,8 +32965,8 @@
     <title lang="en">Politics Live</title>
     <desc lang="en">The big political issues of the day. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/07155747-86d1-482f-b978-4edb155adf14/16-9/640" />
-    <episode-num system="xmltv_ns">0.20.0/1</episode-num>
-    <episode-num system="onscreen">S01E21</episode-num>
+    <episode-num system="xmltv_ns">0.19.0/1</episode-num>
+    <episode-num system="onscreen">S01E20</episode-num>
     <image>https://images.metadata.sky.com/pd-image/07155747-86d1-482f-b978-4edb155adf14/16-9/640</image>
   </programme>
   <programme start="20261215130000 +0000" stop="20261215134500 +0000" channel="BBCTwo.uk@HD">
@@ -33119,8 +33153,8 @@
     <title lang="en">Politics Live</title>
     <desc lang="en">The big political issues of the day. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8c34bfcc-f5b0-493c-ba03-22a412bddd14/16-9/640" />
-    <episode-num system="xmltv_ns">0.21.0/1</episode-num>
-    <episode-num system="onscreen">S01E22</episode-num>
+    <episode-num system="xmltv_ns">0.20.0/1</episode-num>
+    <episode-num system="onscreen">S01E21</episode-num>
     <image>https://images.metadata.sky.com/pd-image/8c34bfcc-f5b0-493c-ba03-22a412bddd14/16-9/640</image>
   </programme>
   <programme start="20261216130000 +0000" stop="20261216134500 +0000" channel="BBCTwo.uk@HD">
@@ -38997,8 +39031,6 @@
     <title lang="en">New: Karters</title>
     <desc lang="en">Rocky Rorks; Diggin In; When Max fails to stop a Rork's kart turned indestructible by the power of a Unirhino, he learns that strength alone cannot solve every problem.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8a041614-bf3c-449b-8efc-6d68cf183e87/16-9/640" />
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
     <image>https://images.metadata.sky.com/pd-image/8a041614-bf3c-449b-8efc-6d68cf183e87/16-9/640</image>
   </programme>
   <programme start="20261210190000 +0000" stop="20261210193100 +0000" channel="Cartoonito.uk@SD">
@@ -39161,8 +39193,6 @@
     <title lang="en">New: Karters</title>
     <desc lang="en">Rocky Rorks; Diggin In; When Max fails to stop a Rork's kart turned indestructible by the power of a Unirhino, he learns that strength alone cannot solve every problem.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8a041614-bf3c-449b-8efc-6d68cf183e87/16-9/640" />
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
     <image>https://images.metadata.sky.com/pd-image/8a041614-bf3c-449b-8efc-6d68cf183e87/16-9/640</image>
   </programme>
   <programme start="20261211160000 +0000" stop="20261211163100 +0000" channel="Cartoonito.uk@SD">
@@ -39393,8 +39423,6 @@
     <title lang="en">New: Karters</title>
     <desc lang="en">Rocky Rorks; Diggin In; When Max fails to stop a Rork's kart turned indestructible by the power of a Unirhino, he learns that strength alone cannot solve every problem.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8a041614-bf3c-449b-8efc-6d68cf183e87/16-9/640" />
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
     <image>https://images.metadata.sky.com/pd-image/8a041614-bf3c-449b-8efc-6d68cf183e87/16-9/640</image>
   </programme>
   <programme start="20261212190000 +0000" stop="20261212193100 +0000" channel="Cartoonito.uk@SD">
@@ -44753,9 +44781,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/9334a157-d2e0-47ab-aac7-e295c6fb9ca7/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/9334a157-d2e0-47ab-aac7-e295c6fb9ca7/16-9/640</image>
   </programme>
-  <programme start="20261209185800 +0000" stop="20261210005800 +0000" channel="CBBC.ie@HD">
-    <title lang="en">.programmes start at 7.00am</title>
-  </programme>
   <programme start="20261210005800 +0000" stop="20261210052959 +0000" channel="CBBC.ie@HD">
     <title lang="en">.programmes start at 7.00am</title>
   </programme>
@@ -47397,9 +47422,6 @@
   </programme>
   <programme start="20261216185800 +0000" stop="20261217005800 +0000" channel="CBBC.ie@HD">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-  <programme start="20261209185800 +0000" stop="20261210005800 +0000" channel="CBeebies.ie@HD">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
   <programme start="20261210005800 +0000" stop="20261210052959 +0000" channel="CBeebies.ie@HD">
     <title lang="en">..programmes start at 6.00am</title>
@@ -51366,8 +51388,8 @@
     <title lang="en">News: CBeebies Bedtime Stories</title>
     <desc lang="en">16/12/2026. A different story read each night just before bedtime. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f6b933d3-6ad7-4240-b7bb-91e0f5f4b96d/16-9/640" />
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.11.0/1</episode-num>
+    <episode-num system="onscreen">S01E12</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f6b933d3-6ad7-4240-b7bb-91e0f5f4b96d/16-9/640</image>
   </programme>
   <programme start="20261216185800 +0000" stop="20261217005800 +0000" channel="CBeebies.ie@HD">
@@ -74786,9 +74808,6 @@
     <episode-num system="xmltv_ns">0.12.0/1</episode-num>
     <episode-num system="onscreen">S01E13</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6b8821fe-8187-4ff8-8a7b-8663c87cd8b6/16-9/640</image>
-  </programme>
-  <programme start="20261209220000 +0000" stop="20261210040000 +0000" channel="Cruise1stTV.uk@SD">
-    <title lang="en">..programmes start at 6am</title>
   </programme>
   <programme start="20261210040000 +0000" stop="20261210060000 +0000" channel="Cruise1stTV.uk@SD">
     <title lang="en">..programmes start at 6am</title>
@@ -113884,12 +113903,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/9e9b9be0-93f2-3c98-9c07-5576c49abd76/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/9e9b9be0-93f2-3c98-9c07-5576c49abd76/16-9/640</image>
   </programme>
-  <programme start="20261209220000 +0000" stop="20261210004000 +0000" channel="Film4.uk@Plus1">
-    <title lang="en">Stillwater</title>
-    <desc lang="en">(2021) Tom McCarthy's crime thriller starring Matt Damon as an all-American, still-waters-run-deep oil worker from Oklahoma who travels to Marseilles to try to get his daughter out of jail.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8fe578c6-58d8-4097-8f24-598794b06293/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/8fe578c6-58d8-4097-8f24-598794b06293/16-9/640</image>
-  </programme>
   <programme start="20261210004000 +0000" stop="20261210022500 +0000" channel="Film4.uk@Plus1">
     <title lang="en">Premium Rush</title>
     <desc lang="en">(2012) Joseph Gordon-Levitt delivers in David Koepp's stunt-fuelled thriller about a Manhattan bicycle courier who gets caught up in a dirty cop's desperate dealings. With Michael Shannon.</desc>
@@ -123428,7 +123441,7 @@
   </programme>
   <programme start="20261210155000 +0000" stop="20261210160000 +0000" channel="GB#2122">
     <title lang="en">World Business Express</title>
-    <desc lang="en">Hear about the harsh reality of China's job market.</desc>
+    <desc lang="en">We hear about the harsh reality of China's job market.</desc>
   </programme>
   <programme start="20261210160000 +0000" stop="20261210160600 +0000" channel="GB#2122">
     <title lang="en">BBC News</title>
@@ -123496,7 +123509,7 @@
   </programme>
   <programme start="20261210210600 +0000" stop="20261210220000 +0000" channel="GB#2122">
     <title lang="en">Newshour</title>
-    <desc lang="en">Interviews, news and analysis of the day's global events.</desc>
+    <desc lang="en">Members of Netanyahu's defeated government, now the opposition to Eisenkot's coalition, walk out of the Knesset chamber after Eisenkot's win is confirmed.</desc>
   </programme>
   <programme start="20261210220000 +0000" stop="20261210220600 +0000" channel="GB#2122">
     <title lang="en">BBC News</title>
@@ -123512,7 +123525,7 @@
   </programme>
   <programme start="20261210223230 +0000" stop="20261210230000 +0000" channel="GB#2122">
     <title lang="en">World Business Report</title>
-    <desc lang="en">The latest business and finance news from around the world, on the BBC.</desc>
+    <desc lang="en">Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, Jensen Huang has told US lawmakers.</desc>
   </programme>
   <programme start="20261210230000 +0000" stop="20261210230600 +0000" channel="GB#2122">
     <title lang="en">BBC News</title>
@@ -124048,7 +124061,7 @@
   </programme>
   <programme start="20261212200600 +0000" stop="20261212210000 +0000" channel="GB#2122">
     <title lang="en">The Arts Hour</title>
-    <desc lang="en">The best global arts coverage from across the BBC.</desc>
+    <desc lang="en">Hollywood stars Robert De Niro and Ben Stiller on their film, Focker in Law.</desc>
   </programme>
   <programme start="20261212210000 +0000" stop="20261212210600 +0000" channel="GB#2122">
     <title lang="en">BBC News</title>
@@ -124820,7 +124833,7 @@
   </programme>
   <programme start="20261215100600 +0000" stop="20261215110000 +0000" channel="GB#2122">
     <title lang="en">The Arts Hour</title>
-    <desc lang="en">The best global arts coverage from across the BBC.</desc>
+    <desc lang="en">Hollywood stars Robert De Niro and Ben Stiller on their film, Focker in Law.</desc>
   </programme>
   <programme start="20261215110000 +0000" stop="20261215110600 +0000" channel="GB#2122">
     <title lang="en">BBC News</title>
@@ -125000,7 +125013,7 @@
   </programme>
   <programme start="20261216000600 +0000" stop="20261216010000 +0000" channel="GB#2122">
     <title lang="en">The Arts Hour</title>
-    <desc lang="en">The best global arts coverage from across the BBC.</desc>
+    <desc lang="en">Hollywood stars Robert De Niro and Ben Stiller on their film, Focker in Law.</desc>
   </programme>
   <programme start="20261216010000 +0000" stop="20261216010600 +0000" channel="GB#2122">
     <title lang="en">BBC News</title>
@@ -136578,12 +136591,6 @@
     <episode-num system="onscreen">S08E01</episode-num>
     <image>https://images.metadata.sky.com/pd-image/1caf4420-674f-448f-83a8-4b74345a6c8f/16-9/640</image>
   </programme>
-  <programme start="20261209220000 +0000" stop="20261210003500 +0000" channel="GREATtv.uk@Plus1">
-    <title lang="en">The Score</title>
-    <desc lang="en">Heist thriller with Robert De Niro, Edward Norton and Marlon Brando. A veteran safecracker set to retire is lured into one last job in his own city, with a volatile young crook he can't trust. (2001)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/41e19073-0fe9-453c-b5ad-796730a28b44/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/41e19073-0fe9-453c-b5ad-796730a28b44/16-9/640</image>
-  </programme>
   <programme start="20261210003500 +0000" stop="20261210010500 +0000" channel="GREATtv.uk@Plus1">
     <title lang="en">M*A*S*H</title>
     <desc lang="en">Lil: Hawkeye tries to figure out what BJ's initials stand for. Meanwhile, Colonel Potter meets a female soldier called Lil who is the same age as himself and shares the same interests. (S7 Ep3)</desc>
@@ -142804,12 +142811,6 @@
     <title lang="en">Clarity Crafts</title>
     <desc lang="en">Let's get crafting! Grab a cuppa, sit back and join us for unmissable offers and expert demonstrations from our crafty guests.</desc>
   </programme>
-  <programme start="20261209220000 +0000" stop="20261210003500 +0000" channel="HorrorXtra.uk@Plus1">
-    <title lang="en">Alive</title>
-    <desc lang="en">Fact-based drama with Ethan Hawke. A plane carrying a college rugby team crashes in the Andes, and as supplies dwindle, the survivors are faced with the horrifying prospect of eating the dead. (1993)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5d446ba0-b700-447a-89f7-ab4811342974/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/5d446ba0-b700-447a-89f7-ab4811342974/16-9/640</image>
-  </programme>
   <programme start="20261210003500 +0000" stop="20261210023000 +0000" channel="HorrorXtra.uk@Plus1">
     <title lang="en">Assault on Station 33</title>
     <desc lang="en">Thriller with Sean Patrick Flanery. When a hospital is taken by terrorists, a decorated veteran is forced to face the demons from his past as he uses all the skills at his disposal to free it. (2021)</desc>
@@ -148021,8 +148022,8 @@
     <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
   <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="IonTV.uk@SD">
-    <title lang="en">Documentary</title>
-    <desc lang="en">A film or video tell important, often unknown stories and bring awareness to a wider audience, and are some of the best resources for information, inspiration and entertainment.</desc>
+    <title lang="en">News 24</title>
+    <desc lang="en">The news covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
   <programme start="20261211110000 +0000" stop="20261211115900 +0000" channel="IonTV.uk@SD">
     <title lang="en">Criminal Law with Lord Sheikh</title>
@@ -148041,8 +148042,8 @@
     <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
   <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="IonTV.uk@SD">
-    <title lang="en">Documentary</title>
-    <desc lang="en">A film or video tell important, often unknown stories and bring awareness to a wider audience, and are some of the best resources for information, inspiration and entertainment.</desc>
+    <title lang="en">News 24</title>
+    <desc lang="en">The news covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211140600 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
@@ -148256,7 +148257,15 @@
     <title lang="en">Quran Recitation</title>
     <desc lang="en">Reading from holy book of Quran .</desc>
   </programme>
-  <programme start="20261213060000 +0000" stop="20261213063000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213060000 +0000" stop="20261213061300 +0000" channel="IonTV.uk@SD">
+    <title lang="en">iON News Time</title>
+    <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
+  </programme>
+  <programme start="20261213061300 +0000" stop="20261213061800 +0000" channel="IonTV.uk@SD">
+    <title lang="en">Azan-e-Fajr</title>
+    <desc lang="en">Call to Prayer</desc>
+  </programme>
+  <programme start="20261213061800 +0000" stop="20261213063000 +0000" channel="IonTV.uk@SD">
     <title lang="en">iON News Time</title>
     <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
@@ -148284,15 +148293,15 @@
     <title lang="en">News 24</title>
     <desc lang="en">The news covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
-  <programme start="20261213110000 +0000" stop="20261213115400 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Akhsaru Tafaseer</title>
     <desc lang="en">Quranic Explanation in English</desc>
   </programme>
-  <programme start="20261213115400 +0000" stop="20261213120000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213120000 +0000" stop="20261213120500 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Zuhr</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261213120000 +0000" stop="20261213130000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213120500 +0000" stop="20261213130000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Discussion</title>
     <desc lang="en">Discussion about religion and Islam life style</desc>
   </programme>
@@ -148304,39 +148313,39 @@
     <title lang="en">News 24</title>
     <desc lang="en">The news covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
-  <programme start="20261213140000 +0000" stop="20261213141000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213140000 +0000" stop="20261213140600 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
     <desc lang="en">Islamic Discussion By Mizanur Rahman Azhari</desc>
   </programme>
-  <programme start="20261213141000 +0000" stop="20261213141500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213140600 +0000" stop="20261213141100 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Asr</title>
     <desc lang="en">Daily prayer call.</desc>
   </programme>
-  <programme start="20261213141500 +0000" stop="20261213150000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213141100 +0000" stop="20261213150000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
     <desc lang="en">Islamic Discussion By Mizanur Rahman Azhari</desc>
   </programme>
-  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213150000 +0000" stop="20261213155500 +0000" channel="IonTV.uk@SD">
     <title lang="en">Movie Time</title>
     <desc lang="en">Full length popular Bangla movie, featuring legendary actor/actress from Bangla movie industry.</desc>
   </programme>
-  <programme start="20261213160000 +0000" stop="20261213160500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213155500 +0000" stop="20261213160000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Maghrib</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261213160500 +0000" stop="20261213170000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Movie Time</title>
     <desc lang="en">Full length popular Bangla movie, featuring legendary actor/actress from Bangla movie industry.</desc>
   </programme>
-  <programme start="20261213170000 +0000" stop="20261213173600 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213170000 +0000" stop="20261213173200 +0000" channel="IonTV.uk@SD">
     <title lang="en">Bornomala</title>
     <desc lang="en">A live teaching program of Bengali language.</desc>
   </programme>
-  <programme start="20261213173600 +0000" stop="20261213174100 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213173200 +0000" stop="20261213173700 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Isha</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261213174100 +0000" stop="20261213180000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261213173700 +0000" stop="20261213180000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Bornomala</title>
     <desc lang="en">A live teaching program of Bengali language.</desc>
   </programme>
@@ -148384,15 +148393,19 @@
     <title lang="en">Movie Time</title>
     <desc lang="en">Full length popular Bangla movie, featuring legendary actor/actress from Bangla movie industry.</desc>
   </programme>
-  <programme start="20261214050000 +0000" stop="20261214055700 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Quran Recitation</title>
     <desc lang="en">Reading from holy book of Quran .</desc>
   </programme>
-  <programme start="20261214055700 +0000" stop="20261214060000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214060000 +0000" stop="20261214061400 +0000" channel="IonTV.uk@SD">
+    <title lang="en">iON News Time</title>
+    <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
+  </programme>
+  <programme start="20261214061400 +0000" stop="20261214061900 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Fajr</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261214060000 +0000" stop="20261214063000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214061900 +0000" stop="20261214063000 +0000" channel="IonTV.uk@SD">
     <title lang="en">iON News Time</title>
     <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
@@ -148420,15 +148433,15 @@
     <title lang="en">News 24</title>
     <desc lang="en">The news covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214115400 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Akhsaru Tafaseer</title>
     <desc lang="en">Quranic Explanation in English</desc>
   </programme>
-  <programme start="20261214115400 +0000" stop="20261214120000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214120000 +0000" stop="20261214120500 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Zuhr</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214120500 +0000" stop="20261214130000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Drama Time</title>
     <desc lang="en">Single episode drama with each episode having a different story, cast, director and writer.</desc>
   </programme>
@@ -148440,39 +148453,39 @@
     <title lang="en">News 24</title>
     <desc lang="en">The news covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214141000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214140000 +0000" stop="20261214140600 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
     <desc lang="en">Islamic Discussion By Mizanur Rahman Azhari</desc>
   </programme>
-  <programme start="20261214141000 +0000" stop="20261214141500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214140600 +0000" stop="20261214141100 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Asr</title>
     <desc lang="en">Daily prayer call.</desc>
   </programme>
-  <programme start="20261214141500 +0000" stop="20261214150000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214141100 +0000" stop="20261214150000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
     <desc lang="en">Islamic Discussion By Mizanur Rahman Azhari</desc>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214155900 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214150000 +0000" stop="20261214155500 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Discussion</title>
     <desc lang="en">Discussion about religion and Islam life style</desc>
   </programme>
-  <programme start="20261214155900 +0000" stop="20261214160400 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214155500 +0000" stop="20261214160000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Maghrib</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261214160400 +0000" stop="20261214170000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214160000 +0000" stop="20261214170000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Sahih Quran Shikha</title>
     <desc lang="en">Weekly live Islamic show, where you can recite from the holy book of Quran , learn Tajweed ,Presented by Qari Fakhar uddin.</desc>
   </programme>
-  <programme start="20261214170000 +0000" stop="20261214174000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214170000 +0000" stop="20261214173200 +0000" channel="IonTV.uk@SD">
     <title lang="en">Documentary</title>
     <desc lang="en">A film or video tell important, often unknown stories and bring awareness to a wider audience, and are some of the best resources for information, inspiration and entertainment.</desc>
   </programme>
-  <programme start="20261214174000 +0000" stop="20261214174500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214173200 +0000" stop="20261214173700 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Isha</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261214174500 +0000" stop="20261214180000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261214173700 +0000" stop="20261214180000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Documentary</title>
     <desc lang="en">A film or video tell important, often unknown stories and bring awareness to a wider audience, and are some of the best resources for information, inspiration and entertainment.</desc>
   </programme>
@@ -148524,11 +148537,15 @@
     <title lang="en">Quran Recitation</title>
     <desc lang="en">Reading from holy book of Quran .</desc>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215060500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215060000 +0000" stop="20261215061500 +0000" channel="IonTV.uk@SD">
+    <title lang="en">iON News Time</title>
+    <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
+  </programme>
+  <programme start="20261215061500 +0000" stop="20261215062000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Fajr</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261215060500 +0000" stop="20261215063000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215062000 +0000" stop="20261215063000 +0000" channel="IonTV.uk@SD">
     <title lang="en">iON News Time</title>
     <desc lang="en">The prime time news of iON TV covering a wide range of national and international stories along with issues affecting the wider community.</desc>
   </programme>
@@ -148556,15 +148573,15 @@
     <title lang="en">iON Community News</title>
     <desc lang="en">A short weekly Community news updates. It focuses on a wide range of community stories along with issues affecting the community.</desc>
   </programme>
-  <programme start="20261215110000 +0000" stop="20261215115500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215110000 +0000" stop="20261215120100 +0000" channel="IonTV.uk@SD">
     <title lang="en">Akhsaru Tafaseer</title>
     <desc lang="en">Quranic Explanation in English</desc>
   </programme>
-  <programme start="20261215115500 +0000" stop="20261215120000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215120100 +0000" stop="20261215120600 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Zuhr</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215120600 +0000" stop="20261215130000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Drama Time</title>
     <desc lang="en">Single episode drama with each episode having a different story, cast, director and writer.</desc>
   </programme>
@@ -148576,39 +148593,39 @@
     <title lang="en">iON Community News</title>
     <desc lang="en">A short weekly Community news updates. It focuses on a wide range of community stories along with issues affecting the community.</desc>
   </programme>
-  <programme start="20261215140000 +0000" stop="20261215140900 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215140000 +0000" stop="20261215140600 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
     <desc lang="en">Islamic Discussion By Mizanur Rahman Azhari</desc>
   </programme>
-  <programme start="20261215140900 +0000" stop="20261215141400 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215140600 +0000" stop="20261215141100 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Asr</title>
     <desc lang="en">Daily prayer call.</desc>
   </programme>
-  <programme start="20261215141400 +0000" stop="20261215150000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215141100 +0000" stop="20261215150000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Islamic Knowledge By Azhari</title>
     <desc lang="en">Islamic Discussion By Mizanur Rahman Azhari</desc>
   </programme>
-  <programme start="20261215150000 +0000" stop="20261215155800 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215150000 +0000" stop="20261215155500 +0000" channel="IonTV.uk@SD">
     <title lang="en">iON Legal Show</title>
     <desc lang="en">A live programme featuring discussion on various legal topics with expert lawyers. Viewers can phone in and ask questions.</desc>
   </programme>
-  <programme start="20261215155800 +0000" stop="20261215160300 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215155500 +0000" stop="20261215160000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Maghrib</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261215160300 +0000" stop="20261215170000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215160000 +0000" stop="20261215170000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Gardening and Beyond BGS</title>
     <desc lang="en">A program about gardening.</desc>
   </programme>
-  <programme start="20261215170000 +0000" stop="20261215173500 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215170000 +0000" stop="20261215173200 +0000" channel="IonTV.uk@SD">
     <title lang="en">Documentary</title>
     <desc lang="en">A film or video tell important, often unknown stories and bring awareness to a wider audience, and are some of the best resources for information, inspiration and entertainment.</desc>
   </programme>
-  <programme start="20261215173500 +0000" stop="20261215174000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215173200 +0000" stop="20261215173700 +0000" channel="IonTV.uk@SD">
     <title lang="en">Azan-e-Isha</title>
     <desc lang="en">Call to Prayer</desc>
   </programme>
-  <programme start="20261215174000 +0000" stop="20261215180000 +0000" channel="IonTV.uk@SD">
+  <programme start="20261215173700 +0000" stop="20261215180000 +0000" channel="IonTV.uk@SD">
     <title lang="en">Documentary</title>
     <desc lang="en">A film or video tell important, often unknown stories and bring awareness to a wider audience, and are some of the best resources for information, inspiration and entertainment.</desc>
   </programme>
@@ -148922,8 +148939,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Gary discovers Marco in a bad way after Ross's latest onslaught, Fiz finds the girls skiving from school, and Bernie voices her fear of preventative surgery.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ab5c4f24-c5b5-403e-a5a6-8bb90c6bd22d/16-9/640" />
-    <episode-num system="xmltv_ns">2025.238.0/1</episode-num>
-    <episode-num system="onscreen">S2026E239</episode-num>
+    <episode-num system="xmltv_ns">2025.237.0/1</episode-num>
+    <episode-num system="onscreen">S2026E238</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ab5c4f24-c5b5-403e-a5a6-8bb90c6bd22d/16-9/640</image>
   </programme>
   <programme start="20261210210000 +0000" stop="20261210220000 +0000" channel="ITV1.uk@AngliaHD">
@@ -149078,8 +149095,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Gary sees red at Ross's feigned concern for Marco, Fiz feels the pressure to repay her work colleagues, and Bernie's friends assemble to make plaster casts.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a0f65758-605d-4b5d-a3c2-d3028ec6ebe7/16-9/640" />
-    <episode-num system="xmltv_ns">2025.239.0/1</episode-num>
-    <episode-num system="onscreen">S2026E240</episode-num>
+    <episode-num system="xmltv_ns">2025.238.0/1</episode-num>
+    <episode-num system="onscreen">S2026E239</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a0f65758-605d-4b5d-a3c2-d3028ec6ebe7/16-9/640</image>
   </programme>
   <programme start="20261211210000 +0000" stop="20261211220000 +0000" channel="ITV1.uk@AngliaHD">
@@ -149378,8 +149395,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Maria begs for Fiz's help to stop Ross from targeting her family. Richie warns Lucy not to listen to Christina's smear campaign, and Mary sets the record straight for Debbie.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9ed80183-9194-43a2-85eb-6e7afba714c9/16-9/640" />
-    <episode-num system="xmltv_ns">2025.240.0/1</episode-num>
-    <episode-num system="onscreen">S2026E241</episode-num>
+    <episode-num system="xmltv_ns">2025.239.0/1</episode-num>
+    <episode-num system="onscreen">S2026E240</episode-num>
     <image>https://images.metadata.sky.com/pd-image/9ed80183-9194-43a2-85eb-6e7afba714c9/16-9/640</image>
   </programme>
   <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="ITV1.uk@AngliaHD">
@@ -149548,8 +149565,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Jake stands up to Ross, while Maria exploits his loyalty to Ruby. Elsewhere, Christina tries to convince Lucy of her mother's love, and Debbie springs a surprise for Carl.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c5bd51f9-e13c-426a-9b75-34dc059e8dd6/16-9/640" />
-    <episode-num system="xmltv_ns">2025.241.0/1</episode-num>
-    <episode-num system="onscreen">S2026E242</episode-num>
+    <episode-num system="xmltv_ns">2025.240.0/1</episode-num>
+    <episode-num system="onscreen">S2026E241</episode-num>
     <image>https://images.metadata.sky.com/pd-image/c5bd51f9-e13c-426a-9b75-34dc059e8dd6/16-9/640</image>
   </programme>
   <programme start="20261214210000 +0000" stop="20261214220000 +0000" channel="ITV1.uk@AngliaHD">
@@ -149716,8 +149733,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Ross punishes Gary for reporting him to the prison governor, Hope decides she wants Sam for Tyrone's birthday, and Brody agrees to a night out with Betsy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ffafcafa-bf09-4055-ae2f-b89dbe20502a/16-9/640" />
-    <episode-num system="xmltv_ns">2025.242.0/1</episode-num>
-    <episode-num system="onscreen">S2026E243</episode-num>
+    <episode-num system="xmltv_ns">2025.241.0/1</episode-num>
+    <episode-num system="onscreen">S2026E242</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ffafcafa-bf09-4055-ae2f-b89dbe20502a/16-9/640</image>
   </programme>
   <programme start="20261215220000 +0000" stop="20261215223000 +0000" channel="ITV1.uk@AngliaHD">
@@ -150032,8 +150049,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Gary discovers Marco in a bad way after Ross's latest onslaught, Fiz finds the girls skiving from school, and Bernie voices her fear of preventative surgery.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ab5c4f24-c5b5-403e-a5a6-8bb90c6bd22d/16-9/640" />
-    <episode-num system="xmltv_ns">2025.238.0/1</episode-num>
-    <episode-num system="onscreen">S2026E239</episode-num>
+    <episode-num system="xmltv_ns">2025.237.0/1</episode-num>
+    <episode-num system="onscreen">S2026E238</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ab5c4f24-c5b5-403e-a5a6-8bb90c6bd22d/16-9/640</image>
   </programme>
   <programme start="20261210220000 +0000" stop="20261210230000 +0000" channel="ITV1.uk@LondonPlus1">
@@ -150188,8 +150205,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Gary sees red at Ross's feigned concern for Marco, Fiz feels the pressure to repay her work colleagues, and Bernie's friends assemble to make plaster casts.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a0f65758-605d-4b5d-a3c2-d3028ec6ebe7/16-9/640" />
-    <episode-num system="xmltv_ns">2025.239.0/1</episode-num>
-    <episode-num system="onscreen">S2026E240</episode-num>
+    <episode-num system="xmltv_ns">2025.238.0/1</episode-num>
+    <episode-num system="onscreen">S2026E239</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a0f65758-605d-4b5d-a3c2-d3028ec6ebe7/16-9/640</image>
   </programme>
   <programme start="20261211220000 +0000" stop="20261211230000 +0000" channel="ITV1.uk@LondonPlus1">
@@ -150488,8 +150505,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Maria begs for Fiz's help to stop Ross from targeting her family. Richie warns Lucy not to listen to Christina's smear campaign, and Mary sets the record straight for Debbie.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9ed80183-9194-43a2-85eb-6e7afba714c9/16-9/640" />
-    <episode-num system="xmltv_ns">2025.240.0/1</episode-num>
-    <episode-num system="onscreen">S2026E241</episode-num>
+    <episode-num system="xmltv_ns">2025.239.0/1</episode-num>
+    <episode-num system="onscreen">S2026E240</episode-num>
     <image>https://images.metadata.sky.com/pd-image/9ed80183-9194-43a2-85eb-6e7afba714c9/16-9/640</image>
   </programme>
   <programme start="20261213220000 +0000" stop="20261213230000 +0000" channel="ITV1.uk@LondonPlus1">
@@ -150658,8 +150675,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Jake stands up to Ross, while Maria exploits his loyalty to Ruby. Elsewhere, Christina tries to convince Lucy of her mother's love, and Debbie springs a surprise for Carl.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c5bd51f9-e13c-426a-9b75-34dc059e8dd6/16-9/640" />
-    <episode-num system="xmltv_ns">2025.241.0/1</episode-num>
-    <episode-num system="onscreen">S2026E242</episode-num>
+    <episode-num system="xmltv_ns">2025.240.0/1</episode-num>
+    <episode-num system="onscreen">S2026E241</episode-num>
     <image>https://images.metadata.sky.com/pd-image/c5bd51f9-e13c-426a-9b75-34dc059e8dd6/16-9/640</image>
   </programme>
   <programme start="20261214220000 +0000" stop="20261214230000 +0000" channel="ITV1.uk@LondonPlus1">
@@ -150826,8 +150843,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Ross punishes Gary for reporting him to the prison governor, Hope decides she wants Sam for Tyrone's birthday, and Brody agrees to a night out with Betsy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ffafcafa-bf09-4055-ae2f-b89dbe20502a/16-9/640" />
-    <episode-num system="xmltv_ns">2025.242.0/1</episode-num>
-    <episode-num system="onscreen">S2026E243</episode-num>
+    <episode-num system="xmltv_ns">2025.241.0/1</episode-num>
+    <episode-num system="onscreen">S2026E242</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ffafcafa-bf09-4055-ae2f-b89dbe20502a/16-9/640</image>
   </programme>
   <programme start="20261215230000 +0000" stop="20261215233000 +0000" channel="ITV1.uk@LondonPlus1">
@@ -156177,12 +156194,6 @@
     <episode-num system="xmltv_ns">7.1.0/1</episode-num>
     <episode-num system="onscreen">S08E02</episode-num>
     <image>https://images.metadata.sky.com/pd-image/79a2d720-8526-4d34-88c0-5e12e3571fe2/16-9/640</image>
-  </programme>
-  <programme start="20261209221000 +0000" stop="20261210001000 +0000" channel="ITV4.uk@HD">
-    <title lang="en">A Fistful of Dynamite</title>
-    <desc lang="en">Wartime drama film starring Rod Steiger and James Coburn, 1971. An IRA explosives expert and a Mexican bandit join forces to survive being caught up in the Mexican Revolution.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f6c474d3-fcff-4320-912c-3af4d438772e/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/f6c474d3-fcff-4320-912c-3af4d438772e/16-9/640</image>
   </programme>
   <programme start="20261210001000 +0000" stop="20261210011000 +0000" channel="ITV4.uk@HD">
     <title lang="en">English Football League Highlights</title>
@@ -216426,12 +216437,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/c1fbdc5e-ad9a-4ce9-816c-f45f4a72ca2a/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/c1fbdc5e-ad9a-4ce9-816c-f45f4a72ca2a/16-9/640</image>
   </programme>
-  <programme start="20261209200000 +0000" stop="20261210001500 +0000" channel="Now90s00s.uk@Poland">
-    <title lang="en">Winter Warmers - The Love 50</title>
-    <desc lang="en">Cuddle up on the sofa to over four hours of cosy love songs! What more could you ask for to get that warm feeling?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d3b0be7-cf3f-4c5c-b054-feb36c2fc3d8/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/6d3b0be7-cf3f-4c5c-b054-feb36c2fc3d8/16-9/640</image>
-  </programme>
   <programme start="20261210001500 +0000" stop="20261210030000 +0000" channel="Now90s00s.uk@Poland">
     <title lang="en">Mellow Moments!</title>
     <desc lang="en">Kick back and relax with some mellow moments. Chilled to perfection.</desc>
@@ -228345,8 +228350,8 @@
     <desc lang="en">Looking for that perfect beauty gift? Discover gorgeous cosmetics, innovative beauty tools plus the pick of our cult products. There's something for every beauty lover in our Gift Edit.</desc>
   </programme>
   <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="QVCBeauty.uk@SD">
-    <title lang="en">QVC Selection</title>
-    <desc lang="en">With specially chosen products from across the QVC range, there's something for everyone in the QVC Selection.</desc>
+    <title lang="en">Beauty Tool Gifts</title>
+    <desc lang="en">The beauty tools you use are as important as your products, so check out our professional-standard implements and accessories, from lash curlers to make-up bags, tweezers to brushes.</desc>
   </programme>
   <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="QVCBeauty.uk@SD">
     <title lang="en">Gatineau The Gift of Skincare</title>
@@ -242308,12 +242313,6 @@
     <episode-num system="onscreen">S03E07</episode-num>
     <image>https://images.metadata.sky.com/pd-image/9190af29-f5bd-463b-bb05-8af298b3cdf2/16-9/640</image>
   </programme>
-  <programme start="20261209223000 +0000" stop="20261210010000 +0000" channel="SkyCinemaAction.uk@HD">
-    <title lang="en">Fast &amp; Furious Presents: Hobbs...</title>
-    <desc lang="en">...&amp; Shaw: Spin-off from the iconic franchise. Luke Hobbs (Dwayne Johnson) and Deckard Shaw (Jason Statham) team up to stop a huge terror threat. (2019)(137 mins)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7cd0fcec-0f5a-4a8a-963d-4bd862f758f5/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/7cd0fcec-0f5a-4a8a-963d-4bd862f758f5/16-9/640</image>
-  </programme>
   <programme start="20261210010000 +0000" stop="20261210030000 +0000" channel="SkyCinemaAction.uk@HD">
     <title lang="en">The Fast And The Furious</title>
     <desc lang="en">Tyre-squealing action as a cop goes undercover to infiltrate Vin Diesel's street racing gang. With Michelle Rodriguez and Paul Walker. (2001)(108 mins)</desc>
@@ -242793,12 +242792,6 @@
     <desc lang="en">It's a race against time for Ethan Hunt and the team when a mission goes seriously wrong and a nuclear attack is on the horizon. Tom Cruise and Henry Cavill star. (2018)(141 mins)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/02f37662-475f-4ae4-934d-0e87beea8cc9/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/02f37662-475f-4ae4-934d-0e87beea8cc9/16-9/640</image>
-  </programme>
-  <programme start="20261209220500 +0000" stop="20261210001500 +0000" channel="SkyCinemaComedy.uk@HD">
-    <title lang="en">Bridesmaids</title>
-    <desc lang="en">Kristen Wiig is the beleaguered head bridesmaid as bedlam breaks out in the run-up to her best friend's wedding. Comedy. Strong language/sex/mature themes/flashing images. (2011)(120 mins)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3ec630ea-a4b3-4f45-8b5c-2958b077aafd/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/3ec630ea-a4b3-4f45-8b5c-2958b077aafd/16-9/640</image>
   </programme>
   <programme start="20261210001500 +0000" stop="20261210021500 +0000" channel="SkyCinemaComedy.uk@HD">
     <title lang="en">Office Christmas Party</title>
@@ -243352,12 +243345,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/a29219cc-625b-435b-942b-4ab112dd0fad/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/a29219cc-625b-435b-942b-4ab112dd0fad/16-9/640</image>
   </programme>
-  <programme start="20261209222000 +0000" stop="20261210002000 +0000" channel="SkyCinemaDrama.uk@HD">
-    <title lang="en">Materialists</title>
-    <desc lang="en">A matchmaker is torn between the perfect match and her imperfect ex. Romcom with Pedro Pascal and Chris Evans. (2025)(116 mins)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c885ef5b-75f8-408b-a7cd-08b335b372f8/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/c885ef5b-75f8-408b-a7cd-08b335b372f8/16-9/640</image>
-  </programme>
   <programme start="20261210002000 +0000" stop="20261210024000 +0000" channel="SkyCinemaDrama.uk@HD">
     <title lang="en">Coach Carter</title>
     <desc lang="en">Samuel L Jackson turns his basketball underdogs into top dogs, but benches the team when he finds out they're flunking in the classroom. Sports drama. Violence/nudity. (2005)(131 mins)</desc>
@@ -243849,12 +243836,6 @@
     <desc lang="en">Dazzling musical biopic detailing Sir Elton John's breakthrough years. Taron Egerton, Jamie Bell and Richard Madden star. (2019)(116 mins)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cd4de3d0-03b8-4016-af8e-31056cd5a2b0/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/cd4de3d0-03b8-4016-af8e-31056cd5a2b0/16-9/640</image>
-  </programme>
-  <programme start="20261209222000 +0000" stop="20261210004500 +0000" channel="SkyCinemaFamily.uk@HD">
-    <title lang="en">The Amazing Spider-Man 2</title>
-    <desc lang="en">Andrew Garfield's Spider-Man returns to battle supercharged villain Electro, before confronting someone from his past. Emma Stone co-stars. (2014)(138 mins)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/299769eb-6c39-4fe3-9b75-01d8daeca1ab/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/299769eb-6c39-4fe3-9b75-01d8daeca1ab/16-9/640</image>
   </programme>
   <programme start="20261210004500 +0000" stop="20261210022000 +0000" channel="SkyCinemaFamily.uk@HD">
     <title lang="en">Open Season</title>
@@ -244407,12 +244388,6 @@
     <desc lang="en">Andrew Garfield's Spider-Man returns to battle supercharged villain Electro, before confronting someone from his past. Emma Stone co-stars. (2014)(138 mins)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/299769eb-6c39-4fe3-9b75-01d8daeca1ab/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/299769eb-6c39-4fe3-9b75-01d8daeca1ab/16-9/640</image>
-  </programme>
-  <programme start="20261209222000 +0000" stop="20261210002500 +0000" channel="SkyCinemaGreats.uk@SD">
-    <title lang="en">Inferno (2016)</title>
-    <desc lang="en">When a Dante-obsessed madman develops a virus, it's up to symbology professor Tom Hanks to save the day. With Felicity Jones. (2016)(117 mins)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5481aad2-803d-4a7f-a7a5-b32caf8522ce/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/5481aad2-803d-4a7f-a7a5-b32caf8522ce/16-9/640</image>
   </programme>
   <programme start="20261210002500 +0000" stop="20261210021000 +0000" channel="SkyCinemaGreats.uk@SD">
     <title lang="en">Snatch</title>
@@ -247143,12 +247118,6 @@
     <desc lang="en">In need of a romantic reboot, Cameron Diaz and Kate Winslet swap countries to meet the men of their dreams, Jude Law and Jack Black. Seasonal romcom. Strong language/sex. (2006)(131 mins)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5b260e7-eb89-42f6-b6c5-ab81a14e387d/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/d5b260e7-eb89-42f6-b6c5-ab81a14e387d/16-9/640</image>
-  </programme>
-  <programme start="20261209220000 +0000" stop="20261210002000 +0000" channel="SkyCinemaThriller.uk@HD">
-    <title lang="en">The Accountant</title>
-    <desc lang="en">Action thriller starring Ben Affleck as a high-functioning autistic number-cruncher who moonlights as a money launderer for the mob. With Anna Kendrick and JK Simmons. (2016)(123 mins)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dd9c3d70-40d1-4c46-a6e9-bfaae4290db9/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/dd9c3d70-40d1-4c46-a6e9-bfaae4290db9/16-9/640</image>
   </programme>
   <programme start="20261210002000 +0000" stop="20261210021500 +0000" channel="SkyCinemaThriller.uk@HD">
     <title lang="en">Caught Stealing (2025)</title>
@@ -252584,12 +252553,6 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f9f2932b-6bbb-4337-bec8-d9a832b24028/16-9/640</image>
   </programme>
-  <programme start="20261209220000 +0000" stop="20261210001500 +0000" channel="SkyDocumentaries.ie@SD">
-    <title lang="en">The Truth Vs Alex Jones</title>
-    <desc lang="en">After 2012's shooting at Sandy Hook Elementary School, the victims' families take controversial conspiracy theorist Alex Jones to court for defamation. Distressing scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/50b3298a-a470-3f0f-9c18-0885691be976/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/50b3298a-a470-3f0f-9c18-0885691be976/16-9/640</image>
-  </programme>
   <programme start="20261210001500 +0000" stop="20261210023000 +0000" channel="SkyDocumentaries.ie@SD">
     <title lang="en">Scientology: Going Clear - The Prison of Belief</title>
     <desc lang="en">Alex Gibney directs an Emmy-nominated documentary profiling eight former members of the Church of Scientology and exploring its history and rise in popularity.</desc>
@@ -253543,12 +253506,6 @@
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://images.metadata.sky.com/pd-image/5c79b86f-fc2b-4126-825b-01bbd123baf8/16-9/640</image>
-  </programme>
-  <programme start="20261209220000 +0000" stop="20261210001500 +0000" channel="SkyDocumentaries.uk@HD">
-    <title lang="en">The Truth Vs Alex Jones</title>
-    <desc lang="en">After 2012's shooting at Sandy Hook Elementary School, the victims' families take controversial conspiracy theorist Alex Jones to court for defamation. Distressing scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/50b3298a-a470-3f0f-9c18-0885691be976/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/50b3298a-a470-3f0f-9c18-0885691be976/16-9/640</image>
   </programme>
   <programme start="20261210001500 +0000" stop="20261210023000 +0000" channel="SkyDocumentaries.uk@HD">
     <title lang="en">Scientology: Going Clear - The Prison of Belief</title>
@@ -312710,8 +312667,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Gary discovers Marco in a bad way after Ross's latest onslaught, Fiz finds the girls skiving from school, and Bernie voices her fear of preventative surgery.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ab5c4f24-c5b5-403e-a5a6-8bb90c6bd22d/16-9/640" />
-    <episode-num system="xmltv_ns">2025.238.0/1</episode-num>
-    <episode-num system="onscreen">S2026E239</episode-num>
+    <episode-num system="xmltv_ns">2025.237.0/1</episode-num>
+    <episode-num system="onscreen">S2026E238</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ab5c4f24-c5b5-403e-a5a6-8bb90c6bd22d/16-9/640</image>
   </programme>
   <programme start="20261210210000 +0000" stop="20261210220000 +0000" channel="STV.uk@HD">
@@ -312874,8 +312831,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Gary sees red at Ross's feigned concern for Marco, Fiz feels the pressure to repay her work colleagues, and Bernie's friends assemble to make plaster casts.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a0f65758-605d-4b5d-a3c2-d3028ec6ebe7/16-9/640" />
-    <episode-num system="xmltv_ns">2025.239.0/1</episode-num>
-    <episode-num system="onscreen">S2026E240</episode-num>
+    <episode-num system="xmltv_ns">2025.238.0/1</episode-num>
+    <episode-num system="onscreen">S2026E239</episode-num>
     <image>https://images.metadata.sky.com/pd-image/a0f65758-605d-4b5d-a3c2-d3028ec6ebe7/16-9/640</image>
   </programme>
   <programme start="20261211210000 +0000" stop="20261211220000 +0000" channel="STV.uk@HD">
@@ -313176,8 +313133,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Maria begs for Fiz's help to stop Ross from targeting her family. Richie warns Lucy not to listen to Christina's smear campaign, and Mary sets the record straight for Debbie.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9ed80183-9194-43a2-85eb-6e7afba714c9/16-9/640" />
-    <episode-num system="xmltv_ns">2025.240.0/1</episode-num>
-    <episode-num system="onscreen">S2026E241</episode-num>
+    <episode-num system="xmltv_ns">2025.239.0/1</episode-num>
+    <episode-num system="onscreen">S2026E240</episode-num>
     <image>https://images.metadata.sky.com/pd-image/9ed80183-9194-43a2-85eb-6e7afba714c9/16-9/640</image>
   </programme>
   <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="STV.uk@HD">
@@ -313346,8 +313303,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Jake stands up to Ross, while Maria exploits his loyalty to Ruby. Elsewhere, Christina tries to convince Lucy of her mother's love, and Debbie springs a surprise for Carl.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c5bd51f9-e13c-426a-9b75-34dc059e8dd6/16-9/640" />
-    <episode-num system="xmltv_ns">2025.241.0/1</episode-num>
-    <episode-num system="onscreen">S2026E242</episode-num>
+    <episode-num system="xmltv_ns">2025.240.0/1</episode-num>
+    <episode-num system="onscreen">S2026E241</episode-num>
     <image>https://images.metadata.sky.com/pd-image/c5bd51f9-e13c-426a-9b75-34dc059e8dd6/16-9/640</image>
   </programme>
   <programme start="20261214210000 +0000" stop="20261214220000 +0000" channel="STV.uk@HD">
@@ -313520,8 +313477,8 @@
     <title lang="en">Coronation Street</title>
     <desc lang="en">Ross punishes Gary for reporting him to the prison governor, Hope decides she wants Sam for Tyrone's birthday, and Brody agrees to a night out with Betsy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ffafcafa-bf09-4055-ae2f-b89dbe20502a/16-9/640" />
-    <episode-num system="xmltv_ns">2025.242.0/1</episode-num>
-    <episode-num system="onscreen">S2026E243</episode-num>
+    <episode-num system="xmltv_ns">2025.241.0/1</episode-num>
+    <episode-num system="onscreen">S2026E242</episode-num>
     <image>https://images.metadata.sky.com/pd-image/ffafcafa-bf09-4055-ae2f-b89dbe20502a/16-9/640</image>
   </programme>
   <programme start="20261215220000 +0000" stop="20261215223000 +0000" channel="STV.uk@HD">
@@ -324128,10 +324085,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/d655bae9-1bac-42e6-b3d2-a305be209124/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/d655bae9-1bac-42e6-b3d2-a305be209124/16-9/640</image>
   </programme>
-  <programme start="20261209220000 +0000" stop="20261210060000 +0000" channel="TNTSports5.uk@HD">
-    <title lang="en">This is TNT Sports 5</title>
-    <desc lang="en">TNT Sports 5 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
   <programme start="20261210060000 +0000" stop="20261210152500 +0000" channel="TNTSports5.uk@HD">
     <title lang="en">This is TNT Sports 5</title>
     <desc lang="en">TNT Sports 5 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
@@ -324326,10 +324279,6 @@
     <title lang="en">This is TNT Sports 5</title>
     <desc lang="en">TNT Sports 5 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
   </programme>
-  <programme start="20261209220000 +0000" stop="20261210060000 +0000" channel="TNTSports6.uk@SD">
-    <title lang="en">This is TNT Sports 6</title>
-    <desc lang="en">TNT Sports 6 brings you even more live action, including football from around the world and other sporting events. For more information visit tntsports.co.uk</desc>
-  </programme>
   <programme start="20261210060000 +0000" stop="20261210174000 +0000" channel="TNTSports6.uk@SD">
     <title lang="en">This is TNT Sports 6</title>
     <desc lang="en">TNT Sports 6 brings you even more live action, including football from around the world and other sporting events. For more information visit tntsports.co.uk</desc>
@@ -324474,10 +324423,6 @@
     <title lang="en">This is TNT Sports 6</title>
     <desc lang="en">TNT Sports 6 brings you even more live action, including football from around the world and other sporting events. For more information visit tntsports.co.uk</desc>
   </programme>
-  <programme start="20261209220000 +0000" stop="20261210060000 +0000" channel="TNTSports7.uk@SD">
-    <title lang="en">This is TNT Sports 7</title>
-    <desc lang="en">TNT Sports 7 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
   <programme start="20261210060000 +0000" stop="20261210174000 +0000" channel="TNTSports7.uk@SD">
     <title lang="en">This is TNT Sports 7</title>
     <desc lang="en">TNT Sports 7 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
@@ -324612,10 +324557,6 @@
     <title lang="en">This is TNT Sports 7</title>
     <desc lang="en">TNT Sports 7 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
   </programme>
-  <programme start="20261209220000 +0000" stop="20261210060000 +0000" channel="TNTSports8.uk@SD">
-    <title lang="en">This is TNT Sports 8</title>
-    <desc lang="en">TNT Sports 8 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
   <programme start="20261210060000 +0000" stop="20261210174000 +0000" channel="TNTSports8.uk@SD">
     <title lang="en">This is TNT Sports 8</title>
     <desc lang="en">TNT Sports 8 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
@@ -324729,10 +324670,6 @@
   <programme start="20261216180000 +0000" stop="20261217060000 +0000" channel="TNTSports8.uk@SD">
     <title lang="en">This is TNT Sports 8</title>
     <desc lang="en">TNT Sports 8 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
-  <programme start="20261209220000 +0000" stop="20261210060000 +0000" channel="TNTSports9.uk@SD">
-    <title lang="en">This is TNT Sports 9</title>
-    <desc lang="en">TNT Sports 9 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
   </programme>
   <programme start="20261210060000 +0000" stop="20261210174000 +0000" channel="TNTSports9.uk@SD">
     <title lang="en">This is TNT Sports 9</title>
@@ -324893,10 +324830,6 @@
   <programme start="20261216180000 +0000" stop="20261217060000 +0000" channel="TNTSports9.uk@SD">
     <title lang="en">This is TNT Sports 9</title>
     <desc lang="en">TNT Sports 9 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
-  </programme>
-  <programme start="20261209194500 +0000" stop="20261210060000 +0000" channel="TNTSports10.uk@SD">
-    <title lang="en">This is TNT Sports 10</title>
-    <desc lang="en">TNT Sports 10 brings you even more live action, including football from around the world and other sporting events. For more information, visit tntsports.co.uk</desc>
   </programme>
   <programme start="20261210060000 +0000" stop="20261210174000 +0000" channel="TNTSports10.uk@SD">
     <title lang="en">This is TNT Sports 10</title>

@@ -2,13 +2,6 @@ name: EPG Channel ID Audit
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "playlist-audit.csv"
-      - "sky-uk.xml.gz"
-      - "uk.xml.gz"
-      - "epg-id-audit.py"
-      - ".github/workflows/epg-id-audit.yml"
 
 permissions:
   contents: write

@@ -2,18 +2,8 @@ name: Combined EPG - UK, New Zealand, Canada & USA
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/combined-epg.yml'
-      - 'build-international-guides.py'
-      - 'channels-north-america.xml'
-      - 'channels-north-america-extra.xml'
-      - 'channels-us.xml'
-      - 'channels-ca.xml'
-      - 'sky-uk-selected.channels.xml'
-      - 'bbc-nordic.channels.xml'
   schedule:
-    - cron: '0 2,14 * * *'
+    - cron: '0 1 * * *'
 
 permissions:
   contents: write
@@ -68,7 +58,7 @@ jobs:
         run: |
           test -s epg-source/work/sky-uk-selected.xml
           gzip -n -9 -c epg-source/work/sky-uk-selected.xml > sky-uk.xml.gz
-          python3 - <<'PY'
+          python - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
           with gzip.open("sky-uk.xml.gz", "rb") as source:
@@ -87,7 +77,7 @@ jobs:
             'https://www.open-epg.com/files/unitedkingdom.xml.gz' \
             --output epg-source/work/open-epg-uk.xml.gz
           gzip -t epg-source/work/open-epg-uk.xml.gz
-          python3 - <<'PY'
+          python - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
           path = "epg-source/work/open-epg-uk.xml.gz"
@@ -106,7 +96,7 @@ jobs:
             'https://i.mjh.nz/SamsungTVPlus/gb.xml.gz' \
             --output epg-source/work/samsung-tv-plus-gb.xml.gz
           gzip -t epg-source/work/samsung-tv-plus-gb.xml.gz
-          python3 - <<'PY'
+          python - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
           source = "epg-source/work/samsung-tv-plus-gb.xml.gz"
@@ -132,7 +122,7 @@ jobs:
 
       - name: Validate BBC Nordic guide
         run: |
-          python3 - <<'PY'
+          python - <<'PY'
           import xml.etree.ElementTree as ET
           root = ET.parse("epg-source/work/bbc-nordic.xml").getroot()
           channels = [c for c in root.findall("channel") if c.get("id") == "BBCNordic.uk@SD"]
@@ -147,11 +137,11 @@ jobs:
         run: npm run grab -- --sites=sky.co.nz --output=work/{site}.xml --days=7 --maxConnections=2
 
       - name: Split and merge country feeds
-        run: python3 build-international-guides.py
+        run: python build-international-guides.py
 
       - name: Validate published feeds
         run: |
-          python3 - <<'PY'
+          python - <<'PY'
           import gzip
           import xml.etree.ElementTree as ET
           from pathlib import Path

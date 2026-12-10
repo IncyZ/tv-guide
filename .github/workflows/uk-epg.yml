@@ -3,7 +3,7 @@ name: UK EPG
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 23 * * *'
+    - cron: '30 3 * * *'
 
 permissions:
   contents: write

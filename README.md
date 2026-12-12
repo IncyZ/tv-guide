@@ -18,8 +18,8 @@ Sources are merged in this priority order. Each channel's listings come from the
 |---|---|
 | Sky UK, curated channel selection (`sky-uk.xml.gz`) | Combined EPG workflow |
 | Open-EPG United Kingdom (`unitedkingdom.xml.gz`) | Combined EPG workflow (download) |
-| TV Ireland (`ie.xml`) | Ireland EPG workflow |
-| Ukraine, FreeEPG / epg.today (`ua.xml.gz`) | Ukraine EPG workflow |
+| TV Ireland (`ie.xml`) | Combined EPG workflow |
+| Ukraine, FreeEPG / epg.today (`ua.xml.gz`, `build-ua.py`) | Combined EPG workflow |
 | Sky NZ (`nz.xml.gz`) | Combined EPG workflow |
 | Canada and USA, TV Passport (`ca.xml.gz`, `us.xml.gz`) | Combined EPG workflow |
 | BBC Nordic (tv.nu) and Samsung TV Plus True Crime UK | Combined EPG workflow |
@@ -36,9 +36,7 @@ Sources are merged in this priority order. Each channel's listings come from the
 
 | Workflow | Purpose |
 |---|---|
-| Combined EPG | Builds and publishes `combined.xml.gz` (plus `sky-uk`, `nz`, `ca`, `us` feeds). Daily at 02:00 UTC. |
-| Ireland EPG | Builds `ie.xml`, used by the combined guide. Daily at 01:15 UTC. |
-| Ukraine EPG | Builds `ua.xml.gz`, used by the combined guide. Daily at 01:00 UTC. |
+| Combined EPG | Builds every source, including Ireland and Ukraine, and publishes `combined.xml.gz` (plus `sky-uk`, `nz`, `ca`, `us`, `ie.xml`, `ua.xml.gz`). Daily at 02:00 UTC. If the Ireland or Ukraine build fails, the previously published file is used and the run shows a warning. |
 | EPG Channel ID Audit | Manual report comparing `upload.m3u` channel IDs with the guide. |
 
 All workflows can also be started manually from the repository's Actions tab. GitHub may start scheduled runs later than their cron time.

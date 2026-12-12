@@ -175,6 +175,53 @@ jobs:
         working-directory: epg-source
         run: npm run grab -- --sites=sky.co.nz --output=work/{site}.xml --days=7 --maxConnections=2
 
+      # Ireland and Ukraine were separate workflows; they now build here.
+      # If either fails, the last published ie.xml / ua.xml.gz in the repo is used instead.
+      - name: Build Ireland guide (TV Ireland)
+        id: ireland
+        continue-on-error: true
+        working-directory: epg-source
+        run: |
+          npm run grab -- --sites=tvireland.ie --output=work/ie.xml --days=7 --maxConnections=2
+          test -s work/ie.xml
+          COUNT=$(grep -c '<programme ' work/ie.xml)
+          echo "Ireland programme entries: $COUNT"
+          if [ "$COUNT" -lt 10000 ]; then
+            echo "Ireland guide appears incomplete"
+            exit 1
+          fi
+          cp work/ie.xml ../ie.xml
+
+      - name: Build Ukraine guide
+        id: ukraine
+        continue-on-error: true
+        run: |
+          cp ua.xml.gz "$RUNNER_TEMP/ua.xml.gz.previous"
+          if { python build-ua.py || { echo "Retrying Ukraine build"; sleep 30; python build-ua.py; }; } && python - <<'PY'
+          import gzip
+          import xml.etree.ElementTree as ET
+          with gzip.open("ua.xml.gz", "rb") as source:
+              root = ET.parse(source).getroot()
+          channels = len(root.findall("channel"))
+          programmes = len(root.findall("programme"))
+          print(f"Ukraine: {channels} channels, {programmes} programmes")
+          raise SystemExit(0 if channels and programmes >= 100 else 1)
+          PY
+          then
+            echo "Ukraine guide rebuilt"
+          else
+            cp "$RUNNER_TEMP/ua.xml.gz.previous" ua.xml.gz
+            echo "Ukraine build failed; restored previous ua.xml.gz"
+            exit 1
+          fi
+
+      - name: Warn if Ireland or Ukraine fell back to previous data
+        if: steps.ireland.outcome == 'failure' || steps.ukraine.outcome == 'failure'
+        run: |
+          [ "${{ steps.ireland.outcome }}" = failure ] && echo "::warning::Ireland build failed; using previously published ie.xml"
+          [ "${{ steps.ukraine.outcome }}" = failure ] && echo "::warning::Ukraine build failed; using previously published ua.xml.gz"
+          exit 0
+
       - name: Split and merge country feeds
         run: python build-international-guides.py
 
@@ -203,7 +250,7 @@ jobs:
             echo "Publish attempt $attempt"
             git fetch origin main
             git reset --mixed origin/main
-            git add sky-uk.xml.gz nz.xml.gz ca.xml.gz us.xml.gz combined.xml.gz
+            git add sky-uk.xml.gz nz.xml.gz ca.xml.gz us.xml.gz ie.xml ua.xml.gz combined.xml.gz
             if git diff --cached --quiet; then
               echo "Guides unchanged"
               exit 0

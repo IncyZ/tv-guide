@@ -23,14 +23,29 @@ def country_of(channel_id: str | None) -> str | None:
     match = COUNTRY_RE.search(channel_id)
     return match.group(1).lower() if match else None
 
-def merge(paths: list[Path], only_country: str | None = None, id_aliases: dict[str, str] | None = None) -> ET.Element:
+def merge(paths: list[Path], only_country: str | None = None, id_aliases: dict[str, str] | None = None,
+          optional: list[Path] | None = None) -> ET.Element:
+    """Merge XMLTV files in priority order.
+
+    Each channel's programmes are taken from the first source (in list order) that
+    has programmes for it, so two sources with slightly different timings for the
+    same channel ID can never interleave into overlapping listings.
+    Paths in ``optional`` are appended after ``paths`` and skipped with a warning
+    if missing, instead of failing the whole build.
+    """
     channels: dict[str, ET.Element] = {}
     programmes: dict[tuple, ET.Element] = {}
+    owner: dict[str, int] = {}
     id_aliases = id_aliases or {}
-    for path in paths:
+    sources = [(p, True) for p in paths] + [(p, False) for p in (optional or [])]
+    for index, (path, required) in enumerate(sources):
         if not path.exists() or path.stat().st_size == 0:
-            raise RuntimeError(f"Required source missing or empty: {path}")
+            if required:
+                raise RuntimeError(f"Required source missing or empty: {path}")
+            print(f"WARNING: optional source missing, skipped: {path.name}")
+            continue
         root = read_root(path)
+        before = len(programmes)
         for channel in root.findall("channel"):
             cid = channel.get("id")
             if cid in id_aliases:
@@ -46,8 +61,11 @@ def merge(paths: list[Path], only_country: str | None = None, id_aliases: dict[s
                 cid = id_aliases[cid]
             if not cid or (only_country and country_of(cid) != only_country):
                 continue
+            if owner.setdefault(cid, index) != index:
+                continue  # an earlier source already supplies this channel
             key = (cid, p.get("start"))
             programmes.setdefault(key, p)
+        print(f"  {path.name}: +{len(programmes) - before} programmes")
     if not channels or not programmes:
         raise RuntimeError(f"No usable data in {only_country or 'merged'} guide: {len(channels)} channels, {len(programmes)} programmes")
     # XMLTV convention: channel declarations precede programme records.
@@ -107,7 +125,12 @@ def main() -> None:
         ROOT / "ca.xml.gz", ROOT / "us.xml.gz",
         WORK / "bbc-nordic.xml",
         WORK / "samsung-true-crime-uk.xml",
-    ], id_aliases={"BBCNordic.uk@SD": "BBCNordic.uk"})
+    ], id_aliases={"BBCNordic.uk@SD": "BBCNordic.uk"}, optional=[
+        # Extra third-party feeds; lower priority than the curated sources above.
+        WORK / "epgshare-uk1.xml.gz",
+        WORK / "epgshare-ua1.xml.gz",
+        WORK / "open-epg-ua.xml.gz",
+    ])
     ch, pr = counts(combined)
     nordic_programmes = sum(1 for item in combined.findall("programme") if item.get("channel") == "BBCNordic.uk")
     print(f"COMBINED: {ch} channels, {pr} programmes; BBC Nordic: {nordic_programmes}")

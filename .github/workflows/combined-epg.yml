@@ -1,4 +1,4 @@
-name: Combined EPG - UK, New Zealand, Canada & USA
+name: Combined EPG - UK, Ukraine, New Zealand, Canada & USA
 
 on:
   workflow_dispatch:
@@ -89,6 +89,39 @@ jobs:
           if channels < 50 or programmes < 1000:
               raise SystemExit("Open-EPG UK source failed coverage validation")
           PY
+
+      - name: Download and validate extra UK and Ukraine sources (epgshare01, Open-EPG)
+        # Each source is optional: if one is down or fails validation it is skipped
+        # with a warning so the combined guide still publishes with everything else.
+        run: |
+          mkdir -p epg-source/work
+          fetch() {
+            name="$1"; url="$2"; min_ch="$3"; min_pr="$4"
+            out="epg-source/work/$name.xml.gz"
+            if ! curl --fail --location --silent --show-error --retry 3 --retry-delay 10 \
+                 --max-time 600 "$url" --output "$out.tmp" || ! gzip -t "$out.tmp"; then
+              echo "::warning::$name download failed ($url); skipping this source"
+              rm -f "$out.tmp"; return 0
+            fi
+            if python - "$out.tmp" "$name" "$min_ch" "$min_pr" <<'PY'
+          import gzip, sys
+          import xml.etree.ElementTree as ET
+          path, name, min_ch, min_pr = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
+          channels = programmes = 0
+          with gzip.open(path, "rb") as stream:
+              for _, el in ET.iterparse(stream):
+                  if el.tag == "channel": channels += 1; el.clear()
+                  elif el.tag == "programme": programmes += 1; el.clear()
+          print(f"{name}: {channels} channels, {programmes} programmes")
+          sys.exit(0 if channels >= min_ch and programmes >= min_pr else 1)
+          PY
+            then mv "$out.tmp" "$out"
+            else echo "::warning::$name failed coverage validation; skipping this source"; rm -f "$out.tmp"
+            fi
+          }
+          fetch epgshare-uk1   'https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz' 100 5000
+          fetch epgshare-ua1   'https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz' 100 5000
+          fetch open-epg-ua    'https://www.open-epg.com/files/ukraine.xml.gz'              10  200
 
       - name: Download and validate Samsung TV Plus True Crime UK
         run: |

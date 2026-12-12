@@ -131,6 +131,12 @@ def main() -> None:
         WORK / "epgshare-uk1.xml.gz",
         WORK / "epgshare-ua1.xml.gz",
         WORK / "open-epg-ua.xml.gz",
+        WORK / "epgshare-au1.xml.gz",
+        WORK / "epgshare-nz1.xml.gz",
+        WORK / "open-epg-au.xml.gz",
+        WORK / "open-epg-nz.xml.gz",
+        WORK / "mjh-au.xml.gz",
+        WORK / "mjh-nz.xml.gz",
     ])
     ch, pr = counts(combined)
     nordic_programmes = sum(1 for item in combined.findall("programme") if item.get("channel") == "BBCNordic.uk")

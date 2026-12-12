@@ -1,4 +1,4 @@
-name: Combined EPG - UK, Ireland, Ukraine, New Zealand, Canada & USA
+name: Combined EPG - UK, Ireland, Ukraine, Australia, New Zealand, Canada & USA
 
 on:
   workflow_dispatch:
@@ -90,7 +90,7 @@ jobs:
               raise SystemExit("Open-EPG UK source failed coverage validation")
           PY
 
-      - name: Download and validate extra UK and Ukraine sources (epgshare01, Open-EPG)
+      - name: Download and validate extra UK, Ukraine, Australia and New Zealand sources
         # Each source is optional: if one is down or fails validation it is skipped
         # with a warning so the combined guide still publishes with everything else.
         run: |
@@ -122,6 +122,12 @@ jobs:
           fetch epgshare-uk1   'https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz' 100 5000
           fetch epgshare-ua1   'https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz' 100 5000
           fetch open-epg-ua    'https://www.open-epg.com/files/ukraine.xml.gz'              10  200
+          fetch epgshare-au1   'https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz' 100 5000
+          fetch epgshare-nz1   'https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz' 30  1000
+          fetch open-epg-au    'https://www.open-epg.com/files/australia.xml.gz'            100 3000
+          fetch open-epg-nz    'https://www.open-epg.com/files/newzealand.xml.gz'           30  1000
+          fetch mjh-au         'https://i.mjh.nz/au/all/epg.xml.gz'                         50  3000
+          fetch mjh-nz         'https://i.mjh.nz/nz/epg.xml.gz'                             10  1000
 
       - name: Download and validate Samsung TV Plus True Crime UK
         run: |

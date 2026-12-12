@@ -1,6 +1,6 @@
 # IncyZ TV Guide
 
-Automated XMLTV guide for the UK, Ireland, Ukraine, New Zealand, Canada and the USA.
+Automated XMLTV guide for the UK, Ireland, Ukraine, Australia, New Zealand, Canada and the USA.
 
 ## TiviMate: one combined EPG source
 
@@ -26,6 +26,9 @@ Sources are merged in this priority order. Each channel's listings come from the
 | epgshare01 UK1 (`epg_ripper_UK1.xml.gz`) | Combined EPG workflow (download, optional) |
 | epgshare01 UA1 (`epg_ripper_UA1.xml.gz`) | Combined EPG workflow (download, optional) |
 | Open-EPG Ukraine (`ukraine.xml.gz`) | Combined EPG workflow (download, optional) |
+| epgshare01 AU1 and NZ1 (`epg_ripper_AU1.xml.gz`, `epg_ripper_NZ1.xml.gz`) | Combined EPG workflow (download, optional) |
+| Open-EPG Australia and New Zealand (`australia.xml.gz`, `newzealand.xml.gz`) | Combined EPG workflow (download, optional) |
+| i.mjh.nz Australia and New Zealand (`au/all/epg.xml.gz`, `nz/epg.xml.gz`) | Combined EPG workflow (download, optional) |
 
 "Optional" sources are skipped with a warning if they are unavailable or fail validation, so the combined guide still publishes.
 

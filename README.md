@@ -1,6 +1,6 @@
 # IncyZ TV Guide
 
-Automated XMLTV guides for the UK, Ireland, Ukraine, New Zealand, Canada and the USA.
+Automated XMLTV guide for the UK, Ireland, Ukraine, New Zealand, Canada and the USA.
 
 ## TiviMate: one combined EPG source
 
@@ -10,37 +10,38 @@ Use this single address in TiviMate:
 https://raw.githubusercontent.com/IncyZ/tv-guide/main/combined.xml.gz
 ```
 
-## Separate country feeds
+## What is in the combined guide
 
-The country feeds remain available independently:
+Sources are merged in this priority order. Each channel's listings come from the first source that has listings for it, so two sources can never interleave into overlapping shows.
 
-| Country | Feed |
+| Source | Built by |
 |---|---|
-| UK (Sky London) | https://raw.githubusercontent.com/IncyZ/tv-guide/main/uk.xml.gz |
-| UK Freeview supplement | https://raw.githubusercontent.com/IncyZ/tv-guide/main/freeview.xml.gz |
-| UK Sky supplement | https://raw.githubusercontent.com/IncyZ/tv-guide/main/sky-combined.xml.gz |
-| UK TV24 supplement | https://raw.githubusercontent.com/IncyZ/tv-guide/main/tv24.xml.gz |
-| epgshare UK | https://raw.githubusercontent.com/IncyZ/tv-guide/main/epgshare-uk.xml.gz |
-| epgshare Ireland | https://raw.githubusercontent.com/IncyZ/tv-guide/main/epgshare-ie.xml.gz |
-| Ireland | https://raw.githubusercontent.com/IncyZ/tv-guide/main/ie.xml |
-| Ukraine | https://raw.githubusercontent.com/IncyZ/tv-guide/main/ua.xml.gz |
-| Australia | https://raw.githubusercontent.com/IncyZ/tv-guide/main/au.xml.gz |
-| New Zealand | https://raw.githubusercontent.com/IncyZ/tv-guide/main/nz.xml.gz |
-| Canada | https://raw.githubusercontent.com/IncyZ/tv-guide/main/ca.xml.gz |
-| USA | https://raw.githubusercontent.com/IncyZ/tv-guide/main/us.xml.gz |
+| Sky UK, curated channel selection (`sky-uk.xml.gz`) | Combined EPG workflow |
+| Open-EPG United Kingdom (`unitedkingdom.xml.gz`) | Combined EPG workflow (download) |
+| TV Ireland (`ie.xml`) | Ireland EPG workflow |
+| Ukraine, FreeEPG / epg.today (`ua.xml.gz`) | Ukraine EPG workflow |
+| Sky NZ (`nz.xml.gz`) | Combined EPG workflow |
+| Canada and USA, TV Passport (`ca.xml.gz`, `us.xml.gz`) | Combined EPG workflow |
+| BBC Nordic (tv.nu) and Samsung TV Plus True Crime UK | Combined EPG workflow |
+| epgshare01 UK1 (`epg_ripper_UK1.xml.gz`) | Combined EPG workflow (download, optional) |
+| epgshare01 UA1 (`epg_ripper_UA1.xml.gz`) | Combined EPG workflow (download, optional) |
+| Open-EPG Ukraine (`ukraine.xml.gz`) | Combined EPG workflow (download, optional) |
 
-## Build schedule
+"Optional" sources are skipped with a warning if they are unavailable or fail validation, so the combined guide still publishes.
 
-- Ireland: daily at 00:00 UTC.
-- Ukraine: daily at 00:30 UTC.
-- Australian source EPG (including the Eurotrasz 7plus/9Now/10Play FAST supplement) and combined guide: refreshed every 6 hours.
-- UK Sky London, UK Freeview, Sky.com, TV24, epgshare UK and Ireland, New Zealand, Canada and USA source guides: daily at 02:00 and 14:00 UTC, followed by the combined guide.
-- All workflows can also be started manually from the repository's Actions tab.
+## Workflows
 
-The international workflow uses the pinned `iptv-org/epg` generator plus the latest published `dp247/Freeview-EPG` XMLTV file and the selected TV Passport channel lists in `channels-north-america.xml` and `channels-north-america-extra.xml`. UK Sky London, UK Freeview, Sky.com, TV24, epgshare UK, Ireland (TV Ireland plus epgshare IE), Ukraine, New Zealand, Canada and USA are merged into the single `combined.xml.gz` feed shown above. The combined guide also merges these external feeds (lower priority, skipped with a warning if unavailable): epgshare01 UK1 and UA1 (`epg_ripper_UK1.xml.gz`, `epg_ripper_UA1.xml.gz`) and Open-EPG United Kingdom and Ukraine (`unitedkingdom.xml.gz`, `ukraine.xml.gz`). Australia has been temporarily removed and can be reconsidered later. Canada and the USA are split using their XMLTV country suffixes, retaining the separate regional IDs.
+| Workflow | Purpose |
+|---|---|
+| Combined EPG | Builds and publishes `combined.xml.gz` (plus `sky-uk`, `nz`, `ca`, `us` feeds). Daily. |
+| Ireland EPG | Builds `ie.xml`, used by the combined guide. Daily. |
+| Ukraine EPG | Builds `ua.xml.gz`, used by the combined guide. Daily. |
+| EPG Channel ID Audit | Manual report comparing `upload.m3u` channel IDs with the guide. |
+
+All workflows can also be started manually from the repository's Actions tab. GitHub may start scheduled runs later than their cron time.
 
 ## Validation and safety
 
-The international build checks that each country feed contains channels and programme listings and applies minimum coverage thresholds to the North American feeds before publishing. It also validates the combined output. If a build fails, the workflow stops before committing the new guides, leaving the previously published files in place.
+Each source and the combined output are checked for minimum channel and programme counts before publishing. If a required build step fails, the workflow stops before committing, leaving the previously published files in place.
 
-Programme coverage depends on the upstream listings providers. A channel being in a channel list does not guarantee that its provider currently supplies schedule data. TiviMate may still require manual EPG assignment where an IPTV playlist uses different channel IDs.
+Programme coverage depends on the upstream listings providers. TiviMate matches guide data by the playlist's `tvg-id`, so a channel only gets listings when its `tvg-id` matches a channel ID in the guide.

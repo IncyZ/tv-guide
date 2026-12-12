@@ -1,4 +1,4 @@
-name: Combined EPG - UK, Ukraine, New Zealand, Canada & USA
+name: Combined EPG - UK, Ireland, Ukraine, New Zealand, Canada & USA
 
 on:
   workflow_dispatch:

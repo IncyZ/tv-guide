@@ -36,9 +36,9 @@ Sources are merged in this priority order. Each channel's listings come from the
 
 | Workflow | Purpose |
 |---|---|
-| Combined EPG | Builds and publishes `combined.xml.gz` (plus `sky-uk`, `nz`, `ca`, `us` feeds). Daily. |
-| Ireland EPG | Builds `ie.xml`, used by the combined guide. Daily. |
-| Ukraine EPG | Builds `ua.xml.gz`, used by the combined guide. Daily. |
+| Combined EPG | Builds and publishes `combined.xml.gz` (plus `sky-uk`, `nz`, `ca`, `us` feeds). Daily at 02:00 UTC. |
+| Ireland EPG | Builds `ie.xml`, used by the combined guide. Daily at 01:15 UTC. |
+| Ukraine EPG | Builds `ua.xml.gz`, used by the combined guide. Daily at 01:00 UTC. |
 | EPG Channel ID Audit | Manual report comparing `upload.m3u` channel IDs with the guide. |
 
 All workflows can also be started manually from the repository's Actions tab. GitHub may start scheduled runs later than their cron time.

@@ -3,7 +3,7 @@ name: Combined EPG - UK, Ireland, Ukraine, Australia, New Zealand, Canada & USA
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 4 * * *'
+    - cron: '0 2 * * *'
 
 permissions:
   contents: write
